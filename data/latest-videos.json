@@ -1,8 +1,24 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-11-28T07:58:59.668Z",
+  "updatedAt": "2026-11-29T07:38:57.076Z",
   "videos": [
+    {
+      "id": "cQSHSGrJmkE",
+      "title": "「NISA、この配分で合ってる？」を無料でプロに聞けるサービス #PR",
+      "url": "https://www.youtube.com/shorts/cQSHSGrJmkE",
+      "thumbnail": "https://i4.ytimg.com/vi/cQSHSGrJmkE/hqdefault.jpg",
+      "published": "2026-11-29T03:06:59+00:00",
+      "dateLabel": "2026.11.29"
+    },
+    {
+      "id": "_ySskuiNtx0",
+      "title": "月1万円の配当金をもらうには、いくら必要？【利回り3%→400万円】",
+      "url": "https://www.youtube.com/shorts/_ySskuiNtx0",
+      "thumbnail": "https://i4.ytimg.com/vi/_ySskuiNtx0/hqdefault.jpg",
+      "published": "2026-11-28T13:00:26+00:00",
+      "dateLabel": "2026.11.28"
+    },
     {
       "id": "48lvk0MFx3o",
       "title": "10万円が1年で+22,000円の計算｜TORCHES No.75 データセンター用地ファンド #PR",
@@ -34,22 +50,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/bzaMwvaV4G4/hqdefault.jpg",
       "published": "2026-11-24T00:28:36+00:00",
       "dateLabel": "2026.11.24"
-    },
-    {
-      "id": "fawdYO8_luc",
-      "title": "マンガ読むだけで260ポイント！11/26まで「Amazonマンガクエスト」3日連続チャレンジ #PR",
-      "url": "https://www.youtube.com/shorts/fawdYO8_luc",
-      "thumbnail": "https://i3.ytimg.com/vi/fawdYO8_luc/hqdefault.jpg",
-      "published": "2026-11-23T20:26:21+00:00",
-      "dateLabel": "2026.11.24"
-    },
-    {
-      "id": "i1Ls-5ILGKc",
-      "title": "毎月3万円×10年、銀行預金と新NISAで差はいくら？【比較】",
-      "url": "https://www.youtube.com/shorts/i1Ls-5ILGKc",
-      "thumbnail": "https://i2.ytimg.com/vi/i1Ls-5ILGKc/hqdefault.jpg",
-      "published": "2026-11-23T13:03:41+00:00",
-      "dateLabel": "2026.11.23"
     }
   ]
 }
