@@ -2,8 +2,16 @@
   "blogId": "3869",
   "blogUrl": "https://regimag.jp/b/view/list/blog/3869/",
   "rssUrl": "https://regimag.jp/b/rss/index/3869/",
-  "updatedAt": "2026-11-29T07:38:57.759Z",
+  "updatedAt": "2026-12-01T16:13:42.191Z",
   "articles": [
+    {
+      "title": "【12/1〜1/31】AGクラウドファンディング口座開設でVプリカ2,000円分｜初回1万円投資で最低3,500円分",
+      "url": "https://regimag.jp/b/view/detail/blog/3869/entry/642210/",
+      "thumbnail": "https://regimag.jp/resource/blog/3869/info/pc_header_68cb956da53e4909693400.webp",
+      "published": "Tue, 01 Dec 2026 07:58:00 +0900",
+      "dateLabel": "2026.12.01",
+      "hasPromotionNotice": false
+    },
     {
       "title": "新NISA、この配分で合ってる？迷ったときに無料でFPに相談できる方法【PR】",
       "url": "https://regimag.jp/b/view/detail/blog/3869/entry/641848/",
@@ -42,14 +50,6 @@
       "thumbnail": "https://regimag.jp/charge_resource/?content_type=blog&content_id=3869&type=image&resource=238270",
       "published": "Thu, 05 Nov 2026 11:39:00 +0900",
       "dateLabel": "2026.11.05",
-      "hasPromotionNotice": true
-    },
-    {
-      "title": "【PR】【2026年】デジタル証券「renga」第4号を解説｜両国・馬込の築浅レジデンスに10万円単位で投資",
-      "url": "https://regimag.jp/b/view/detail/blog/3869/entry/636621/",
-      "thumbnail": "https://regimag.jp/charge_resource/?content_type=blog&content_id=3869&type=image&resource=237802",
-      "published": "Tue, 27 Oct 2026 20:46:00 +0900",
-      "dateLabel": "2026.10.27",
       "hasPromotionNotice": true
     }
   ]

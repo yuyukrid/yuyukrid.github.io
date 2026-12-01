@@ -1,8 +1,24 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-11-30T08:37:54.531Z",
+  "updatedAt": "2026-12-01T16:13:41.750Z",
   "videos": [
+    {
+      "id": "FWUat1Gnl10",
+      "title": "iDeCo 2026年12月改正｜会社員の掛金上限は月2.3万→6.2万へ。増額は自動じゃないので注意",
+      "url": "https://www.youtube.com/shorts/FWUat1Gnl10",
+      "thumbnail": "https://i3.ytimg.com/vi/FWUat1Gnl10/hqdefault.jpg",
+      "published": "2026-12-01T12:02:41+00:00",
+      "dateLabel": "2026.12.01"
+    },
+    {
+      "id": "R-RiYFukYN8",
+      "title": "口座開設でVプリカ2,000円分｜初回1万円投資で最低3,500円分 #PR",
+      "url": "https://www.youtube.com/shorts/R-RiYFukYN8",
+      "thumbnail": "https://i3.ytimg.com/vi/R-RiYFukYN8/hqdefault.jpg",
+      "published": "2026-11-30T22:57:04+00:00",
+      "dateLabel": "2026.12.01"
+    },
     {
       "id": "Z7WEmx8uyGA",
       "title": "月1万・3万・5万円を新NISAで20年積み立てたら？年利5%でいくらになるか計算してみた #新NISA #積立投資 #資産形成",
@@ -34,22 +50,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/_ySskuiNtx0/hqdefault.jpg",
       "published": "2026-11-28T13:00:26+00:00",
       "dateLabel": "2026.11.28"
-    },
-    {
-      "id": "48lvk0MFx3o",
-      "title": "10万円が1年で+22,000円の計算｜TORCHES No.75 データセンター用地ファンド #PR",
-      "url": "https://www.youtube.com/shorts/48lvk0MFx3o",
-      "thumbnail": "https://i1.ytimg.com/vi/48lvk0MFx3o/hqdefault.jpg",
-      "published": "2026-11-27T10:50:34+00:00",
-      "dateLabel": "2026.11.27"
-    },
-    {
-      "id": "15WJDgRR7cs",
-      "title": "新NISAの次に注目！上場前の成長企業に1口約10万円から投資できる『FUNDINNO』 #PR",
-      "url": "https://www.youtube.com/shorts/15WJDgRR7cs",
-      "thumbnail": "https://i2.ytimg.com/vi/15WJDgRR7cs/hqdefault.jpg",
-      "published": "2026-11-26T10:42:45+00:00",
-      "dateLabel": "2026.11.26"
     }
   ]
 }
