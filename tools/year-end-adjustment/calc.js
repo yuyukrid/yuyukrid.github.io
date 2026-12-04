@@ -332,7 +332,7 @@
 
     badges.push({
       label: '所得税',
-      value: current.finalTax === 0 ? '0円' : '¥' + current.finalTax.toLocaleString('ja-JP'),
+      value: current.finalTax === 0 ? '0円' : current.finalTax.toLocaleString('ja-JP') + '円',
       status: current.finalTax === 0 ? 'ok' : 'warn',
       note: '年調年税額（復興特別所得税込み）'
     });
@@ -411,6 +411,7 @@
       saved: previous.finalTax - current.finalTax,
       withheld: hasWithheld ? Number(withheld) : null,
       refund: refund,
+      socialAuto: !!input.socialAuto,
       zeroLine: ZERO_LINE_R8,
       zeroLinePrev: ZERO_LINE_R7,
       badges: buildBadges(input, current),

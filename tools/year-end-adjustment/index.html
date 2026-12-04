@@ -999,7 +999,6 @@
 
     rows.push('<tr class="is-step"><td>① 給与収入</td><td class="amt">' + yen(c.income) + '円</td></tr>');
     rows.push('<tr class="is-step"><td>② 給与所得控除後の金額<span class="row-note">給与所得控除 ' + yen(c.salaryDeduction) + '円（' + salaryFormula(c.income) + '）を差し引いた額。' + (c.incomeAdjustment > 0 ? '所得金額調整控除 ' + yen(c.incomeAdjustment) + '円を反映。' : '') + '</span></td><td class="amt">' + yen(c.totalIncome) + '円</td></tr>');
-    rows.push('<tr class="is-step is-total"><td>③ 所得控除の合計</td><td class="amt">' + yen(c.deductionTotal) + '円</td></tr>');
 
     rows.push('<tr class="is-sub"><td>基礎控除<span class="row-note">合計所得金額 ' + yen(c.totalIncome) + '円に応じた額</span></td><td class="amt">' + yen(c.basic) + '円</td></tr>');
     rows.push('<tr class="is-sub"><td>社会保険料控除<span class="row-note">' + (result.socialAuto ? '給与収入の15%で概算' : '入力値') + '</span></td><td class="amt">' + yen(c.social) + '円</td></tr>');
@@ -1013,8 +1012,10 @@
     }
     if (c.statusAmount > 0) rows.push('<tr class="is-sub"><td>' + c.statusLabels.join('＋') + '</td><td class="amt">' + yen(c.statusAmount) + '円</td></tr>');
 
+    rows.push('<tr class="is-step is-total"><td>③ 所得控除の合計</td><td class="amt">' + yen(c.deductionTotal) + '円</td></tr>');
+
     rows.push('<tr class="is-step"><td>④ 課税所得<span class="row-note">②−③を1,000円未満切捨て</span></td><td class="amt">' + yen(c.taxable) + '円</td></tr>');
-    rows.push('<tr class="is-step"><td>⑤ 算出所得税額<span class="row-note">課税所得×' + (c.rate * 100) + '%−' + yen(c.bracketSubtract) + '円</span></td><td class="amt">' + yen(c.calculatedTax) + '円</td></tr>');
+    rows.push('<tr class="is-step"><td>⑤ 算出所得税額<span class="row-note">課税所得×' + (c.rate * 100) + '%' + (c.bracketSubtract > 0 ? '−' + yen(c.bracketSubtract) + '円' : '') + '</span></td><td class="amt">' + yen(c.calculatedTax) + '円</td></tr>');
     if (c.housingLoanInput > 0) {
       rows.push('<tr class="is-sub"><td>住宅ローン控除<span class="row-note">控除できるのは算出所得税額まで</span></td><td class="amt">−' + yen(c.housingLoanApplied) + '円</td></tr>');
     }
@@ -1200,6 +1201,10 @@
       render();
     });
   });
+
+  /* 入力が変わったらその場で再計算 */
+  $('sim-form').addEventListener('input', render);
+  $('sim-form').addEventListener('change', render);
 
   /* Enterキーでページが再読み込みされないようにする */
   $('sim-form').addEventListener('submit', function (e) { e.preventDefault(); render(); });
