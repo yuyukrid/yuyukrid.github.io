@@ -343,7 +343,7 @@
       status: income <= ZERO_LINE_R8 ? 'ok' : 'warn',
       note: income <= ZERO_LINE_R8
         ? '単身・基礎控除のみなら所得税0円のライン内'
-        : '給与収入178万円を' + (income - ZERO_LINE_R8).toLocaleString('ja-JP') + '円超え'
+        : '給与収入178万円を' + Math.round((income - ZERO_LINE_R8) / 10000) + '万円超え'
     });
 
     if (input.spouse) {
@@ -351,15 +351,15 @@
       var status, note, value;
       if (current.spouse.amount > 0) {
         status = 'ok';
-        value = spouseIncome <= 620000 ? '136万円以下' : formatMan(spouseIncome);
-        note = current.spouse.label + ' ' + formatMan(current.spouse.amount) + 'を控除';
+        value = (input.spouseIncome || 0) <= 1360000 ? '136万円以下' : formatMan(input.spouseIncome || 0);
+        note = current.spouse.label + ' ' + formatMan(current.spouse.amount) + 'を控除（合計所得' + formatMan(spouseIncome) + '）';
       } else if (spouseIncome <= 1330000) {
         status = 'off';
-        value = formatMan(spouseIncome);
+        value = formatMan(input.spouseIncome || 0);
         note = '本人の合計所得が1,000万円を超えるため対象外';
       } else {
         status = 'off';
-        value = formatMan(spouseIncome);
+        value = formatMan(input.spouseIncome || 0);
         note = '配偶者控除の対象外（合計所得133万円超）';
       }
       badges.push({
