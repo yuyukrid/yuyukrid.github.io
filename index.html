@@ -155,7 +155,7 @@
     .column-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .column-card .column-link { margin-top: auto; padding-top: 18px; color: var(--ink-soft); font-size: 13px; font-weight: 700; }
     .column-card:focus-visible { outline: 3px solid #f2d58e; outline-offset: 4px; }
-    .tool-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
     .tool-tile { position: relative; display: flex; flex-direction: column; min-height: 250px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(160deg, #fffdf8 0%, #fbf1dd 100%); text-decoration: none; box-shadow: 0 8px 24px rgba(10,22,40,.05); transition: transform .2s ease, box-shadow .2s ease; }
     .tool-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
     .tool-tile:focus-visible { outline: 3px solid #f2d58e; outline-offset: 4px; }
@@ -324,7 +324,7 @@
             <span class="section-kicker">Free tools</span>
             <h2 id="tools-title">決める前に、数字を入れてみる。</h2>
           </div>
-          <p class="section-lead">記事を読む前に、自分の条件で金額を見ておくと判断しやすくなります。どちらも無料で、入力した内容が外部に送信されることはありません。</p>
+          <p class="section-lead">記事を読む前に、自分の条件で金額を見ておくと判断しやすくなります。どれも無料で、入力した内容が外部に送信されることはありません。</p>
         </div>
         <div class="tool-grid">
           <a class="tool-tile" href="/tools/nisa-simulator/" data-analytics="tool_nisa_simulator" data-cta-location="tools_hub">
@@ -338,6 +338,12 @@
             <h3>ふるさと納税 控除上限額かんたん計算</h3>
             <p>年収と家族構成から控除上限額の目安を計算します。夫婦合算・住宅ローン控除・医療費控除にも対応しています。</p>
             <span class="tool-link">計算ツールを開く →</span>
+          </a>
+          <a class="tool-tile" href="/tools/year-end-adjustment/" data-analytics="tool_year_end_adjustment" data-cta-location="tools_hub">
+            <span class="tool-badge">YEAR-END TAX 2026</span>
+            <h3>年末調整シミュレーター（2026年12月改正対応）</h3>
+            <p>年収と控除から、2026年分の年調年税額・還付または追加徴収の目安・改正による減税額を計算。基礎控除104万円・給与所得控除74万円に対応しています。</p>
+            <span class="tool-link">シミュレーターを開く →</span>
           </a>
         </div>
       </div>
@@ -601,6 +607,7 @@
           <a href="/glossary.html" data-analytics="term_hub_landing" data-cta-location="footer">用語・公式情報</a>
           <a href="/tools/nisa-simulator/" data-analytics="tool_nisa_simulator" data-cta-location="footer">新NISAシミュレーター</a>
           <a href="/tools/furusato/" data-analytics="tool_furusato" data-cta-location="footer">ふるさと納税計算</a>
+          <a href="/tools/year-end-adjustment/" data-analytics="tool_year_end_adjustment" data-cta-location="footer">年末調整シミュレーター</a>
           <a href="/updates.html" data-analytics="update_history_view" data-cta-location="footer">更新方針・履歴</a>
           <a href="/comparison-policy.html" data-analytics="comparison_policy" data-cta-location="footer">広告・比較方針</a>
           <a href="/privacy.html">プライバシーポリシー</a>

@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>年末調整シミュレーター2026｜令和8年改正対応・還付/追加徴収を計算｜ゆゆくりっど</title>
+  <meta name="description" content="2026年12月1日施行の税制改正（基礎控除104万円・給与所得控除74万円・扶養の所得要件62万円）に対応した年末調整シミュレーター。年収・社会保険料・生命保険・iDeCo・扶養家族を入れると、年調年税額・還付または追加徴収の目安・改正による減税額をその場で計算します。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://yuyukrid.github.io/tools/year-end-adjustment/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:site_name" content="ゆゆくりっど" />
+  <meta property="og:title" content="年末調整シミュレーター2026｜令和8年改正対応｜ゆゆくりっど" />
+  <meta property="og:description" content="年収と控除を入れるだけで、2026年分の年調年税額・還付/追加徴収の目安・改正による減税額を計算。基礎控除104万円・給与所得控除74万円に対応。" />
+  <meta property="og:url" content="https://yuyukrid.github.io/tools/year-end-adjustment/" />
+  <meta name="twitter:card" content="summary" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-31T0RF0KFP"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-31T0RF0KFP');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "年末調整シミュレーター2026（令和8年改正対応）",
+    "url": "https://yuyukrid.github.io/tools/year-end-adjustment/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ja",
+    "description": "令和8年分（2026年分）の所得税制改正に対応した年末調整シミュレーター。給与収入・社会保険料・生命保険料・iDeCo・扶養家族などから、年調年税額、還付または追加徴収の目安、改正前との減税差額を計算します。",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+    "publisher": { "@type": "Organization", "name": "ゆゆくりっど", "url": "https://yuyukrid.github.io/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://yuyukrid.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "年末調整シミュレーター2026" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "このシミュレーターの金額は実際の年末調整と一致しますか",
+        "acceptedAnswer": { "@type": "Answer", "text": "一致しないことがあります。このツールは令和8年分の税制（2026年12月1日施行）をもとにした概算です。社会保険料を給与収入の15%で自動計算している場合は実際の控除額と差が出ますし、給与所得控除後の金額は国税庁の表に準じて1,000円単位（給与収入660万円以上は1円単位）で計算しています。源泉徴収票と控除証明書の金額で確認してください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "源泉徴収税額はどこを見ればいいですか",
+        "acceptedAnswer": { "@type": "Answer", "text": "勤務先から届く給与所得の源泉徴収票の「源泉徴収税額」欄です。年末調整前の時点では、1月から11月までに給与から天引きされた所得税と復興特別所得税の合計額を入れます。12月の給与で精算されるため、最終的な年調年税額と比べた差が還付または追加徴収の目安になります。" }
+      },
+      {
+        "@type": "Question",
+        "name": "還付になるか追加徴収になるかはどう決まりますか",
+        "acceptedAnswer": { "@type": "Answer", "text": "1年間に天引きされた税額（源泉徴収税額）と年調年税額を比べます。天引き額のほうが多ければ差額が還付され、少なければ差額を12月の給与から徴収されます。扶養家族の増加、保険料控除の追加、iDeCoの開始などがあると還付になりやすく、扶養から外れる家族がいた場合や副業の所得がある場合は追加徴収になりやすいです。" }
+      },
+      {
+        "@type": "Question",
+        "name": "178万円の壁とは何ですか",
+        "acceptedAnswer": { "@type": "Answer", "text": "給与収入から給与所得控除74万円を引いた給与所得が、基礎控除104万円以下になるラインです。単身でほかに所得控除がなければ、給与収入178万円以下で所得税はかかりません。2026年分からこのラインが160万円から178万円に上がりました。" }
+      },
+      {
+        "@type": "Question",
+        "name": "136万円の壁とは何ですか",
+        "acceptedAnswer": { "@type": "Answer", "text": "扶養控除や配偶者控除の対象になる所得要件が合計所得62万円以下に上がったことに伴うラインです。給与収入だけなら136万円以下（136万円−給与所得控除74万円＝62万円）が目安になります。社会保険の扶養に入れる目安とされる年収130万円とは別の制度です。" }
+      },
+      {
+        "@type": "Question",
+        "name": "住民税も同じ計算になりますか",
+        "acceptedAnswer": { "@type": "Answer", "text": "住民税は所得税とは別の制度で、控除額や税率、適用される年度が異なります。このツールは所得税（年末調整の年調年税額）だけを計算しています。住民税の金額はお住まいの自治体の税額決定通知書などで確認してください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "iDeCoの掛金は全額控除できますか",
+        "acceptedAnswer": { "@type": "Answer", "text": "会社員のiDeCo（個人型年金加入者掛金）は小規模企業共済等掛金控除の対象で、その年に支払った掛金の全額を所得から引けます。年末調整では保険料控除申告書に記入し、掛金払込証明書を添付します。このツールでは年間の掛金合計を入力してください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "生命保険の旧契約はどう入力しますか",
+        "acceptedAnswer": { "@type": "Answer", "text": "このツールの生命保険料の欄は2012年1月以後に結んだ新契約向けです。2011年12月以前の旧契約がある場合や、新旧が混在している場合は「生命保険料控除額を直接入力する」を選び、保険料控除証明書に記載された控除額をそのまま入れてください。" }
+      }
+    ]
+  }
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5598681929883061"
+     crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --ink: #0a1628;
+      --ink-soft: #172942;
+      --gold: #c9a84c;
+      --gold-deep: #a8822c;
+      --gold-pale: #f7ecd5;
+      --paper: #fdf8f1;
+      --card: #ffffff;
+      --line: #ecdfcb;
+      --brown: #3d1a00;
+      --body: #3f3a33;
+      --muted: #7a6a58;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background: var(--paper);
+      color: var(--body);
+      line-height: 1.85;
+      -webkit-text-size-adjust: 100%;
+    }
+    a { color: #8B4513; text-underline-offset: .15em; }
+    a:hover { color: #a8822c; }
+    [hidden] { display: none !important; }
+    .wrap { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+    .wrap-narrow { width: min(760px, calc(100% - 32px)); margin: 0 auto; }
+
+    /* ─── ヘッダー ─── */
+    .site-top { background: var(--ink); color: #fff; }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 0; }
+    .brand { font-family: 'Noto Serif JP', serif; font-size: 20px; font-weight: 900; color: #fff; text-decoration: none; letter-spacing: .03em; }
+    .brand span { color: var(--gold); }
+    .top-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 12.5px; }
+    .top-nav a { color: rgba(255,255,255,.82); text-decoration: none; }
+    .top-nav a:hover { color: #f2d58e; }
+
+    /* ─── パンくず ─── */
+    .breadcrumb { background: #fff8f0; border-bottom: 1px solid #f0e0cc; font-size: 11.5px; color: #a08060; }
+    .breadcrumb ol { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 9px 0; }
+    .breadcrumb li + li::before { content: "›"; margin-right: 7px; color: #c9b49a; }
+    .breadcrumb a { color: #8B4513; text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    /* ─── ヒーロー ─── */
+    .hero {
+      padding: 44px 0 38px;
+      background:
+        radial-gradient(circle at 88% 0%, rgba(201,168,76,.20), transparent 55%),
+        linear-gradient(180deg, #fffdf9 0%, #fdf6ec 100%);
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker { display: inline-flex; align-items: center; gap: 8px; color: #a8822c; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+    .kicker::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    h1 { margin: 14px 0 12px; font-family: 'Noto Serif JP', serif; font-size: clamp(24px, 4.2vw, 36px); line-height: 1.45; font-weight: 900; color: var(--brown); }
+    .hero p { max-width: 720px; color: #5a4634; font-size: 14.5px; }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+    .hero-tag { display: inline-block; padding: 4px 11px; border: 1px solid rgba(168,130,44,.4); border-radius: 999px; background: #fffaf1; color: #8a6320; font-size: 11px; font-weight: 700; }
+
+    /* ─── ツール ─── */
+    .tool-section { padding: 34px 0 10px; }
+    .tool-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 16px 40px rgba(61,26,0,.07);
+      padding: 26px 24px 22px;
+    }
+    .tool-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 16px; border-bottom: 1px solid #f2e6d4; }
+    .tool-head h2 { font-family: 'Noto Serif JP', serif; font-size: 19px; color: var(--brown); font-weight: 700; }
+    .tool-head p { font-size: 11.5px; color: var(--muted); }
+
+    .presets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 4px; }
+    .presets > span { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+    .preset {
+      padding: 6px 13px;
+      border: 1px solid #e2d0b4;
+      border-radius: 999px;
+      background: #fffaf2;
+      color: #7a4a18;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .preset:hover { background: var(--gold-pale); border-color: var(--gold); }
+    .preset:focus-visible { outline: 2px solid #c9a84c; outline-offset: 2px; }
+
+    .form-block { margin-top: 26px; padding-top: 22px; border-top: 1px solid #f2e6d4; }
+    .form-block:first-of-type { border-top: 0; padding-top: 0; margin-top: 22px; }
+    .form-block h3 { display: flex; align-items: center; gap: 10px; font-family: 'Noto Serif JP', serif; font-size: 16px; color: var(--brown); font-weight: 700; }
+    .step-num { display: grid; place-items: center; flex: none; width: 25px; height: 25px; border-radius: 50%; background: var(--ink); color: #f2d58e; font-family: 'Noto Sans JP', sans-serif; font-size: 11.5px; font-weight: 800; }
+    .form-block > p.block-note { margin-top: 6px; font-size: 11.5px; color: #8d7a64; }
+
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; margin-top: 16px; }
+    .field { min-width: 0; }
+    .field.full { grid-column: 1 / -1; }
+    .field-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+    .field label, .field .field-label { font-size: 12.5px; font-weight: 700; color: #4a3a26; }
+    .field-value { font-size: 12px; font-weight: 800; color: #8B4513; white-space: nowrap; }
+    .field-value .unit { font-size: 10.5px; font-weight: 700; color: var(--muted); margin-left: 1px; }
+    .field input[type=number], .field input[type=text] {
+      width: 100%;
+      min-width: 0;
+      padding: 9px 11px;
+      border: 1px solid #ddc9ab;
+      border-radius: 8px;
+      background: #fffdf9;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brown);
+      text-align: right;
+    }
+    .field input[type=number]:focus, .field input[type=text]:focus { outline: 2px solid #c9a84c; outline-offset: 1px; border-color: #c9a84c; }
+    .field input:disabled { background: #f4eee4; color: #8b7d6b; }
+    input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    input[type=number] { -moz-appearance: textfield; }
+    .field .hint { margin-top: 5px; font-size: 10.8px; color: #9a8a74; line-height: 1.65; }
+    .input-row { display: flex; align-items: center; gap: 8px; }
+    .input-row .suffix { font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+    input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 26px; background: transparent; cursor: pointer; margin-top: 2px; }
+    input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #e8d5b5, #d6b985); }
+    input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #e8d5b5, #d6b985); }
+    input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: -8px; border-radius: 50%; background: #fff; border: 3px solid var(--gold-deep); box-shadow: 0 2px 6px rgba(61,26,0,.2); }
+    input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid var(--gold-deep); }
+    input[type=range]:focus-visible { outline: 2px solid #c9a84c; outline-offset: 3px; border-radius: 4px; }
+    .range-limits { display: flex; justify-content: space-between; margin-top: 0; font-size: 10px; color: #a08d75; }
+
+    .unit-toggle { display: inline-flex; border: 1px solid #ddc9ab; border-radius: 8px; overflow: hidden; flex: none; }
+    .unit-toggle button {
+      padding: 8px 10px;
+      border: 0;
+      background: #fffaf2;
+      color: #8a6a45;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .unit-toggle button + button { border-left: 1px solid #e6d3b4; }
+    .unit-toggle button.is-active { background: var(--ink); color: #f2d58e; }
+    .unit-toggle button:focus-visible { outline: 2px solid #c9a84c; outline-offset: -2px; }
+
+    .check { display: flex; align-items: flex-start; gap: 9px; padding: 3px 0; font-size: 12.5px; color: #4a3a26; cursor: pointer; line-height: 1.65; }
+    .check input { flex: none; width: 18px; height: 18px; margin-top: 3px; accent-color: #a8822c; cursor: pointer; }
+    .check .check-note { display: block; font-size: 10.8px; color: #9a8a74; }
+    .check-list { display: grid; gap: 2px; margin-top: 8px; }
+    .sub-panel { margin-top: 12px; padding: 14px 15px; border: 1px solid #f0e2cc; border-radius: 10px; background: #fffdf8; }
+    .sub-panel[hidden] { display: none; }
+
+    /* ─── 結果 ─── */
+    .results { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 24px 0 0; }
+    .stat { padding: 15px 14px 13px; border: 1px solid #f0e2cc; border-radius: 12px; background: #fffdf8; }
+    .stat .stat-label { font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .stat .stat-value { display: block; margin-top: 5px; font-size: clamp(19px, 2.8vw, 24px); font-weight: 800; color: var(--brown); line-height: 1.35; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+    .stat .stat-value .yen { font-size: .64em; margin-left: 1px; font-weight: 700; }
+    .stat .stat-note { display: block; margin-top: 5px; font-size: 10.5px; color: #9a8a74; line-height: 1.6; }
+    .stat.is-main { background: var(--ink); border-color: var(--ink); }
+    .stat.is-main .stat-label { color: #f2d58e; }
+    .stat.is-main .stat-value { color: #fff; }
+    .stat.is-main .stat-note { color: rgba(255,255,255,.62); }
+    .stat.is-main.is-refund { background: #123f2a; border-color: #123f2a; }
+    .stat.is-main.is-due { background: #4a1d12; border-color: #4a1d12; }
+    .stat.is-save { background: #fff6e2; border-color: #e8cf9a; }
+    .stat.is-save .stat-value { color: #8a5a12; }
+
+    .badges { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 20px; }
+    .badge-card { padding: 12px 14px; border: 1px solid #ecdfcb; border-radius: 12px; background: #fffdf8; }
+    .badge-card .b-label { display: block; font-size: 10.8px; font-weight: 700; color: var(--muted); }
+    .badge-card .b-value { display: block; margin-top: 3px; font-size: 15px; font-weight: 800; color: var(--brown); }
+    .badge-card .b-note { display: block; margin-top: 4px; font-size: 10.4px; color: #9a8a74; line-height: 1.6; }
+    .badge-card.is-ok { border-color: #b7d7b0; background: #f4faf1; }
+    .badge-card.is-ok .b-value { color: #2f6b25; }
+    .badge-card.is-warn { border-color: #e2c98d; background: #fff9ec; }
+    .badge-card.is-warn .b-value { color: #8a5a12; }
+    .badge-card.is-off { background: #fbf7f0; }
+    .badge-card.is-off .b-value { color: #8b8073; }
+
+    .warnings { margin-top: 16px; padding: 12px 14px; border: 1px solid #e8c9a0; border-radius: 10px; background: #fff7ec; }
+    .warnings p { font-size: 12px; color: #7a4a18; line-height: 1.75; }
+    .warnings p + p { margin-top: 6px; }
+    .warnings[hidden] { display: none; }
+
+    /* ─── 内訳 ─── */
+    .breakdown-block { margin-top: 26px; }
+    .breakdown-block h3 { font-family: 'Noto Serif JP', serif; font-size: 15px; color: var(--brown); margin-bottom: 8px; }
+    .breakdown-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.breakdown { width: 100%; border-collapse: collapse; font-size: 12.5px; background: #fff; }
+    table.breakdown td { border: 1px solid #ecdfcb; padding: 9px 11px; vertical-align: top; }
+    table.breakdown td.amt { width: 8.5em; text-align: right; white-space: nowrap; font-weight: 800; color: var(--brown); font-variant-numeric: tabular-nums; }
+    table.breakdown tr.is-step td:first-child { font-weight: 800; color: #4a2c0a; }
+    table.breakdown tr.is-sub td:first-child { padding-left: 26px; color: #6b5a45; font-size: 12px; }
+    table.breakdown tr.is-sub td.amt { font-weight: 700; color: #6b5a45; font-size: 12px; }
+    table.breakdown tr.is-total td { background: #fdf3de; font-weight: 800; }
+    table.breakdown tr.is-total td.amt { font-size: 14px; }
+    table.breakdown tr.is-ref td { background: #f8f4ec; color: #7b6c58; }
+    table.breakdown tr.is-ref td.amt { color: #7b6c58; font-weight: 700; }
+    .row-note { display: block; margin-top: 3px; font-size: 10.6px; font-weight: 400; color: #9a8a74; line-height: 1.6; }
+
+    .tool-note { margin-top: 18px; padding: 12px 14px; border-radius: 10px; background: #fdf6ec; border: 1px solid #f0e0cc; font-size: 11.5px; color: #6b5a45; line-height: 1.8; }
+
+    /* ─── 解説 ─── */
+    .guide { margin-top: 46px; padding: 44px 0 56px; background: #fffdf9; border-top: 3px solid var(--gold); }
+    .guide .guide-kicker { font-size: 11px; letter-spacing: .18em; color: #a08060; font-weight: 700; margin: 0 0 8px; }
+    .guide h2 { font-family: 'Noto Serif JP', 'Noto Sans JP', serif; font-size: 20px; line-height: 1.55; color: #4a2c0a; margin: 40px 0 12px; padding-bottom: 8px; border-bottom: 1px solid #f0e0cc; }
+    .guide h2:first-of-type { margin-top: 10px; }
+    .guide h3 { font-size: 15px; color: #7a4a18; margin: 24px 0 8px; }
+    .guide p, .guide li { font-size: 14px; line-height: 1.95; color: #4b3a2a; }
+    .guide p { margin-bottom: 1.1em; }
+    .guide .guide-lead { font-size: 14.5px; color: #5a4634; background: #fff8ee; border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0; padding: 14px 16px; margin: 0 0 8px; }
+    .guide ul, .guide ol { padding-left: 1.35em; margin: 12px 0 18px; }
+    .guide li { margin-bottom: 6px; }
+    .guide .guide-table-wrap { overflow-x: auto; margin: 16px 0 20px; }
+    .guide .guide-table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+    .guide .guide-table th, .guide .guide-table td { border: 1px solid #ecdfd0; padding: 9px 10px; text-align: left; vertical-align: top; line-height: 1.8; white-space: normal; }
+    .guide .guide-table th { background: #f7eee2; color: #6b3f12; font-weight: 700; }
+    .guide .guide-formula { background: #3d1a00; color: #ffe9c9; border-radius: 10px; padding: 14px 16px; font-size: 13px; line-height: 1.9; margin: 16px 0; }
+    .guide .guide-formula strong { color: #FFD700; }
+    .guide .guide-note { background: #fff8ee; border: 1px solid #f0d9b5; border-radius: 10px; padding: 14px 16px; margin: 18px 0; }
+    .guide .guide-note p { font-size: 13px; margin: 0; }
+    .guide .guide-faq h3 { border-left: 3px solid var(--gold); padding-left: 10px; font-size: 14.5px; }
+    .guide .guide-foot { margin-top: 36px; padding-top: 16px; border-top: 1px solid #f0e0cc; }
+    .guide .guide-foot p { font-size: 12px; color: #8a7060; }
+    .guide .guide-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+    .guide .guide-nav a { display: inline-block; padding: 7px 12px; border: 1px solid #e0d0c0; border-radius: 16px; font-size: 12px; color: #8B4513; text-decoration: none; }
+    .guide .guide-nav a:hover { background: #f7eee2; }
+    .guide .source-list { font-size: 12.5px; }
+    .guide .source-list li { margin-bottom: 4px; }
+
+    /* ─── フッター ─── */
+    .site-footer { padding: 30px 0 34px; background: #3d1a00; text-align: center; }
+    .site-footer a { color: #CD853F; text-decoration: none; font-size: 13px; }
+    .site-footer a:hover { color: #f2d58e; }
+    .site-footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-bottom: 12px; }
+    .site-footer p { color: rgba(255,200,150,.55); font-size: 11px; line-height: 1.8; }
+
+    @media (max-width: 860px) {
+      .results { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { gap: 16px 16px; }
+    }
+    @media (max-width: 600px) {
+      .wrap, .wrap-narrow { width: min(100% - 26px, 1080px); }
+      .top-inner { flex-wrap: wrap; gap: 8px 16px; padding: 12px 0; }
+      .brand { font-size: 17px; white-space: nowrap; }
+      .top-nav { gap: 8px 13px; font-size: 11px; }
+      .hero { padding: 32px 0 28px; }
+      .tool-card { padding: 20px 15px 18px; border-radius: 14px; }
+      .form-grid { grid-template-columns: 1fr; gap: 15px; }
+      .results { gap: 9px; }
+      .stat { padding: 12px 11px 11px; }
+      .stat .stat-value { font-size: 18px; }
+      .badges { grid-template-columns: 1fr; }
+      table.breakdown { font-size: 12px; }
+      table.breakdown td { padding: 8px 9px; }
+      table.breakdown td.amt { width: 7.2em; }
+      .guide { padding: 32px 0 44px; margin-top: 34px; }
+      .guide h2 { font-size: 18px; margin-top: 32px; }
+      .guide p, .guide li { font-size: 13.5px; }
+      .guide .guide-table { font-size: 12px; }
+      .guide .guide-table th, .guide .guide-table td { padding: 7px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-top">
+  <div class="wrap top-inner">
+    <a class="brand" href="/" aria-label="ゆゆくりっど トップ"><span>ゆゆ</span>くりっど</a>
+    <nav class="top-nav" aria-label="主なメニュー">
+      <a href="/start.html">目的から選ぶ</a>
+      <a href="/column/">コラム</a>
+      <a href="/beginner-guide.html">はじめての方へ</a>
+      <a href="/tools/furusato/">ふるさと納税計算</a>
+      <a href="/about.html">運営者情報</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="パンくずリスト">
+  <div class="wrap">
+    <ol>
+      <li><a href="/">ホーム</a></li>
+      <li>年末調整シミュレーター2026</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="kicker">YEAR-END TAX 2026</p>
+    <h1>年末調整シミュレーター<br />2026年12月改正対応</h1>
+    <p>年収と控除を入れるだけで、令和8年分の年調年税額、還付または追加徴収の目安、改正前と比べていくら軽くなったかをその場で計算します。基礎控除104万円・給与所得控除74万円・扶養の所得要件62万円に対応。入力した金額は外部に送信されません。</p>
+    <div class="hero-tags">
+      <span class="hero-tag">令和8年分</span>
+      <span class="hero-tag">2026年12月1日施行</span>
+      <span class="hero-tag">国税庁の一次情報に準拠</span>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="tool-section">
+    <div class="wrap">
+      <noscript>
+        <p class="tool-note" style="margin:0 0 16px;">このページの計算機能はJavaScriptで動いています。JavaScriptが無効な環境では計算は動きませんが、下の解説はそのままお読みいただけます。</p>
+      </noscript>
+
+      <form class="tool-card" id="sim-form" autocomplete="off">
+        <div class="tool-head">
+          <h2>あなたの条件で、年調年税額を出す</h2>
+          <p>入力すると、その場で結果が更新されます</p>
+        </div>
+
+        <div class="presets" role="group" aria-label="よく使う条件">
+          <span>ワンタップ：</span>
+          <button type="button" class="preset" data-preset="single400">単身・年収400万円</button>
+          <button type="button" class="preset" data-preset="part130">パート・年収130万円</button>
+          <button type="button" class="preset" data-preset="coupleIdeco">共働き・iDeCo加入</button>
+          <button type="button" class="preset" data-preset="family">扶養家族あり</button>
+          <button type="button" class="preset" data-preset="wall178">年収178万円の境界</button>
+          <button type="button" class="preset" data-preset="loan">住宅ローンあり</button>
+        </div>
+
+        <!-- 1. 収入 -->
+        <div class="form-block">
+          <h3><span class="step-num">1</span>収入と、すでに天引きされた税額</h3>
+          <div class="form-grid">
+            <div class="field full">
+              <div class="field-head">
+                <label for="income-input">年間の給与収入（額面）</label>
+                <span class="field-value" id="income-display">4,000,000<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="income-input" min="0" max="99999999" step="1" value="400" inputmode="numeric" aria-label="年間の給与収入" />
+                <div class="unit-toggle" role="group" aria-label="年収の単位">
+                  <button type="button" id="unit-man" class="is-active" aria-pressed="true">万円</button>
+                  <button type="button" id="unit-yen" aria-pressed="false">円</button>
+                </div>
+              </div>
+              <input type="range" id="income-range" min="0" max="1500" step="5" value="400" aria-label="年間の給与収入（スライダー・万円）" />
+              <div class="range-limits"><span>0万円</span><span>1,500万円</span></div>
+              <p class="hint">源泉徴収票の「支払金額」です。給与収入が2,000万円を超えると年末調整の対象外になります。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="withheld">源泉徴収税額の合計（任意）</label>
+                <span class="field-value" id="withheld-display">未入力</span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="withheld" min="0" step="1000" inputmode="numeric" placeholder="例：120000" aria-describedby="withheld-hint" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint" id="withheld-hint">1〜11月に給与から引かれた所得税等の合計。入れると還付／追加徴収の目安が出ます。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="social">社会保険料の年間合計</label>
+                <span class="field-value" id="social-display">600,000<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="social" min="0" step="1000" value="600000" inputmode="numeric" disabled aria-describedby="social-hint" />
+                <span class="suffix">円</span>
+              </div>
+              <label class="check" style="margin-top:8px;">
+                <input type="checkbox" id="social-auto" checked />
+                <span>給与収入の約15%で自動計算する<span class="check-note">健康保険・厚生年金・雇用保険の本人負担の概算です。高収入では標準報酬の上限を考慮して年170万円で頭打ちにしています。実際の金額が分かる場合は外して手入力してください。</span></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 保険と掛金 -->
+        <div class="form-block">
+          <h3><span class="step-num">2</span>保険料と掛金の控除</h3>
+          <p class="block-note">控除証明書の年間支払額を入れてください。新契約（2012年1月以後）の計算式で控除額を出します。</p>
+          <div class="form-grid" id="life-fields">
+            <div class="field">
+              <div class="field-head">
+                <label for="life-general">一般の生命保険料</label>
+                <span class="field-value" id="life-general-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="life-general" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-head">
+                <label for="life-nursing">介護医療保険料</label>
+                <span class="field-value" id="life-nursing-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="life-nursing" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-head">
+                <label for="life-pension">個人年金保険料</label>
+                <span class="field-value" id="life-pension-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="life-pension" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-head">
+                <label for="quake">地震保険料</label>
+                <span class="field-value" id="quake-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="quake" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint">控除は支払額の全額、上限5万円です。</p>
+            </div>
+            <div class="field">
+              <div class="field-head">
+                <label for="ideco">iDeCo・小規模企業共済等掛金</label>
+                <span class="field-value" id="ideco-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="ideco" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint">年間の掛金合計。全額が所得控除の対象です。</p>
+            </div>
+            <div class="field">
+              <label class="check" style="margin-top:6px;">
+                <input type="checkbox" id="life-direct" />
+                <span>生命保険料控除額を直接入力する<span class="check-note">旧契約（2011年12月以前）や新旧混在のときは、控除証明書の控除額をそのまま入れます。</span></span>
+              </label>
+              <div class="input-row" id="life-direct-row" hidden style="margin-top:8px;">
+                <input type="number" id="life-direct-amount" min="0" step="1000" value="0" inputmode="numeric" aria-label="生命保険料控除額" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint" id="under23-note" hidden>23歳未満の扶養親族がいるため、一般の生命保険料は最高6万円まで控除できます（令和8・9年分の特例）。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 家族 -->
+        <div class="form-block">
+          <h3><span class="step-num">3</span>配偶者と扶養家族</h3>
+          <p class="block-note">扶養の所得要件は合計所得62万円以下（給与収入だけなら136万円以下）です。年齢と年収で控除の区分が変わります。</p>
+          <div class="form-grid">
+            <div class="field">
+              <label class="check" style="margin-top:0;">
+                <input type="checkbox" id="spouse" />
+                <span>配偶者がいる<span class="check-note">配偶者控除・配偶者特別控除の対象かどうかを判定します。</span></span>
+              </label>
+              <div class="sub-panel" id="spouse-panel" hidden>
+                <div class="field-head">
+                  <label for="spouse-income">配偶者の年間給与収入</label>
+                  <span class="field-value" id="spouse-income-display">0<span class="unit">円</span></span>
+                </div>
+                <div class="input-row">
+                  <input type="number" id="spouse-income" min="0" step="10000" value="0" inputmode="numeric" />
+                  <span class="suffix">円</span>
+                </div>
+                <label class="check" style="margin-top:8px;">
+                  <input type="checkbox" id="spouse-old" />
+                  <span>配偶者は70歳以上（老人控除対象配偶者）</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="child-1922">19〜22歳の扶養親族</label>
+                <span class="field-value"><span id="child-1922-count">0</span>人</span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="child-1922" min="0" max="10" step="1" value="0" inputmode="numeric" />
+                <span class="suffix">人</span>
+              </div>
+              <p class="hint">特定扶養親族（63万円）または特定親族特別控除の対象です。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="child-1922-income">その19〜22歳の1人あたり年収</label>
+                <span class="field-value" id="child-1922-income-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="child-1922-income" min="0" step="10000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint">136万円以下なら特定扶養、136万円超197万円以下なら特定親族特別控除です。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="child-1618">16〜18歳の扶養親族</label>
+                <span class="field-value"><span id="child-1618-count">0</span>人</span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="child-1618" min="0" max="10" step="1" value="0" inputmode="numeric" />
+                <span class="suffix">人</span>
+              </div>
+              <p class="hint">一般の扶養控除（38万円）です。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="child-23">23歳以上70歳未満の扶養親族</label>
+                <span class="field-value"><span id="child-23-count">0</span>人</span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="child-23" min="0" max="10" step="1" value="0" inputmode="numeric" />
+                <span class="suffix">人</span>
+              </div>
+              <p class="hint">一般の扶養控除（38万円）です。</p>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="child-70">70歳以上の扶養親族</label>
+                <span class="field-value"><span id="child-70-count">0</span>人</span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="child-70" min="0" max="10" step="1" value="0" inputmode="numeric" />
+                <span class="suffix">人</span>
+              </div>
+              <div class="input-row" style="margin-top:8px;">
+                <span class="suffix" style="font-size:11px;">うち同居老親等</span>
+                <input type="number" id="old-cohabit" min="0" max="10" step="1" value="0" inputmode="numeric" style="max-width:90px;" aria-label="70歳以上のうち同居老親等の人数" />
+                <span class="suffix">人</span>
+              </div>
+              <p class="hint">老人扶養は48万円、同居老親等は58万円です。</p>
+            </div>
+
+            <div class="field full">
+              <span class="field-label">あなた自身が該当するもの</span>
+              <div class="check-list">
+                <label class="check">
+                  <input type="checkbox" id="status-single-parent" />
+                  <span>ひとり親（控除35万円）<span class="check-note">生計を一にする子がいて、合計所得500万円以下の場合など。</span></span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" id="status-widow" />
+                  <span>寡婦（控除27万円）<span class="check-note">ひとり親に該当する場合は、ひとり親控除を優先します。</span></span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" id="status-student" />
+                  <span>勤労学生（控除27万円）<span class="check-note">合計所得89万円以下で、勤労以外の所得が10万円以下の学生など。</span></span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. 住宅ローン -->
+        <div class="form-block">
+          <h3><span class="step-num">4</span>住宅ローン控除（任意）</h3>
+          <div class="form-grid">
+            <div class="field">
+              <div class="field-head">
+                <label for="housing-loan">年末調整で引く税額控除額</label>
+                <span class="field-value" id="housing-loan-display">0<span class="unit">円</span></span>
+              </div>
+              <div class="input-row">
+                <input type="number" id="housing-loan" min="0" step="1000" value="0" inputmode="numeric" />
+                <span class="suffix">円</span>
+              </div>
+              <p class="hint">住宅借入金等特別控除申告書の控除額です。初年度は確定申告が必要で、年末調整では引けません。</p>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <!-- 結果 -->
+      <div class="tool-card" style="margin-top:18px;">
+        <div class="results" aria-live="polite">
+          <div class="stat is-main" id="refund-card">
+            <span class="stat-label" id="refund-label">還付の目安</span>
+            <span class="stat-value" id="out-refund">—</span>
+            <span class="stat-note" id="refund-note">源泉徴収税額を入れると計算します</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">年調年税額</span>
+            <span class="stat-value" id="out-tax">—</span>
+            <span class="stat-note">1年間に納める所得税（復興特別所得税込み）</span>
+          </div>
+          <div class="stat is-save">
+            <span class="stat-label">令和8年改正の減税</span>
+            <span class="stat-value" id="out-saved">—</span>
+            <span class="stat-note">改正前（令和7年分）の控除で計算した場合との差</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">課税所得</span>
+            <span class="stat-value" id="out-taxable">—</span>
+            <span class="stat-note">所得税の計算の土台になる金額</span>
+          </div>
+        </div>
+
+        <div class="badges" id="badges" aria-label="壁・ラインの判定"></div>
+        <div class="warnings" id="warnings" hidden></div>
+
+        <div class="breakdown-block">
+          <h3>計算の内訳</h3>
+          <div class="breakdown-wrap">
+            <table class="breakdown" aria-describedby="breakdown-note">
+              <tbody id="breakdown-body">
+                <tr><td colspan="2">計算中です</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tool-note" id="breakdown-note"><strong>端数の扱い：</strong>給与所得控除後の金額は国税庁の「年末調整等のための給与所得控除後の給与等の金額の表」に準じて1,000円未満を切り捨てています（給与収入660万円以上は1円未満切捨て）。課税所得は1,000円未満切捨て、年調年税額は100円未満切捨てです。</p>
+        </div>
+
+        <p class="tool-note"><strong>この試算の前提：</strong>令和8年分の所得税（2026年12月1日施行の税制改正後）を、給与収入だけの会社員・パートを想定して計算しています。社会保険料を自動計算した場合は給与収入の15%で概算しています。所得控除はこの画面で入力できるものだけを反映し、医療費控除・寄附金控除（ふるさと納税）・雑損控除・障害者控除などは含みません。住民税は別制度のため計算していません。実際の年調年税額は勤務先の計算や提出書類によって変わるため、結果は目安としてお使いください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide" id="guide">
+    <div class="wrap-narrow">
+      <p class="guide-kicker">GUIDE</p>
+      <p class="guide-lead">2026年分の年末調整は、12月1日に施行された税制改正を反映して行われます。何が変わったのか、上のシミュレーターの数字がどこから来ているのか、還付と追加徴収のどちらになるのかを、順番に整理します。</p>
+
+      <h2>1. 2026年12月に何が変わったか</h2>
+      <p>令和8年度税制改正による次の3つの改正が、<strong>2026年12月1日に施行され、令和8年分の所得税から適用</strong>されました。11月までの毎月の源泉徴収には変更がなく、12月の年末調整で1年分を計算し直して精算する形になります。</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr><th>項目</th><th>令和7年分（改正前）</th><th>令和8年分（改正後）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>給与所得控除の最低保障額</td><td>65万円</td><td>74万円</td></tr>
+            <tr><td>基礎控除（合計所得489万円以下）</td><td>68万円</td><td>104万円</td></tr>
+            <tr><td>扶養親族・配偶者控除の所得要件</td><td>58万円（給与収入123万円）</td><td>62万円（給与収入136万円）</td></tr>
+            <tr><td>特定親族特別控除の所得要件</td><td>58万円超123万円以下</td><td>62万円超123万円以下</td></tr>
+            <tr><td>勤労学生控除の所得要件</td><td>85万円以下</td><td>89万円以下</td></tr>
+            <tr><td>一般の生命保険料控除（23歳未満の扶養親族がいる場合）</td><td>最高4万円</td><td>最高6万円</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>基礎控除は合計所得金額によって段階的に変わります。489万円以下なら104万円、489万円超655万円以下なら67万円、655万円超2,350万円以下なら62万円です。2,350万円を超えると48万円、2,400万円超は32万円、2,450万円超は16万円、2,500万円超は0円になります。</p>
+      <div class="guide-note">
+        <p><strong>「年収の壁」が上がった理由：</strong>給与所得控除の最低額が9万円、基礎控除が最大36万円上がったことで、単身・ほかに所得控除がない人の課税最低限は160万円から178万円になりました。パートで働く人の調整をしやすくするための改正です。</p>
+      </div>
+
+      <h2>2. シミュレーターの計算の流れ</h2>
+      <p>年末調整の年税額（年調年税額）は、次の7ステップで求めます。国税庁「令和8年分 年末調整のしかた」の手順に沿ったものです。</p>
+      <div class="guide-formula">
+        ① 給与収入<br />
+        − 給与所得控除 ＝ <strong>② 給与所得控除後の金額</strong>（所得金額調整控除があれば差し引く）<br />
+        − 所得控除の合計（基礎控除・社会保険料・生命保険料・地震保険料・iDeCo・配偶者・扶養など）<br />
+        ＝ <strong>④ 課税所得</strong>（1,000円未満切捨て）<br />
+        × 税率 − 控除額 ＝ <strong>⑤ 算出所得税額</strong><br />
+        − 住宅ローン控除 ＝ <strong>⑥ 年調所得税額</strong><br />
+        × 102.1%（復興特別所得税）＝ <strong>⑦ 年調年税額</strong>（100円未満切捨て）
+      </div>
+      <p>給与所得控除は、給与収入が220万円以下なら74万円、220万円超360万円以下なら「収入×30%＋8万円」、360万円超660万円以下なら「収入×20%＋44万円」、660万円超850万円以下なら「収入×10%＋110万円」、850万円超は195万円です。</p>
+      <p>所得控除のうち、基礎控除だけは「合計所得金額」で額が決まります。合計所得金額は、給与所得控除後の金額から所得金額調整控除を引いた金額です。給与収入が850万円を超え、23歳未満の扶養親族がいる場合は、所得金額調整控除（最大15万円）も差し引かれます。</p>
+      <div class="guide-note">
+        <p><strong>復興特別所得税：</strong>基準所得税額に2.1%を掛けたものです。年調年税額は「年調所得税額×102.1%」の100円未満を切り捨てて求めます。令和9年分以後は防衛特別所得税（1%）と復興特別所得税（1.1%）に分かれますが、合計2.1%で計算方法は変わりません。</p>
+      </div>
+
+      <h2>3. 「178万円の壁」と「136万円の壁」</h2>
+      <p>ニュースでよく聞く「壁」は、制度が違うものが混ざっています。所得税の話と、社会保険の話を分けて考えるのが出発点です。</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr><th>ライン</th><th>内容</th><th>2026年分の目安</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>所得税がかからないライン</td><td>給与所得控除74万円＋基礎控除104万円</td><td>給与収入178万円以下（単身・他の所得控除なし）</td></tr>
+            <tr><td>扶養・配偶者控除のライン</td><td>扶養親族等の合計所得62万円以下</td><td>給与収入136万円以下</td></tr>
+            <tr><td>配偶者特別控除のライン</td><td>配偶者の合計所得62万円超133万円以下</td><td>給与収入136万円超207万円以下</td></tr>
+            <tr><td>特定親族特別控除のライン</td><td>19〜22歳・合計所得62万円超123万円以下</td><td>給与収入136万円超197万円以下</td></tr>
+            <tr><td>社会保険の扶養</td><td>健康保険の被扶養者に入れるか（所得税とは別制度）</td><td>年収130万円が目安（状況により異なる）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>税金の「壁」は、控除の合計が所得を上回るかどうかで決まります。社会保険料やiDeCoの掛金を払っている人は、その分だけ課税所得が減るので、所得税が0円になる年収は178万円より高くなります。逆に、178万円を少し超えても、社会保険料などの控除で課税所得が0円になることはあります。</p>
+      <p>一方、<strong>社会保険の扶養に入れるかどうかは、税の壁とは別</strong>です。会社の健康保険組合によって判定が異なり、130万円の壁を超えると自分で保険料を払うことになります。このツールは所得税だけを計算しているので、勤務先や保険者の案内も合わせて確認してください。</p>
+
+      <h2>4. 扶養・配偶者控除の区分</h2>
+      <p>扶養控除は、扶養親族の年齢で控除額が変わります。19〜22歳は特定扶養親族として63万円と厚く、70歳以上は老人扶養親族として48万円（同居老親等は58万円）です。</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr><th>区分</th><th>年齢の目安</th><th>控除額</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>一般の控除対象扶養親族</td><td>16歳以上19歳未満、23歳以上70歳未満</td><td>38万円</td></tr>
+            <tr><td>特定扶養親族</td><td>19歳以上23歳未満</td><td>63万円</td></tr>
+            <tr><td>老人扶養親族</td><td>70歳以上（同居老親等以外）</td><td>48万円</td></tr>
+            <tr><td>同居老親等</td><td>70歳以上で同居</td><td>58万円</td></tr>
+            <tr><td>特定親族特別控除</td><td>19歳以上23歳未満で合計所得62万円超123万円以下</td><td>最大63万円（所得に応じて減る）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>19〜22歳の子どもがアルバイトで年収136万円を超えると、扶養控除（63万円）から特定親族特別控除に変わり、控除額は所得に応じて63万円から3万円まで減っていきます。年収197万円を超えると控除はなくなります。この境界は、子ども本人の所得税がかかるかどうかとは別の判定です。</p>
+
+      <h2>5. 還付か、追加徴収か</h2>
+      <p>年末調整は、1年間に天引きした税額と、1年間に納めるべき税額の差を精算する手続きです。源泉徴収税額の合計が年調年税額より多ければ還付、少なければ追加徴収になります。</p>
+      <ul>
+        <li><strong>還付になりやすい人</strong>：年の途中で扶養家族が増えた、生命保険料控除の申告を忘れていた、iDeCoを始めた、収入が前年より下がった人。</li>
+        <li><strong>追加徴収になりやすい人</strong>：副業の所得が20万円を超えた、扶養から外れる家族がいる、前年に扶養控除を受けすぎていた人。</li>
+      </ul>
+      <p>源泉徴収票の「源泉徴収税額」欄は、年末調整後の確定した税額です。12月の給与明細と合わせて確認すると、精算の結果が分かります。所得税が0円の人でも、住民税の通知は別に届きます。</p>
+      <div class="guide-note">
+        <p><strong>年末調整でできない控除：</strong>医療費控除、寄附金控除（ふるさと納税）、雑損控除、住宅ローン控除の初年度は確定申告が必要です。生命保険料控除の証明書を出し忘れた場合も、翌年1月1日から5年間は還付申告できます。</p>
+      </div>
+
+      <h2>6. よくある質問</h2>
+      <div class="guide-faq">
+        <h3>この金額は実際の年末調整と一致しますか</h3>
+        <p>一致しないことがあります。このツールは令和8年分の税制（2026年12月1日施行）をもとにした概算です。社会保険料を給与収入の15%で自動計算している場合は実際の控除額と差が出ますし、給与所得控除後の金額は国税庁の表に準じて1,000円単位（給与収入660万円以上は1円単位）で計算しています。源泉徴収票と控除証明書の金額で確認してください。</p>
+
+        <h3>源泉徴収税額はどこを見ればいいですか</h3>
+        <p>勤務先から届く給与所得の源泉徴収票の「源泉徴収税額」欄です。年末調整前の時点では、1月から11月までに給与から天引きされた所得税と復興特別所得税の合計額を入れます。12月の給与で精算されるため、最終的な年調年税額と比べた差が還付または追加徴収の目安になります。</p>
+
+        <h3>還付になるか追加徴収になるかはどう決まりますか</h3>
+        <p>1年間に天引きされた税額（源泉徴収税額）と年調年税額を比べます。天引き額のほうが多ければ差額が還付され、少なければ差額を12月の給与から徴収されます。扶養家族の増加、保険料控除の追加、iDeCoの開始などがあると還付になりやすく、扶養から外れる家族がいた場合や副業の所得がある場合は追加徴収になりやすいです。</p>
+
+        <h3>178万円の壁とは何ですか</h3>
+        <p>給与収入から給与所得控除74万円を引いた給与所得が、基礎控除104万円以下になるラインです。単身でほかに所得控除がなければ、給与収入178万円以下で所得税はかかりません。2026年分からこのラインが160万円から178万円に上がりました。</p>
+
+        <h3>136万円の壁とは何ですか</h3>
+        <p>扶養控除や配偶者控除の対象になる所得要件が合計所得62万円以下に上がったことに伴うラインです。給与収入だけなら136万円以下（136万円−給与所得控除74万円＝62万円）が目安になります。社会保険の扶養に入れる目安とされる年収130万円とは別の制度です。</p>
+
+        <h3>住民税も同じ計算になりますか</h3>
+        <p>住民税は所得税とは別の制度で、控除額や税率、適用される年度が異なります。このツールは所得税（年末調整の年調年税額）だけを計算しています。住民税の金額はお住まいの自治体の税額決定通知書などで確認してください。</p>
+
+        <h3>iDeCoの掛金は全額控除できますか</h3>
+        <p>会社員のiDeCo（個人型年金加入者掛金）は小規模企業共済等掛金控除の対象で、その年に支払った掛金の全額を所得から引けます。年末調整では保険料控除申告書に記入し、掛金払込証明書を添付します。このツールでは年間の掛金合計を入力してください。</p>
+
+        <h3>生命保険の旧契約はどう入力しますか</h3>
+        <p>このツールの生命保険料の欄は2012年1月以後に結んだ新契約向けです。2011年12月以前の旧契約がある場合や、新旧が混在している場合は「生命保険料控除額を直接入力する」を選び、保険料控除証明書に記載された控除額をそのまま入れてください。</p>
+      </div>
+
+      <h2>7. 計算の根拠にした一次情報</h2>
+      <p>このツールの控除額・計算式は、次の国税庁の公表資料に基づいています。制度は改正されることがあるため、実際の申告・年末調整の際は最新の資料と勤務先の案内を確認してください。</p>
+      <ul class="source-list">
+        <li><a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">No.1410 給与所得控除</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm" target="_blank" rel="noopener">No.1199 基礎控除</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1800.htm" target="_blank" rel="noopener">No.1800 パート収入はいくらまで所得税がかからないか</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener">No.1180 扶養控除</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1177.htm" target="_blank" rel="noopener">No.1177 特定親族特別控除</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm" target="_blank" rel="noopener">No.1191 配偶者控除</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1195.htm" target="_blank" rel="noopener">No.1195 配偶者特別控除</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1140.htm" target="_blank" rel="noopener">No.1140 生命保険料控除</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1145.htm" target="_blank" rel="noopener">No.1145 地震保険料控除</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">No.1135 小規模企業共済等掛金控除</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2662.htm" target="_blank" rel="noopener">No.2662 年末調整のしかた</a>／<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/01.htm" target="_blank" rel="noopener">令和8年分 年末調整のしかた</a></li>
+      </ul>
+
+      <div class="guide-note">
+        <p><strong>計算と解説について：</strong>結果は入力条件にもとづく機械的な試算で、特定の保険商品や運用方法を推奨するものではありません。実際の年調年税額は、勤務先が確認した控除額や提出書類によって変わります。最終的な税額は源泉徴収票や税務署の案内で確認してください。</p>
+      </div>
+
+      <nav class="guide-nav" aria-label="関連ページ">
+        <a href="/">ゆゆくりっど トップ</a>
+        <a href="/column/year-end-adjustment-2026.html">2026年の年末調整で変わったこと</a>
+        <a href="/column/ideco-2026-reform.html">iDeCoの2026年12月改正</a>
+        <a href="/column/side-job-200k-tax-guide.html">副業の所得20万円ルール</a>
+        <a href="/tools/furusato/">ふるさと納税 控除上限額計算</a>
+        <a href="/glossary.html">用語集</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ゆゆくりっど トップ</a>
+      <a href="/column/">コラム</a>
+      <a href="/start.html">目的から選ぶ</a>
+      <a href="/tools/furusato/">ふるさと納税計算</a>
+      <a href="/about.html">運営者情報</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+    </div>
+    <p>© 2026 ゆゆくりっど ／ 計算結果は目安です。税額は源泉徴収票や税務署の案内でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="/tools/year-end-adjustment/calc.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var YEA = window.YEA;
+
+  var DEFAULTS = {
+    income: 4000000,
+    withheld: '',
+    socialAuto: true,
+    social: 600000,
+    lifeGeneral: 0,
+    lifeNursing: 0,
+    lifePension: 0,
+    lifeDirect: false,
+    lifeDirectAmount: 0,
+    quake: 0,
+    ideco: 0,
+    spouse: false,
+    spouseIncome: 0,
+    spouseOld: false,
+    child1922: 0,
+    child1922Income: 0,
+    child1618: 0,
+    child23: 0,
+    child70: 0,
+    oldCohabit: 0,
+    statusSingleParent: false,
+    statusWidow: false,
+    statusStudent: false,
+    housingLoan: 0
+  };
+
+  var PRESETS = {
+    single400: { income: 4000000 },
+    part130: { income: 1300000, socialAuto: false, social: 0 },
+    coupleIdeco: { income: 5000000, spouse: true, spouseIncome: 3000000, ideco: 240000 },
+    family: { income: 6000000, spouse: true, spouseIncome: 1300000, child1618: 1, child1922: 1, child1922Income: 0 },
+    wall178: { income: 1780000 },
+    loan: { income: 6000000, housingLoan: 200000 }
+  };
+
+  var incomeUnit = 'man';
+
+  function yen(n) {
+    return Math.round(n).toLocaleString('ja-JP');
+  }
+
+  function yenHtml(n) {
+    return yen(n) + '<span class="yen">円</span>';
+  }
+
+  function setValue(id, value) {
+    $(id).value = value;
+  }
+
+  function setIncome(amount) {
+    var v = Math.max(0, Math.min(99999999, Math.round(amount)));
+    var input = $('income-input');
+    input.value = incomeUnit === 'man' ? Math.round(v / 10000 * 10) / 10 : v;
+    $('income-range').value = Math.min(1500, Math.round(v / 10000));
+    $('income-display').innerHTML = yen(v) + '<span class="unit">円</span>';
+  }
+
+  function readIncome() {
+    var raw = parseFloat($('income-input').value);
+    if (isNaN(raw) || raw < 0) raw = 0;
+    return incomeUnit === 'man' ? Math.round(raw * 10000) : Math.round(raw);
+  }
+
+  function readInputs() {
+    var income = readIncome();
+    var withheldRaw = $('withheld').value.trim();
+    var withheld = withheldRaw === '' ? null : Math.round(Number(withheldRaw));
+    if (withheld !== null && (isNaN(withheld) || withheld < 0)) withheld = null;
+    return {
+      income: income,
+      withheld: withheld,
+      socialAuto: $('social-auto').checked,
+      social: Math.max(0, Math.round(Number($('social').value) || 0)),
+      lifeGeneral: Math.max(0, Math.round(Number($('life-general').value) || 0)),
+      lifeNursing: Math.max(0, Math.round(Number($('life-nursing').value) || 0)),
+      lifePension: Math.max(0, Math.round(Number($('life-pension').value) || 0)),
+      lifeDirect: $('life-direct').checked,
+      lifeDirectAmount: Math.max(0, Math.round(Number($('life-direct-amount').value) || 0)),
+      quake: Math.max(0, Math.round(Number($('quake').value) || 0)),
+      ideco: Math.max(0, Math.round(Number($('ideco').value) || 0)),
+      spouse: $('spouse').checked,
+      spouseIncome: Math.max(0, Math.round(Number($('spouse-income').value) || 0)),
+      spouseOld: $('spouse-old').checked,
+      child1922: Math.max(0, Math.round(Number($('child-1922').value) || 0)),
+      child1922Income: Math.max(0, Math.round(Number($('child-1922-income').value) || 0)),
+      child1618: Math.max(0, Math.round(Number($('child-1618').value) || 0)),
+      child23: Math.max(0, Math.round(Number($('child-23').value) || 0)),
+      child70: Math.max(0, Math.round(Number($('child-70').value) || 0)),
+      oldCohabit: Math.max(0, Math.round(Number($('old-cohabit').value) || 0)),
+      statusSingleParent: $('status-single-parent').checked,
+      statusWidow: $('status-widow').checked,
+      statusStudent: $('status-student').checked,
+      housingLoan: Math.max(0, Math.round(Number($('housing-loan').value) || 0))
+    };
+  }
+
+  function salaryFormula(income) {
+    if (income <= 2200000) return '最低保障額 74万円';
+    if (income <= 3600000) return '収入×30%＋8万円';
+    if (income <= 6600000) return '収入×20%＋44万円';
+    if (income <= 8500000) return '収入×10%＋110万円';
+    return '上限 195万円';
+  }
+
+  function rowsFor(result) {
+    var c = result.current;
+    var p = result.previous;
+    var rows = [];
+
+    rows.push('<tr class="is-step"><td>① 給与収入</td><td class="amt">' + yen(c.income) + '円</td></tr>');
+    rows.push('<tr class="is-step"><td>② 給与所得控除後の金額<span class="row-note">給与所得控除 ' + yen(c.salaryDeduction) + '円（' + salaryFormula(c.income) + '）を差し引いた額。' + (c.incomeAdjustment > 0 ? '所得金額調整控除 ' + yen(c.incomeAdjustment) + '円を反映。' : '') + '</span></td><td class="amt">' + yen(c.totalIncome) + '円</td></tr>');
+    rows.push('<tr class="is-step is-total"><td>③ 所得控除の合計</td><td class="amt">' + yen(c.deductionTotal) + '円</td></tr>');
+
+    rows.push('<tr class="is-sub"><td>基礎控除<span class="row-note">合計所得金額 ' + yen(c.totalIncome) + '円に応じた額</span></td><td class="amt">' + yen(c.basic) + '円</td></tr>');
+    rows.push('<tr class="is-sub"><td>社会保険料控除<span class="row-note">' + (result.socialAuto ? '給与収入の15%で概算' : '入力値') + '</span></td><td class="amt">' + yen(c.social) + '円</td></tr>');
+    if (c.life > 0) rows.push('<tr class="is-sub"><td>生命保険料控除</td><td class="amt">' + yen(c.life) + '円</td></tr>');
+    if (c.quake > 0) rows.push('<tr class="is-sub"><td>地震保険料控除</td><td class="amt">' + yen(c.quake) + '円</td></tr>');
+    if (c.ideco > 0) rows.push('<tr class="is-sub"><td>小規模企業共済等掛金控除（iDeCo）</td><td class="amt">' + yen(c.ideco) + '円</td></tr>');
+    if (c.spouse.amount > 0) rows.push('<tr class="is-sub"><td>' + c.spouse.label + '<span class="row-note">' + c.spouse.detail + '</span></td><td class="amt">' + yen(c.spouse.amount) + '円</td></tr>');
+    for (var i = 0; i < c.dependentItems.length; i++) {
+      var d = c.dependentItems[i];
+      rows.push('<tr class="is-sub"><td>' + d.label + ' ' + d.count + '人<span class="row-note">' + (d.note || '') + '</span></td><td class="amt">' + yen(d.amount) + '円</td></tr>');
+    }
+    if (c.statusAmount > 0) rows.push('<tr class="is-sub"><td>' + c.statusLabels.join('＋') + '</td><td class="amt">' + yen(c.statusAmount) + '円</td></tr>');
+
+    rows.push('<tr class="is-step"><td>④ 課税所得<span class="row-note">②−③を1,000円未満切捨て</span></td><td class="amt">' + yen(c.taxable) + '円</td></tr>');
+    rows.push('<tr class="is-step"><td>⑤ 算出所得税額<span class="row-note">課税所得×' + (c.rate * 100) + '%−' + yen(c.bracketSubtract) + '円</span></td><td class="amt">' + yen(c.calculatedTax) + '円</td></tr>');
+    if (c.housingLoanInput > 0) {
+      rows.push('<tr class="is-sub"><td>住宅ローン控除<span class="row-note">控除できるのは算出所得税額まで</span></td><td class="amt">−' + yen(c.housingLoanApplied) + '円</td></tr>');
+    }
+    rows.push('<tr class="is-step"><td>⑥ 年調所得税額</td><td class="amt">' + yen(c.incomeTaxAfterLoan) + '円</td></tr>');
+    rows.push('<tr class="is-step is-total"><td>⑦ 年調年税額<span class="row-note">⑥×102.1%（復興特別所得税）を100円未満切捨て</span></td><td class="amt">' + yen(c.finalTax) + '円</td></tr>');
+    rows.push('<tr class="is-ref"><td>参考：改正前（令和7年分）の年調年税額<span class="row-note">同じ入力で、給与所得控除65万円・基礎控除の令和7年分表・扶養58万円で計算した場合</span></td><td class="amt">' + yen(p.finalTax) + '円</td></tr>');
+    if (result.withheld !== null) {
+      rows.push('<tr class="is-ref"><td>参考：すでに天引きされた税額<span class="row-note">' + (result.refund >= 0 ? '年調年税額より多いので還付' : '年調年税額より少ないので追加徴収') + '</span></td><td class="amt">' + yen(result.withheld) + '円</td></tr>');
+    }
+    return rows.join('');
+  }
+
+  function render() {
+    var input = readInputs();
+    var result = YEA.calculate(input);
+    var c = result.current;
+
+    // 自動計算の表示を同期
+    if (input.socialAuto) {
+      setValue('social', Math.min(Math.round(input.income * 0.15), 1700000));
+    }
+    $('social').disabled = input.socialAuto;
+    $('social-display').innerHTML = yen(c.social) + '<span class="unit">円</span>';
+
+    $('withheld-display').textContent = result.withheld === null ? '未入力' : yen(result.withheld) + '円';
+    $('life-general-display').innerHTML = yen(input.lifeGeneral) + '<span class="unit">円</span>';
+    $('life-nursing-display').innerHTML = yen(input.lifeNursing) + '<span class="unit">円</span>';
+    $('life-pension-display').innerHTML = yen(input.lifePension) + '<span class="unit">円</span>';
+    $('quake-display').innerHTML = yen(input.quake) + '<span class="unit">円</span>';
+    $('ideco-display').innerHTML = yen(input.ideco) + '<span class="unit">円</span>';
+    $('spouse-income-display').innerHTML = yen(input.spouseIncome) + '<span class="unit">円</span>';
+    $('child-1922-income-display').innerHTML = yen(input.child1922Income) + '<span class="unit">円</span>';
+    $('housing-loan-display').innerHTML = yen(input.housingLoan) + '<span class="unit">円</span>';
+    $('child-1922-count').textContent = input.child1922;
+    $('child-1618-count').textContent = input.child1618;
+    $('child-23-count').textContent = input.child23;
+    $('child-70-count').textContent = input.child70;
+
+    // 結果カード
+    if (result.withheld === null) {
+      $('refund-label').textContent = '還付の目安';
+      $('out-refund').textContent = '—';
+      $('refund-note').textContent = '源泉徴収税額を入れると計算します';
+      $('refund-card').classList.remove('is-refund', 'is-due');
+    } else if (result.refund > 0) {
+      $('refund-label').textContent = '還付の目安';
+      $('out-refund').innerHTML = yenHtml(result.refund);
+      $('refund-note').textContent = '天引きされた税額より年調年税額が少ない分';
+      $('refund-card').classList.add('is-refund');
+      $('refund-card').classList.remove('is-due');
+    } else if (result.refund < 0) {
+      $('refund-label').textContent = '追加徴収の目安';
+      $('out-refund').innerHTML = yenHtml(Math.abs(result.refund));
+      $('refund-note').textContent = '12月の給与から徴収される差額';
+      $('refund-card').classList.add('is-due');
+      $('refund-card').classList.remove('is-refund');
+    } else {
+      $('refund-label').textContent = '精算額';
+      $('out-refund').innerHTML = '0<span class="yen">円</span>';
+      $('refund-note').textContent = '還付も追加徴収もありません';
+      $('refund-card').classList.remove('is-refund', 'is-due');
+    }
+
+    $('out-tax').innerHTML = yenHtml(c.finalTax);
+    $('out-taxable').innerHTML = yenHtml(c.taxable);
+
+    if (result.saved > 0) {
+      $('out-saved').innerHTML = yenHtml(result.saved);
+    } else {
+      $('out-saved').innerHTML = '0<span class="yen">円</span>';
+    }
+
+    // 壁バッジ
+    var badgeHtml = '';
+    for (var i = 0; i < result.badges.length; i++) {
+      var b = result.badges[i];
+      badgeHtml += '<div class="badge-card is-' + b.status + '"><span class="b-label">' + b.label + '</span><span class="b-value">' + b.value + '</span><span class="b-note">' + b.note + '</span></div>';
+    }
+    $('badges').innerHTML = badgeHtml;
+
+    // 注意
+    if (result.warnings.length) {
+      $('warnings').hidden = false;
+      $('warnings').innerHTML = result.warnings.map(function (w) { return '<p>※ ' + w + '</p>'; }).join('');
+    } else {
+      $('warnings').hidden = true;
+      $('warnings').innerHTML = '';
+    }
+
+    $('breakdown-body').innerHTML = rowsFor(result);
+
+    $('under23-note').hidden = !(input.child1922 > 0 || input.child1618 > 0);
+  }
+
+  /* 単位切り替え */
+  $('unit-man').addEventListener('click', function () {
+    if (incomeUnit === 'man') return;
+    var amount = readIncome();
+    incomeUnit = 'man';
+    $('unit-man').classList.add('is-active');
+    $('unit-man').setAttribute('aria-pressed', 'true');
+    $('unit-yen').classList.remove('is-active');
+    $('unit-yen').setAttribute('aria-pressed', 'false');
+    setIncome(amount);
+    render();
+  });
+  $('unit-yen').addEventListener('click', function () {
+    if (incomeUnit === 'yen') return;
+    var amount = readIncome();
+    incomeUnit = 'yen';
+    $('unit-yen').classList.add('is-active');
+    $('unit-yen').setAttribute('aria-pressed', 'true');
+    $('unit-man').classList.remove('is-active');
+    $('unit-man').setAttribute('aria-pressed', 'false');
+    setIncome(amount);
+    render();
+  });
+
+  /* 年収のスライダーと入力 */
+  $('income-range').addEventListener('input', function () {
+    setIncome(Number(this.value) * 10000);
+    render();
+  });
+  $('income-input').addEventListener('input', function () {
+    var amount = readIncome();
+    $('income-range').value = Math.min(1500, Math.round(amount / 10000));
+    $('income-display').innerHTML = yen(amount) + '<span class="unit">円</span>';
+    render();
+  });
+
+  /* 配偶者・生命保険の表示切り替え */
+  $('spouse').addEventListener('change', function () {
+    $('spouse-panel').hidden = !this.checked;
+    render();
+  });
+  $('life-direct').addEventListener('change', function () {
+    $('life-direct-row').hidden = !this.checked;
+    document.querySelectorAll('#life-fields .field:nth-child(-n+3)').forEach(function (el) {
+      el.style.opacity = this.checked ? '.45' : '1';
+    }, this);
+    render();
+  });
+
+  /* プリセット */
+  document.querySelectorAll('.preset').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var preset = PRESETS[this.getAttribute('data-preset')] || {};
+      var merged = Object.assign({}, DEFAULTS, preset);
+      incomeUnit = 'man';
+      $('unit-man').classList.add('is-active');
+      $('unit-man').setAttribute('aria-pressed', 'true');
+      $('unit-yen').classList.remove('is-active');
+      $('unit-yen').setAttribute('aria-pressed', 'false');
+
+      setValue('withheld', merged.withheld);
+      $('social-auto').checked = merged.socialAuto;
+      setValue('social', merged.social);
+      setValue('life-general', merged.lifeGeneral);
+      setValue('life-nursing', merged.lifeNursing);
+      setValue('life-pension', merged.lifePension);
+      $('life-direct').checked = merged.lifeDirect;
+      setValue('life-direct-amount', merged.lifeDirectAmount);
+      setValue('quake', merged.quake);
+      setValue('ideco', merged.ideco);
+      $('spouse').checked = merged.spouse;
+      setValue('spouse-income', merged.spouseIncome);
+      $('spouse-old').checked = merged.spouseOld;
+      setValue('child-1922', merged.child1922);
+      setValue('child-1922-income', merged.child1922Income);
+      setValue('child-1618', merged.child1618);
+      setValue('child-23', merged.child23);
+      setValue('child-70', merged.child70);
+      setValue('old-cohabit', merged.oldCohabit);
+      $('status-single-parent').checked = merged.statusSingleParent;
+      $('status-widow').checked = merged.statusWidow;
+      $('status-student').checked = merged.statusStudent;
+      setValue('housing-loan', merged.housingLoan);
+
+      $('spouse-panel').hidden = !merged.spouse;
+      $('life-direct-row').hidden = !merged.lifeDirect;
+
+      setIncome(merged.income);
+      render();
+    });
+  });
+
+  /* Enterキーでページが再読み込みされないようにする */
+  $('sim-form').addEventListener('submit', function (e) { e.preventDefault(); render(); });
+
+  /* 初回 */
+  setIncome(DEFAULTS.income);
+  render();
+})();
+</script>
+</body>
+</html>

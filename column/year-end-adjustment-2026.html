@@ -20,6 +20,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/column.css">
+  <style>
+    .tool-cta { margin: 0 0 1.8em; padding: 22px 24px; border: 1px solid #e0c98d; border-radius: 14px; background: linear-gradient(160deg, #fffdf8 0%, #fbf1dd 100%); }
+    .tool-cta-kicker { margin: 0 0 4px; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: #a8822c; }
+    .tool-cta-title { margin: 0 0 6px; font-family: "Noto Serif JP", serif; font-size: 17px; font-weight: 700; color: #3d1a00; line-height: 1.55; }
+    .tool-cta-text { margin: 0 0 14px; font-size: 13px; line-height: 1.85; color: #5a4634; }
+    .tool-cta-btn { display: inline-block; padding: 10px 18px; border-radius: 999px; background: #0a1628; color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; }
+    .tool-cta-btn:hover { background: #172942; color: #f2d58e; }
+    @media (max-width: 600px) { .tool-cta { padding: 18px 16px; } .tool-cta-title { font-size: 15.5px; } }
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,7 +36,7 @@
     "headline": "年末調整は2026年12月1日から変わる｜基礎控除104万円・扶養の所得要件62万円と12月に出す書類",
     "description": "令和8年度税制改正で基礎控除・給与所得控除の最低保障額・扶養親族等の所得要件が2026年12月1日に変わることを前提に、年末調整で精算できる控除と確定申告に回す控除、12月に出す申告書の書き方、副業がある人の扱いを整理した解説記事です。",
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-01",
+    "dateModified": "2026-12-04",
     "inLanguage": "ja",
     "mainEntityOfPage": "https://yuyukrid.github.io/column/year-end-adjustment-2026.html",
     "author": { "@type": "Person", "name": "牛山雄太（ゆゆし）", "url": "https://yuyukrid.github.io/about.html" },
@@ -79,6 +88,7 @@
     <p class="article-lead">令和8年度税制改正で、<strong>基礎控除の引上げ・給与所得控除の最低保障額の引上げ・扶養親族等の所得要件の改正</strong>が<strong>2026年12月1日</strong>に施行されます。つまり<strong>今年の年末調整は、新しい金額で計算される最初の年</strong>です。11月の給与で精算を終えた会社や、年の途中で退職した人は、差額を確定申告で取り戻すことになります。12月に出す書類のどこが変わるのか、何が年末調整で済んで何が確定申告に回るのかを整理します。</p>
     <div class="article-meta">
       <span>公開：<strong>2026年12月1日</strong></span>
+      <span>更新：<strong>2026年12月4日</strong></span>
       <span>運営者：牛山雄太（ゆゆし）</span>
       <span>読了目安：約9分</span>
     </div>
@@ -89,6 +99,13 @@
   <div class="container-narrow article-body">
 
     <p>年末調整は毎年同じ書類を出せば済むように見えますが、制度が動いた年は金額が変わります。2026年分がまさにその年です。覚えるべきは金額そのものより、<strong>「自分の合計所得金額はいくらか」「どこまでが年末調整で、どこからが確定申告か」</strong>の2点です。計算は断りのない限り<strong>試算例</strong>です。</p>
+
+    <div class="tool-cta">
+      <p class="tool-cta-kicker">無料シミュレーター</p>
+      <p class="tool-cta-title">自分の年収で、2026年分の年調年税額を出してみる</p>
+      <p class="tool-cta-text">基礎控除104万円・給与所得控除74万円に対応。年収と控除を入れるだけで、年調年税額、還付または追加徴収の目安、改正前と比べた減税額がその場で分かります。</p>
+      <a class="tool-cta-btn" href="/tools/year-end-adjustment/">年末調整シミュレーターを開く →</a>
+    </div>
 
     <div class="toc">
       <p>この記事の目次</p>
@@ -168,6 +185,7 @@
     <div class="point-box">
       <span class="point-title">試算例：給与収入500万円・副業なし</span>
       <p>給与所得は、給与所得控除（500万円×20%＋44万円＝144万円）を引いて356万円。合計所得356万円は「489万円以下」なので基礎控除は104万円で、令和7年分の68万円より36万円多く引けます。所得税率10%と仮定すると所得税は年約3.6万円軽くなる計算です（所得税だけを見た試算例で、住民税は別の制度で計算されます）。</p>
+      <p>同じ計算を自分の年収・家族構成で確かめたい場合は、<a href="/tools/year-end-adjustment/">年末調整シミュレーター</a>に数字を入れると、還付か追加徴収かの目安まで出ます。</p>
     </div>
 
     <h2 id="fuyou">5. 扶養の所得要件は62万円</h2>
