@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-02T21:40:55.007Z",
+  "updatedAt": "2026-12-05T07:58:39.478Z",
   "videos": [
+    {
+      "id": "4hNAF8T457c",
+      "title": "年末調整、12月から変わってた｜基礎控除104万円・扶養136万円・所得税178万円【2026年12月1日改正】",
+      "url": "https://www.youtube.com/shorts/4hNAF8T457c",
+      "thumbnail": "https://i1.ytimg.com/vi/4hNAF8T457c/hqdefault.jpg",
+      "published": "2026-12-04T12:39:41+00:00",
+      "dateLabel": "2026.12.04"
+    },
     {
       "id": "0Qno65y3JqM",
       "title": "【後宮ミステリー】皇后の襟に仕込まれた一本の針…衣装係の娘が後宮の嘘を縫いほどく #Shorts",
@@ -42,14 +50,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/Z7WEmx8uyGA/hqdefault.jpg",
       "published": "2026-11-30T06:35:21+00:00",
       "dateLabel": "2026.11.30"
-    },
-    {
-      "id": "PiUekJ_g6JM",
-      "title": "有料noteが初日で「noteマネー」にピックアップされました🎉",
-      "url": "https://www.youtube.com/shorts/PiUekJ_g6JM",
-      "thumbnail": "https://i1.ytimg.com/vi/PiUekJ_g6JM/hqdefault.jpg",
-      "published": "2026-11-29T13:14:15+00:00",
-      "dateLabel": "2026.11.29"
     }
   ]
 }
