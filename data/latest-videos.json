@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-05T07:58:39.478Z",
+  "updatedAt": "2026-12-06T07:45:35.492Z",
   "videos": [
+    {
+      "id": "8igFU8rg3xo",
+      "title": "iDeCoの上限が12月から変わった｜松井証券のiDeCo 手数料186円・商品44種類 #PR",
+      "url": "https://www.youtube.com/shorts/8igFU8rg3xo",
+      "thumbnail": "https://i1.ytimg.com/vi/8igFU8rg3xo/hqdefault.jpg",
+      "published": "2026-12-06T02:57:21+00:00",
+      "dateLabel": "2026.12.06"
+    },
     {
       "id": "4hNAF8T457c",
       "title": "年末調整、12月から変わってた｜基礎控除104万円・扶養136万円・所得税178万円【2026年12月1日改正】",
@@ -42,14 +50,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/R-RiYFukYN8/hqdefault.jpg",
       "published": "2026-11-30T22:57:04+00:00",
       "dateLabel": "2026.12.01"
-    },
-    {
-      "id": "Z7WEmx8uyGA",
-      "title": "月1万・3万・5万円を新NISAで20年積み立てたら？年利5%でいくらになるか計算してみた #新NISA #積立投資 #資産形成",
-      "url": "https://www.youtube.com/shorts/Z7WEmx8uyGA",
-      "thumbnail": "https://i3.ytimg.com/vi/Z7WEmx8uyGA/hqdefault.jpg",
-      "published": "2026-11-30T06:35:21+00:00",
-      "dateLabel": "2026.11.30"
     }
   ]
 }
