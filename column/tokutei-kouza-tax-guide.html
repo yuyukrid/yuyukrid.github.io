@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="証券口座を開くときの「特定口座は源泉徴収あり・なしのどちらにしますか」を、判断できる形に整理しました。税金の納め方の違い、損益通算できる相手とできない相手、3年の繰越控除に必要な手続き、12月の損出しで「2026年分」になる最終約定日（12月28日）、源泉徴収ありのまま確定申告したほうがいいケースまでまとめています。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://yuyukrid.github.io/column/tokutei-kouza-tax-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="ゆゆくりっど">
+  <meta property="og:title" content="特定口座は「源泉徴収あり」と「なし」どっち？｜損益通算・繰越控除と12月の判断">
+  <meta property="og:description" content="源泉徴収あり／なしで何が変わるのか、損益通算できる相手、3年の繰越控除、12月の損出しで年内扱いになる最終約定日まで整理します。">
+  <meta property="og:url" content="https://yuyukrid.github.io/column/tokutei-kouza-tax-guide.html">
+  <meta name="twitter:card" content="summary">
+  <title>特定口座は「源泉徴収あり」と「なし」どっち？｜損益通算・繰越控除と12月の判断｜ゆゆくりっど</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-31T0RF0KFP"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-31T0RF0KFP');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/column.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "特定口座は「源泉徴収あり」と「なし」どっち？｜損益通算・繰越控除と12月の判断",
+    "description": "特定口座の源泉徴収あり・なしで変わること、損益通算できる相手とできない相手、3年の繰越控除に必要な手続き、12月の損出しで年内の所得になる最終約定日、源泉徴収ありのまま確定申告したほうがいいケースを整理した解説記事です。",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "inLanguage": "ja",
+    "mainEntityOfPage": "https://yuyukrid.github.io/column/tokutei-kouza-tax-guide.html",
+    "author": { "@type": "Person", "name": "牛山雄太（ゆゆし）", "url": "https://yuyukrid.github.io/about.html" },
+    "publisher": { "@type": "Organization", "name": "ゆゆくりっど", "url": "https://yuyukrid.github.io/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://yuyukrid.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "コラム", "item": "https://yuyukrid.github.io/column/" },
+      { "@type": "ListItem", "position": 3, "name": "特定口座は「源泉徴収あり」と「なし」どっち？" }
+    ]
+  }
+  </script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5598681929883061"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand"><span>ゆゆ</span>くりっど</a>
+    <nav class="site-nav" aria-label="主なメニュー">
+      <a href="/start.html">目的から選ぶ</a>
+      <a href="/column/" class="is-current">コラム</a>
+      <a href="/beginner-guide.html">はじめての方へ</a>
+      <a href="/about.html">運営者情報</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="パンくずリスト">
+  <div class="container">
+    <ol>
+      <li><a href="/">ホーム</a></li>
+      <li><a href="/column/">コラム</a></li>
+      <li>特定口座は「源泉徴収あり」と「なし」どっち？</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <div class="container-narrow">
+    <p class="kicker">TAX &amp; ACCOUNT</p>
+    <h1>特定口座は「源泉徴収あり」と「なし」どっち？<br>損益通算・繰越控除と、12月に決めること</h1>
+    <p class="article-lead">証券口座を開くとき、必ず聞かれるのが<strong>「特定口座の源泉徴収は、ありとなしのどちらにしますか」</strong>という質問です。どちらを選んでも買える商品は同じで、違うのは<strong>税金を誰が計算して納めるか</strong>。そして、その選択が効いてくるのが<strong>損が出たときと12月</strong>です。金額は断りのない限り<strong>試算例</strong>です。</p>
+    <div class="article-meta">
+      <span>公開：<strong>2026年12月8日</strong></span>
+      <span>更新：<strong>2026年12月8日</strong></span>
+      <span>運営者：牛山雄太（ゆゆし）</span>
+      <span>読了目安：約7分</span>
+    </div>
+  </div>
+</div>
+
+<main class="article-wrap">
+  <div class="container-narrow article-body">
+
+    <p>投資の話は「何を買うか」に注目が集まりますが、実際に手取りを左右するのは<strong>口座の設定</strong>です。源泉徴収ありとなしでは、手続きも、損が出たときに取り戻せる金額も変わります。</p>
+
+    <div class="toc">
+      <p>この記事の目次</p>
+      <ol>
+        <li><a href="#conclusion">先に結論：迷ったら「源泉徴収あり」</a></li>
+        <li><a href="#three">口座は3種類。何が違うのか</a></li>
+        <li><a href="#difference">「あり」と「なし」で変わる4つのこと</a></li>
+        <li><a href="#offset">損益通算できる相手・できない相手</a></li>
+        <li><a href="#carry">繰越控除は3年。申告しないと消える</a></li>
+        <li><a href="#december">12月に決めること：損出しをやるか</a></li>
+        <li><a href="#deadline">「2026年分」になる最後の日</a></li>
+        <li><a href="#rebuy">売って買い直すなら、売ってから</a></li>
+        <li><a href="#file">源泉徴収ありでも申告したほうがいいケース</a></li>
+        <li><a href="#flow">12月から3月までの流れ</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#checklist">12月のチェックリスト</a></li>
+        <li><a href="#source">一次情報の確認先</a></li>
+        <li><a href="#summary">まとめ</a></li>
+      </ol>
+    </div>
+
+    <h2 id="conclusion">1. 先に結論：迷ったら「源泉徴収あり」</h2>
+    <p>ふだんは<strong>「源泉徴収あり」で困ることはほとんどありません</strong>。売却のたびに税金が引かれて手取りは減りますが、証券会社が計算して納めてくれるので確定申告は不要です。同じ口座の中の利益と損失も、自動で通算してくれます。</p>
+    <p>「なし」が向くのは、<strong>確定申告を自分でする前提の人</strong>です。医療費控除やふるさと納税でどうせ申告する人などですが、それも「あり」のまま申告すれば同じことができます（9章）。</p>
+    <div class="note">
+      <p><strong>「なし」のリスク：</strong><strong>自分で申告して納める義務</strong>が生まれる設定で、忘れると無申告加算税や延滞税がかかります。「あり」なら、申告しなくても源泉徴収で納付が済んでいます。</p>
+    </div>
+
+    <h2 id="three">2. 口座は3種類。何が違うのか</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>口座の種類</th><th>税金の計算と納付</th><th>確定申告</th><th>損益通算</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>一般口座</strong></td>
+            <td>自分で集計して納付</td>
+            <td>必要（所得20万円超など）</td>
+            <td>申告すれば複数口座をまたげる</td>
+          </tr>
+          <tr>
+            <td><strong>特定口座<br>（源泉徴収あり）</strong></td>
+            <td>証券会社が計算し、売却時に源泉徴収</td>
+            <td>原則不要</td>
+            <td>同じ口座内は自動。またぐなら申告</td>
+          </tr>
+          <tr>
+            <td><strong>特定口座<br>（源泉徴収なし）</strong></td>
+            <td>計算書は作られるが、納付は自分</td>
+            <td>必要（所得20万円超など）</td>
+            <td>申告すれば複数口座をまたげる</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>「特定口座」は、証券会社が1年分の損益を計算して<strong>年間取引報告書</strong>を作ってくれる口座です。そのうえで<strong>源泉徴収も任せるかどうか</strong>を選ぶのが「あり」と「なし」の違いです。選択は<strong>年単位</strong>で、その年の最初の売却までに届け出る決まりなので（国税庁 No.1476）、年途中では切り替えられません。</p>
+
+    <h2 id="difference">3. 「あり」と「なし」で変わる4つのこと</h2>
+    <ul>
+      <li><strong>手取りのタイミング</strong>：「あり」は売却のたびに税金が引かれ、「なし」はあとで自分で納めます。</li>
+      <li><strong>税率</strong>：どちらも<strong>20.315%</strong>（所得税15%＋復興特別所得税0.315%＋住民税5%）で同じです。</li>
+      <li><strong>損が出たとき</strong>：「あり」は同じ口座内の利益と自動で通算され、「なし」は自分で申告しないと通算されません。</li>
+      <li><strong>住民税</strong>：「あり」は住民税5%も源泉徴収され、給与の住民税とは別に精算されます。</li>
+    </ul>
+    <p>「あり」は<strong>手間を証券会社に渡す代わりに、税金がその場で引かれる</strong>設定です。手取りが減って見えるのは、本来払う税金が先に引かれているだけで、損をしているわけではありません。</p>
+
+    <h2 id="offset">4. 損益通算できる相手・できない相手</h2>
+    <p>株式の譲渡損失は、<strong>ぶつけられる相手が決まっています</strong>。ここを間違えると「損を出したのに税金が戻らない」ことになります。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>損失のぶつけ先</th><th>通算</th><th>条件</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>同じ年の上場株式等の売却益</td><td>できる</td><td>同じ口座内なら自動。またぐなら申告</td></tr>
+          <tr><td>上場株式等の配当・利子</td><td>できる</td><td>申告分離課税を選んだものに限る</td></tr>
+          <tr><td>総合課税を選んだ配当</td><td>できない</td><td>配当控除は使えるが相殺できない</td></tr>
+          <tr><td>非上場株式の売却益</td><td>できない</td><td>上場株式等の損失は引けない</td></tr>
+          <tr><td>NISA口座の売却損</td><td>できない</td><td>「なかったもの」とされ、繰越も不可</td></tr>
+          <tr><td>給与・事業・不動産の所得</td><td>できない</td><td>株式等は分離課税のため合算しない</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>意外と知られていないのが、<strong>NISAの損失は消える</strong>という点です。利益が非課税な代わりに、損失も「なかったもの」とされます。だからこそ<strong>値上がり期待の大きいものはNISAへ、値動きを気にせず持ちたいものは課税口座へ</strong>という置き分けが基本になります（<a href="/column/nisa-tsumitate-vs-growth.html">つみたて投資枠と成長投資枠の使い分け</a>）。</p>
+    <p>また、<strong>配当は「申告分離課税」を選ばないと通算できません</strong>。総合課税にすると配当控除が使える代わりに売却損と相殺できなくなるため、どちらが得かは所得水準で変わり、その年ごとの試算が必要です。</p>
+
+    <h2 id="carry">5. 繰越控除は3年。申告しないと消える</h2>
+    <p>通算しても引ききれない損失は、<strong>翌年以降3年間</strong>繰り越せます（国税庁 No.1474）。2026年に50万円の損失が出て利益が10万円なら、残り40万円を2027〜2029年の譲渡益や配当から差し引ける仕組みです。</p>
+    <ul>
+      <li><strong>損失が出た年に確定申告</strong>する（「上場株式等に係る譲渡損失の損益通算及び繰越控除用」の付表と、譲渡所得の計算明細書を添付）。</li>
+      <li><strong>翌年以降も連続して申告</strong>する。譲渡がなかった年も、繰り越すための申告が必要です。</li>
+      <li>3年を過ぎた損失は使えません。期限は延ばせません。</li>
+    </ul>
+    <p>ここが「源泉徴収あり」の弱点です。損失が出ただけの年に何もしなければ、その損失は<strong>その年で終わり</strong>になります。翌年に利益が出ても相殺できません。<strong>損失が出た年から自分で申告する</strong>しかありません。</p>
+
+    <h2 id="december">6. 12月に決めること：損出しをやるか</h2>
+    <p>12月になるとよく聞くのが<strong>「損出し」</strong>です。含み損の銘柄を売って損失を確定し、同じ年の利益と相殺する操作です。</p>
+    <div class="point-box">
+      <span class="point-title">試算例：30万円の利益と30万円の損失</span>
+      <p>7月に30万円の利益が出ていて、源泉徴収で<strong>60,900円</strong>が引かれていたとします（30万円×20.315%。所得税45,900円＋住民税15,000円、100円未満切捨て）。12月に30万円の損失を確定すると、年間では利益0円になり、<strong>引かれた60,900円が口座に戻ります</strong>（この年の他の取引がない場合の試算例）。</p>
+      <p>利益が出ていない年に損失だけ確定しても、戻る税金はありません。<strong>同じ年に相殺できる利益がある人</strong>のための操作です。</p>
+    </div>
+    <p>向いているのは、①年内に確定した利益がある、②その銘柄を持ち続けたいと思っていない、③売買手数料が損失額に対して小さすぎない、の3つがそろう場合です。損失が数千円しか出ていないなら、手数料とスプレッドで相殺され、戻る税金よりコストが大きくなることがあります。</p>
+    <p><strong>損出しは税金を消すのではなく、課税を先送りする操作</strong>でもあります。売った後に株価が上がれば、買い直した分の含み益が増え、将来の税金は大きくなります。</p>
+
+    <h2 id="deadline">7. 「2026年分」になる最後の日</h2>
+    <p>見落としやすいのが<strong>「いつの取引として数えられるか」</strong>です。株式等の譲渡は、原則として<strong>受け渡しがあった日（受渡日）</strong>でその年の所得を判定し、特定口座の年間取引報告書も受渡日ベースで作られています。約定日から受渡日までは2営業日（T+2）なので、<strong>12月末の数日は、約定してもその年の損益にならない</strong>ことが起こります。</p>    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>約定日（2026年）</th><th>受渡日</th><th>何年分か</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>12月28日（月）</td><td>12月30日（水）</td><td><strong>2026年分</strong></td></tr>
+          <tr><td>12月29日（火）</td><td>2027年1月4日（月）</td><td>2027年分</td></tr>
+          <tr><td>12月30日（水）大納会</td><td>2027年1月5日ごろ</td><td>2027年分</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>東証の2026年の大納会は<strong>12月30日（水）</strong>で、12月31日から1月3日までは休業です。つまり<strong>売買は30日までできますが、2026年分として受け渡されるのは28日の約定まで</strong>。損出しを年内に終わらせたいなら、<strong>12月28日までに売りの約定を済ませる</strong>必要があります。</p>
+    <p>受渡日の扱いは証券会社や商品で違うことがあるため、売る前に取引画面で「受渡日がいつになるか」を確認してください。ここを取り違えると、12月30日に売ったつもりで翌年分になります。</p>
+
+    <h2 id="rebuy">8. 売って買い直すなら、売ってから</h2>
+    <p>損失を確定したあと、同じ銘柄を買い直して持ち続けたい場面があります。このとき<strong>売りと買いの順番</strong>で、確定できる損失の額が変わります。</p>
+    <div class="point-box">
+      <span class="point-title">試算例：1株3,000円で100株保有、株価が2,000円まで下がった場合</span>
+      <p><strong>先に100株売って、あとで100株買う</strong>と、1株3,000円の株を2,000円で売ったことになり、損失は<strong>10万円</strong>。買い直した株の取得単価は2,000円です。</p>
+      <p><strong>先に100株買い増して、あとで100株売る</strong>と、手元200株の平均取得単価が（30万円＋20万円）÷200株＝<strong>2,500円</strong>に平均され、100株を売っても損失は<strong>5万円</strong>しか確定しません（手数料は考慮しない試算例）。</p>
+    </div>
+    <p>損失が消えるわけではなく買い直した株の取得価額に残るだけですが、<strong>今年の利益と相殺できる額は半分</strong>になります。同日の売買は計算順序が証券会社の処理でも変わるため、<strong>売りの約定を確認してから買い直す</strong>のが確実です。米国のようなウォッシュセール規制はありません。</p>
+
+    <h2 id="file">9. 源泉徴収ありでも申告したほうがいいケース</h2>
+    <p>「あり」は申告不要ですが、<strong>申告したほうが得になる場面</strong>があります。次のどれかに当てはまるなら検討してください。</p>
+    <ul>
+      <li><strong>配当と損益通算したい</strong>：口座内で自動通算されるのは、源泉徴収口座に受け入れる設定をした配当だけです。</li>
+      <li><strong>損失を翌年以降に繰り越したい</strong>：損失が出た年の申告が起点になります。</li>
+      <li><strong>複数の証券会社の損益をまとめたい</strong>：口座をまたぐ通算は申告が必要です。</li>
+      <li><strong>どうせ確定申告をする</strong>：医療費控除やふるさと納税で申告するなら、株式の分を足す手間は大きくありません。</li>
+    </ul>
+    <p>逆に、これらに当てはまらず利益が出ているだけなら<strong>申告しないほうが楽</strong>です。税額は変わらず、書類だけが増えます。</p>
+    <div class="note">
+      <p><strong>住民税の差額に注意：</strong>都道府県に所得割の超過課税がある場合、源泉徴収された住民税5%と実際の税率に差が出て、差額の申告が必要になることがあります。</p>
+    </div>
+
+    <h2 id="flow">10. 12月から3月までの流れ</h2>
+    <ul>
+      <li><strong>12月上旬</strong>：年内に確定した利益と含み損を並べ、損出しをするか決める。</li>
+      <li><strong>12月28日まで</strong>：損出しをするなら、受渡日が年内になるよう売りの約定を済ませる。</li>
+      <li><strong>1月中旬〜下旬</strong>：年間取引報告書が届く。源泉徴収税額と譲渡損益を確認する。</li>
+      <li><strong>1月〜3月15日</strong>：還付申告は1月から、納付がある申告は2月16日〜3月15日。</li>
+    </ul>
+
+    <h2 id="faq">11. よくある質問</h2>
+    <h3>あとから「なし」から「あり」に変えられますか</h3>
+    <p>変えられます。ただし選択は年単位で、その年の最初の売却までに届け出る決まりです（国税庁 No.1476）。次の年分からと考えてください。</p>
+
+    <h3>源泉徴収ありだと、税金を払いすぎることはありますか</h3>
+    <p>「払いすぎ」に見えるのは、<strong>申告すれば取り戻せた税金</strong>が残っている場合です。損失を翌年に繰り越せない、配当と通算できない、といった場面がそれにあたります。</p>
+    <h3>NISAの損失は本当に使えないのですか</h3>
+    <p>使えません。NISA口座の売却損は「なかったもの」とされ、課税口座の利益とも翌年以降とも相殺できません。NISAは「利益が非課税」な制度であって、損失を他と相殺できる制度ではありません。</p>
+
+    <h2 id="checklist">12. 12月のチェックリスト</h2>
+    <ul class="check-list">
+      <li>特定口座の設定が「あり」か「なし」かを確認した</li>
+      <li>年内に確定した譲渡益の額を把握した</li>
+      <li>含み損の銘柄と損失額を一覧にした</li>
+      <li>損出しは<strong>12月28日までに売りの約定</strong>を済ませた（受渡日が年内か確認）</li>
+      <li>買い直す場合は、売ってから買う順番にした</li>
+      <li>損失を繰り越すなら、<strong>その年の確定申告</strong>をする予定にした</li>
+    </ul>
+
+    <h2 id="source">13. 一次情報の確認先</h2>
+    <p>制度の骨格は<strong>国税庁タックスアンサー No.1476「特定口座制度」</strong>と<strong>No.1474「上場株式等に係る譲渡損失の損益通算及び繰越控除」</strong>で確認できます。前者には源泉徴収の選択が年単位であること、後者には通算できる相手とNISAの損失が対象外であることが書かれています。年末の休業日は<strong>JPX「営業時間・休業日一覧」</strong>、受渡日の実際の取扱いは<strong>証券会社の年末年始の案内</strong>で確認してください。</p>
+
+    <div class="summary" id="summary">
+      <h2>14. まとめ</h2>
+      <ul>
+        <li>迷ったら<strong>「源泉徴収あり」</strong>。税率はどちらも20.315%で、違うのは<strong>手取りのタイミングと、損が出たときの扱い</strong>。</li>
+        <li>通算できるのは、同じ年の上場株式等の売却益と、申告分離課税を選んだ配当。<strong>NISAの損失・総合課税の配当・給与所得とは通算できない</strong>。</li>
+        <li>引ききれない損失は<strong>3年</strong>繰り越せるが、<strong>損失が出た年から毎年申告</strong>が必要。申告しなければその年で消える。</li>
+        <li>12月の損出しは<strong>受渡日が年内になる12月28日までの約定</strong>が期限。売って買い直すときは、先に売る。</li>
+        <li>「あり」のままでも、配当との通算・繰越・外国税額控除のために申告したほうが得な場合はある。</li>
+      </ul>
+    </div>
+
+    <div class="disclaimer">
+      <p><strong>免責事項：</strong>本記事は情報提供を目的としたものであり、特定の金融商品・サービスを推奨するものではありません。掲載している計算例・数値はすべて説明のための試算例であり、実際の税額や手取りを示すものではありません。税制・制度の金額や要件、取引所の日程は変更されることがあるため、最新の内容は国税庁・日本取引所グループなどの公的資料と、ご利用の証券会社の案内をご確認ください。個別の税務判断は、税務署または税理士にご相談ください。本記事にはアフィリエイト広告へのリンクを含む場合があります（<a href="/comparison-policy.html">広告・比較方針</a>）。</p>    </div>
+
+    <div class="author-box">
+      <div class="author-avatar" aria-hidden="true">ゆ</div>
+      <div>
+        <h2>この記事を書いた人</h2>
+        <p><strong>牛山雄太（ゆゆし）</strong>｜ゆゆくりっど運営者。投資・資産運用と副業に10年以上関わり、2020年からブログ「ゆゆしのマネー情報まとめ」を運営。現在はYouTube・Instagram・noteなど12以上の媒体で、20〜40代の投資初心者向けに情報を発信しています。</p>
+        <p>方針は「判断の材料を整理する」こと。商品の良し悪しを決めつけず、前提・リスク・確認手順を一緒に並べる記事を書いています。<a href="/about.html">運営者情報と編集方針</a></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<section class="related" aria-labelledby="related-title">
+  <div class="container">
+    <h2 id="related-title">あわせて読みたいコラム</h2>
+    <p class="section-lead">同じテーマを、別の角度から整理しています。</p>
+    <div class="card-grid">
+      <a class="article-card" href="/column/nisa-tsumitate-vs-growth.html">
+        <span class="card-kicker">NISA BASICS</span>
+        <h3>新NISAの「つみたて投資枠」と「成長投資枠」どう使い分ける？</h3>
+        <p>対象商品・買い方・金額配分の3つの判断基準、枠の数え方、誤解しやすい4つのポイント。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+      <a class="article-card" href="/column/crowdfunding-tax-take-home.html">
+        <span class="card-kicker">TAX BASICS</span>
+        <h3>年7%の利益、手取りはいくら？｜不動産クラファンの税金と源泉徴収20.42%の考え方</h3>
+        <p>源泉徴収20.42%の内訳、手取りの計算例、雑所得と確定申告の要否を整理。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+      <a class="article-card" href="/column/side-job-200k-tax-guide.html">
+        <span class="card-kicker">TAX BASICS</span>
+        <h3>副業の所得20万円ルールとは？確定申告・住民税・経費の基礎整理</h3>
+        <p>判定に使う「所得」の計算、20万円以下でも申告が必要なケース、経費と家事按分、帳簿と所得区分。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <p class="footer-title"><span>ゆゆ</span>くりっど</p>
+        <p class="footer-note">投資・副業・お金の基礎を、初心者向けにわかりやすく発信する情報メディアです。掲載内容は情報提供を目的とし、個別の投資判断を推奨するものではありません。</p>
+      </div>
+      <div class="footer-links">
+        <a href="/column/">コラム一覧</a>
+        <a href="/start.html">目的から選ぶ</a>
+        <a href="/beginner-guide.html">はじめての方へ</a>
+        <a href="/about.html">運営者情報</a>
+        <a href="/contact.html">お問い合わせ</a>
+        <a href="/comparison-policy.html">広告・比較方針</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/media.html">公式メディア一覧</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 ゆゆくりっど All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -4,14 +4,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ふるさと納税 控除上限額かんたん計算ツール | ゆゆくりっど</title>
-  <meta name="description" content="年収と家族構成を入力するだけでふるさと納税の控除上限額がわかる無料計算ツール。夫婦合算・住宅ローン控除・医療費控除にも対応。2025年度版。" />
+  <title>ふるさと納税 控除上限額かんたん計算ツール（2026年分・令和8年対応）| ゆゆくりっど</title>
+  <meta name="description" content="年収と家族構成を入力するだけでふるさと納税の控除上限額がわかる無料計算ツール。2026年分（令和8年）の基礎控除104万円・給与所得控除74万円に対応。夫婦合算・住宅ローン控除・医療費控除にも対応。" />
   <meta name="robots" content="index,follow" />
-  <meta property="og:title" content="ふるさと納税 控除上限額かんたん計算 | ゆゆくりっど" />
-  <meta property="og:description" content="夫婦合算・住宅ローン対応の無料ふるさと納税シミュレーター。2025年度版。" />
+  <meta property="og:title" content="ふるさと納税 控除上限額かんたん計算（2026年分対応）| ゆゆくりっど" />
+  <meta property="og:description" content="2026年分（令和8年）の税制に対応した無料のふるさと納税シミュレーター。夫婦合算・住宅ローン・医療費にも対応。" />
   <meta property="og:url" content="https://yuyukrid.github.io/tools/furusato/" />
   <meta name="twitter:card" content="summary" />
   <link rel="canonical" href="https://yuyukrid.github.io/tools/furusato/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ふるさと納税 控除上限額かんたん計算ツール（2026年分）",
+    "url": "https://yuyukrid.github.io/tools/furusato/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ja",
+    "isAccessibleForFree": true,
+    "description": "年収と家族構成から、2026年分（令和8年）の税制にもとづくふるさと納税の控除上限額の目安を計算します。基礎控除104万円・給与所得控除74万円に対応。",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+    "publisher": { "@type": "Organization", "name": "ゆゆくりっど", "url": "https://yuyukrid.github.io/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://yuyukrid.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "ふるさと納税 控除上限額かんたん計算" }
+    ]
+  }
+  </script>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -107,6 +132,9 @@
 
       <h2>1. ふるさと納税の控除上限額はどう決まるのか</h2>
       <p>ふるさと納税は「寄付」ですが、寄付した金額のうち2,000円を超える部分が、所得税の還付と住民税の控除で戻ってきます。このとき戻せる金額には上限があり、これを「控除上限額」と呼びます。上限を超えて寄付した分は控除されないため、実質的な持ち出しになります。</p>
+      <div class="guide-note">
+        <p><strong>2026年分（令和8年）対応：</strong>このページの計算は、<strong>2026年分の所得</strong>にもとづく目安です。令和8年度税制改正で所得税の<strong>基礎控除が最大104万円</strong>（合計所得489万円以下）、<strong>給与所得控除の最低保障額が74万円</strong>に上がりました。一方で<strong>住民税の基礎控除は43万円のまま</strong>で、控除上限額を決めるのは住民税の所得割額です。改正の全体像は<a href="https://yuyukrid.github.io/column/year-end-adjustment-2026.html">年末調整は2026年12月1日から変わる</a>、寄附の締め切りと制度変更は<a href="https://yuyukrid.github.io/column/furusato-nozei-2026.html">ふるさと納税は12月31日で締め切り</a>にまとめています。</p>
+      </div>
       <p>上限額は、年収ではなく<strong>住民税の所得割額</strong>と<strong>所得税の税率</strong>の2つで決まります。住民税の所得割額は「課税所得 × 10%」、所得税の税率は課税所得の段階に応じて5%〜45%です。住民税から控除できる特例分には「住民税所得割額の20%まで」という枠があるため、上限額は次の式で求められます。</p>
       <div class="guide-formula">
         控除上限額 ＝ 住民税所得割額 × 20% ÷ （90% − 所得税の税率 × 1.021） ＋ 2,000円<br>
@@ -150,7 +178,23 @@
         <p><strong>申請書の期限に注意：</strong>ワンストップ特例の申請書は、寄付した年の翌年1月10日必着です。12月下旬の駆け込み寄付は、返礼品や書類の到着が年をまたぐことがあります。寄付するなら、書類の往復に余裕を持たせた時期に済ませておくと安全です。</p>
       </div>
 
-      <h2>3. 住宅ローン控除・医療費控除と併用するときの注意点</h2>
+      <h2>3. 2026年分で変わったこと（令和8年）</h2>
+      <p>控除の仕組みそのものは変わりませんが、<strong>金額の前提</strong>と<strong>返礼品のルール</strong>が動いています。2026年分の寄附をする前に、次の3点を確認してください。</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr><th>変わったこと</th><th>内容</th><th>計算への影響</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>所得税の基礎控除</td><td>合計所得489万円以下なら104万円（改正前68万円）</td><td>所得税の税率の判定が変わる。住民税の基礎控除は43万円のまま</td></tr>
+            <tr><td>給与所得控除の最低保障額</td><td>65万円から74万円へ（給与収入220万円以下）</td><td>低めの年収帯で給与所得と住民税所得割額が小さくなる</td></tr>
+            <tr><td>扶養親族等の所得要件</td><td>58万円から62万円へ（給与収入だけなら136万円）</td><td>扶養に入る家族の判定が変わる。扶養が増えると上限は下がる</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>返礼品の側でも変更があります。<strong>2025年10月</strong>から寄附に伴うポイント等の付与を通じた募集が禁止され、サイトのポイント還元を前提にした選び方はできなくなりました。<strong>2026年10月</strong>からは地場産品基準の明確化や調達価格の妥当性確保が進み、一部の返礼品が掲載終了・条件変更になっています。去年と同じ品が同じ条件で手に入るとは限らないため、寄附の直前に確認してください。</p>
+
+      <h2>4. 住宅ローン控除・医療費控除と併用するときの注意点</h2>
       <p>ふるさと納税の上限は「住民税所得割額」に連動します。そのため、他の制度で住民税や課税所得が動くと、上限も一緒に動きます。見落としやすいのが次の3つです。</p>
       <h3>① 住宅ローン控除がある年</h3>
       <p>住宅ローン控除は、まず所得税から引き、引ききれない分が住民税から控除されます（住民税側には上限があります）。住民税所得割額がその分だけ減るので、ふるさと納税の上限は下がります。とくに、所得税が少ない年（収入が一時的に下がった年、扶養が多い年など）は、所得税から引ききれずに住民税へ回る額が大きくなり、上限が大きく圧縮されることがあります。</p>
@@ -161,7 +205,7 @@
       <p>これらも全額が所得控除の対象です。掛金を増やした年は課税所得が減るので、同じ年収でも上限は下がります。掛金の変更と寄付の予定が重なる年は、変更後の数字で計算し直してください。</p>
       <p>順番としては、①その年に受ける控除をすべて確定させる → ②課税所得と住民税所得割額を出す → ③上限額を計算する → ④寄付する、の順が確実です。寄付を先に決めてから控除を足すと、枠を超えてしまうことがあります。</p>
 
-      <h2>4. よくある質問</h2>
+      <h2>5. よくある質問</h2>
       <div class="guide-faq">
         <h3>年収だけで上限額は決まりますか</h3>
         <p>決まりません。同じ年収でも、扶養の人数、社会保険料、住宅ローン控除・医療費控除の有無で上限は変わります。ツールの結果は目安として使い、実際の寄付額は住民税の決定通知書や源泉徴収票で確認するのがおすすめです。</p>
@@ -182,17 +226,18 @@
         <p>期限内に申請書が届かなかった場合は、確定申告で寄付金控除として申告します。寄付した自治体から交付される受領証明書が必要になるので、保管しておいてください。</p>
 
         <h3>上限額は毎年同じですか</h3>
-        <p>同じではありません。年収、扶養の状況、各種控除、税制の変更で毎年変わります。前年の上限額をそのまま使わず、その年ごとに計算し直してください。</p>
+        <p>同じではありません。年収、扶養の状況、各種控除、税制の変更で毎年変わります。2026年分は基礎控除と給与所得控除の引上げがありました。前年の上限額をそのまま使わず、その年ごとに計算し直してください。</p>
       </div>
 
       <div class="guide-note">
-        <p><strong>このページの計算と解説について：</strong>計算結果は、入力された年収と家族構成をもとにした目安です。実際の控除額は、各種控除・給与以外の収入・自治体の手続き状況によって異なります。制度の詳細は総務省・国税庁・お住まいの自治体の案内をご確認ください。個別の税務判断は税務署または税理士にご相談ください。</p>
+        <p><strong>このページの計算と解説について：</strong>計算結果は、入力された年収と家族構成をもとにした目安です。2026年分（令和8年）の所得税の基礎控除・給与所得控除と、住民税の基礎控除43万円をもとにしていますが、社会保険料は年収の15%と仮定した概算です。実際の控除額は、各種控除・給与以外の収入・自治体の手続き状況によって異なります。制度の詳細は総務省・国税庁・お住まいの自治体の案内をご確認ください。個別の税務判断は税務署または税理士にご相談ください。</p>
       </div>
 
       <nav class="guide-nav" aria-label="関連ページ">
         <a href="https://yuyukrid.github.io/">ゆゆくりっど トップ</a>
-        <a href="https://yuyukrid.github.io/beginner-guide.html">はじめての方へ</a>
-        <a href="https://yuyukrid.github.io/column/nisa-and-side-job-balance.html">本業と副業・資産形成の両立</a>
+        <a href="https://yuyukrid.github.io/column/furusato-nozei-2026.html">ふるさと納税は12月31日で締め切り</a>
+        <a href="https://yuyukrid.github.io/column/year-end-adjustment-2026.html">年末調整は2026年12月1日から変わる</a>
+        <a href="https://yuyukrid.github.io/tools/year-end-adjustment/">年末調整シミュレーター</a>
         <a href="https://yuyukrid.github.io/glossary.html">用語集</a>
       </nav>
     </div>
@@ -203,7 +248,7 @@
 
   <footer class="site-footer">
     <a href="https://yuyukrid.github.io/">🏠 ゆゆくりっど トップへ戻る</a>
-    <p>© 2025 ゆゆくりっど ／ 計算結果は目安です。正確な金額は税務署・税理士にご確認ください。</p>
+    <p>© 2026 ゆゆくりっど ／ 計算結果は目安です。正確な金額は税務署・税理士にご確認ください。</p>
   </footer>
 
   <!-- React 18 + Babel CDN -->
@@ -222,12 +267,23 @@
     // ─────────────────────────────
 
     function calcSalaryDeduction(income) {
-      if (income <= 1625000) return 550000;
-      if (income <= 1800000) return Math.floor(income * 0.4) - 100000;
+      // 令和8年分（2026年分）以降：最低保障額74万円（収入220万円以下）
+      if (income <= 2200000) return 740000;
       if (income <= 3600000) return Math.floor(income * 0.3) + 80000;
       if (income <= 6600000) return Math.floor(income * 0.2) + 440000;
       if (income <= 8500000) return Math.floor(income * 0.1) + 1100000;
       return 1950000;
+    }
+
+    // 所得税の基礎控除（令和8年分：合計所得に応じて104万円〜）
+    function calcBasicDeduction(totalIncome) {
+      if (totalIncome <= 4890000) return 1040000;
+      if (totalIncome <= 6550000) return 670000;
+      if (totalIncome <= 23500000) return 620000;
+      if (totalIncome <= 24000000) return 480000;
+      if (totalIncome <= 24500000) return 320000;
+      if (totalIncome <= 25000000) return 160000;
+      return 0;
     }
 
     function calcIncomeTax(taxableIncome) {
@@ -281,13 +337,15 @@
       if (income < 1000000) return empty;
 
       const salaryDeduction = calcSalaryDeduction(income);
-      const salaryIncome    = income - salaryDeduction;
-      const socialInsurance = Math.floor(income * 0.1422);
+      const salaryIncome    = Math.max(0, income - salaryDeduction);
+      const socialInsurance = Math.floor(income * 0.15); // 社会保険料の目安（会社員の本人負担相当）
       const medDeduction    = Math.max(0, medicalExpense - Math.min(100000, Math.floor(salaryIncome * 0.05)));
 
       const { income: famIncome, juminzei: famJumin } = getFamilyDeductions(familyType);
 
-      const taxableIncome   = Math.max(0, salaryIncome - socialInsurance - 480000 - famIncome - medDeduction);
+      const basicIncomeTax  = calcBasicDeduction(salaryIncome);
+      const taxableIncome   = Math.max(0, salaryIncome - socialInsurance - basicIncomeTax - famIncome - medDeduction);
+      // 住民税の基礎控除は43万円のまま（令和9年度の給与所得控除は所得税と同じ74万円〜）
       const taxableJuminRaw = salaryIncome - socialInsurance - 430000 - famJumin - medDeduction;
       const taxableJumin    = Math.max(0, taxableJuminRaw);
 
@@ -322,7 +380,7 @@
       if (reason === "no_taxable_jumin") return {
         type: "error", icon: "🚫", title: "節税効果なし（住民税の課税所得がゼロ）",
         lines: [
-          `配偶者控除・扶養控除の合計（約${Math.floor(familyJuminDeduction/10000)}万円）により、住民税の課税所得がマイナスになっています。`,
+          `社会保険料と住民税の基礎控除（43万円）・扶養控除の合計（約${Math.floor(familyJuminDeduction/10000)}万円）により、住民税の課税所得がゼロになっています。`,
           "住民税所得割額がゼロのため控除上限額が自己負担（2,000円）と同額となり節税効果がありません。",
           "💡 年収アップ or 扶養対象が減ると節税効果が生まれます。",
         ],
@@ -604,9 +662,9 @@
             <div style={{ position: "absolute", top: -28, right: -28, width: 110, height: 110, borderRadius: "50%", background: "rgba(255,255,255,0.06)" }} />
             <div style={{ position: "absolute", bottom: -18, left: -18, width: 75, height: 75, borderRadius: "50%", background: "rgba(255,255,255,0.04)" }} />
             <div style={{ position: "relative", maxWidth: 540, margin: "0 auto" }}>
-              <div style={{ fontSize: 10, color: "rgba(255,220,180,0.75)", letterSpacing: "0.2em", marginBottom: 5, fontWeight: 600 }}>🗾 FURUSATO NOZEI SIMULATOR</div>
+              <div style={{ fontSize: 10, color: "rgba(255,220,180,0.75)", letterSpacing: "0.2em", marginBottom: 5, fontWeight: 600 }}>🗾 FURUSATO NOZEI SIMULATOR 2026</div>
               <h1 style={{ color: "#fff", fontSize: 21, fontWeight: 700, margin: "0 0 4px", lineHeight: 1.3 }}>ふるさと納税<br />控除上限額かんたん計算</h1>
-              <p style={{ color: "rgba(255,220,180,0.75)", fontSize: 11, margin: 0 }}>夫婦合算・住宅ローン・医療費対応 ／ 2025年度版</p>
+              <p style={{ color: "rgba(255,220,180,0.75)", fontSize: 11, margin: 0 }}>2026年分（令和8年）対応 ／ 夫婦合算・住宅ローン・医療費</p>
             </div>
           </div>
 
