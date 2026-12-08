@@ -74,8 +74,15 @@
     .site-nav { display: flex; align-items: center; gap: 20px; font-size: 13px; }
     .site-nav a { color: rgba(255,255,255,.82); text-decoration: none; }
     .site-nav a:hover { color: var(--gold); }
-    .site-nav a:first-child { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(242,213,142,.7); border-radius: 7px; color: #fff; font-weight: 700; }
-    .site-nav a:first-child:hover { border-color: var(--gold); background: rgba(208,173,85,.16); color: #fff; }
+    .nav-count { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid rgba(208,173,85,.45); border-radius: 999px; background: rgba(208,173,85,.16); color: #f2d58e; font-size: 10.5px; font-weight: 700; line-height: 1.7; }
+    .nav-toggle { display: none; }
+    .nav-toggle-icon { position: relative; display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; }
+    .nav-toggle-icon::before, .nav-toggle-icon::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s ease; }
+    .nav-toggle-icon::before { top: -6px; }
+    .nav-toggle-icon::after { top: 6px; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-icon { background: transparent; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-icon::before { transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-icon::after { transform: translateY(-6px) rotate(-45deg); }
     .hero { position: relative; min-height: 680px; padding: 160px 0 90px; overflow: hidden; background: radial-gradient(circle at 82% 26%, rgba(208,173,85,.16), transparent 25%), radial-gradient(circle at 13% 90%, rgba(55,96,152,.42), transparent 32%), var(--ink); color: var(--white); }
     .hero::after { content: ""; position: absolute; inset: 0; opacity: .18; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.10) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(to bottom, black, transparent); }
     .hero-inner { position: relative; z-index: 1; max-width: 800px; }
@@ -155,6 +162,13 @@
     .column-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .column-card .column-link { margin-top: auto; padding-top: 18px; color: var(--ink-soft); font-size: 13px; font-weight: 700; }
     .column-card:focus-visible { outline: 3px solid #f2d58e; outline-offset: 4px; }
+    .column-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: 34px; padding: 26px 28px; border: 1px solid rgba(208,173,85,.55); border-radius: var(--radius); background: var(--ink); color: var(--white); }
+    .column-cta-lead { max-width: 520px; margin: 0; color: rgba(255,255,255,.8); font-size: 13.5px; line-height: 1.8; }
+    .column-cta-lead strong { color: #f2d58e; white-space: nowrap; }
+    .column-cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .column-cta .button-primary { min-height: 54px; padding: 12px 24px; font-size: 15px; }
+    .column-cta-secondary { color: #f2d58e; font-size: 12.5px; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(242,213,142,.5); }
+    .column-cta-secondary:hover { border-bottom-color: #f2d58e; }
     .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
     .tool-tile { position: relative; display: flex; flex-direction: column; min-height: 250px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(160deg, #fffdf8 0%, #fbf1dd 100%); text-decoration: none; box-shadow: 0 8px 24px rgba(10,22,40,.05); transition: transform .2s ease, box-shadow .2s ease; }
     .tool-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
@@ -188,8 +202,18 @@
     .footer-links a:hover { color: #f2d58e; }
     .copyright { margin: 22px 0 0; color: rgba(255,255,255,.38); font-size: 11px; }
     .u-nowrap { white-space: nowrap; display: inline-block; }
+    @media (max-width: 860px) {
+      .header-inner { flex-wrap: wrap; row-gap: 6px; }
+      .nav-toggle { display: inline-flex; align-items: center; gap: 9px; margin-left: auto; min-width: 44px; min-height: 44px; padding: 8px 13px; border: 1px solid rgba(242,213,142,.55); border-radius: 9px; background: rgba(255,255,255,.06); color: #fff; font-family: inherit; font-size: 12px; font-weight: 700; letter-spacing: .08em; cursor: pointer; }
+      .nav-toggle:hover { border-color: var(--gold); background: rgba(208,173,85,.18); }
+      .nav-toggle:focus-visible { outline: 3px solid #f2d58e; outline-offset: 3px; }
+      .site-nav { display: none; order: 3; flex-basis: 100%; width: 100%; flex-direction: column; align-items: stretch; gap: 0; margin-top: 4px; padding: 2px 2px 8px; border-top: 1px solid rgba(255,255,255,.16); background: var(--ink); border-radius: 0 0 10px 10px; box-shadow: 0 22px 40px rgba(10,22,40,.42); }
+      .site-nav.is-open { display: flex; }
+      .site-nav a { display: flex; align-items: center; min-height: 46px; padding: 12px 6px; border-bottom: 1px solid rgba(255,255,255,.08); color: rgba(255,255,255,.9); font-size: 14.5px; }
+      .site-nav a:last-child { border-bottom: 0; }
+      .site-nav a:hover { color: #f2d58e; }
+    }
     @media (max-width: 800px) {
-      .site-nav { gap: 13px; font-size: 12px; }
       .hero { min-height: auto; padding: 125px 0 64px; }
       .section { padding: 56px 0; }
       .video-grid, .blog-grid, .column-grid, .tool-grid { grid-template-columns: 1fr; }
@@ -216,18 +240,8 @@
     @media (max-width: 480px) {
       .container { width: min(100% - 28px, 1120px); }
       .site-header { padding: 14px 0; }
-      .site-nav { gap: 0; }
-      .site-nav a { display: none; }
-      .site-nav a:first-child {
-        display: inline-flex;
-        align-items: center;
-        min-height: 34px;
-        padding: 5px 12px;
-        font-size: 12px;
-        background: rgba(214, 180, 92, 0.15);
-        border: 1px solid rgba(242, 213, 142, 0.8);
-        border-radius: 20px;
-      }
+      .column-cta { padding: 22px 18px; }
+      .column-cta .button-primary { width: 100%; font-size: 14.5px; }
       .hero { padding: 110px 0 52px; }
       h1 { font-size: 31px; line-height: 1.36; letter-spacing: -0.02em; }
       .hero-copy { font-size: 14.5px; line-height: 1.7; }
@@ -248,15 +262,17 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand" aria-label="ゆゆくりっど トップ"><span>ゆゆ</span>くりっど</a>
-      <nav class="site-nav" aria-label="主なメニュー">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span class="nav-toggle-text">メニュー</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主なメニュー">
         <a href="/start.html" data-analytics="start_hub" data-cta-location="header">目的から選ぶ</a>
-        <a href="/post-guides.html" data-analytics="post_guides_landing" data-cta-location="header">投稿テーマから探す</a>
+        <a href="#tools" data-analytics="tool_nisa_simulator" data-cta-location="header">無料ツール</a>
+        <a href="/column/" data-analytics="column_index" data-cta-location="header">コラム<span class="nav-count">24</span></a>
         <a href="/beginner-guide.html" data-analytics="beginner_guide_landing" data-cta-location="header">はじめての方へ</a>
-        <a href="#videos">動画</a>
-        <a href="#blog">ブログ</a>
-        <a href="/column/" data-analytics="column_index" data-cta-location="header">コラム</a>
-        <a href="/media.html" data-analytics="media_directory" data-cta-location="header">公式メディア</a>
-        <a href="#about">このメディアについて</a>
+        <a href="/about.html" data-analytics="about_operator" data-cta-location="header">運営者情報</a>
+        <a href="/contact.html" data-analytics="contact" data-cta-location="header">お問い合わせ</a>
       </nav>
     </div>
   </header>
@@ -424,6 +440,13 @@
           </div>
           <p class="section-lead">仕組み・数字の読み方・リスクの確認順を、テーマごとに長文で整理しています。動画やチェックシートと合わせて読むと、確認しやすい項目が見つかります。</p>
         </div>
+        <!-- ===== トップ掲載コラム（厳選6本）ここから =====
+             火・金のコラム追加時は、このブロック内を6本に保ちます。
+             ・入れ替えるときは、外すカードの <a class="column-card"> を丸ごと削除し、
+               新しいコラムのカードを同じ書式で追加してください。
+             ・ここから外したコラムは /column/ の一覧に必ず残します（一覧側のカードは削除しない）。
+             ・6本の目安：季節・期限のある制度 3〜4本＋定番の入口 1〜2本＋プロフィール記事 0〜1本。
+            ・data-analytics はカードの識別子です。新規カードは column_<半角スラッグ> で統一します。 -->
         <div class="column-grid">
           <a class="column-card" href="/column/tokutei-kouza-tax-guide.html" data-analytics="column_tokutei_kouza" data-cta-location="column_hub">
             <span class="column-kicker">TAX &amp; ACCOUNT</span>
@@ -443,94 +466,10 @@
             <p>新しい基礎控除と給与所得控除74万円、12月に出す書類、確定申告に回す控除、副業の扱い。</p>
             <span class="column-link">記事を読む →</span>
           </a>
-          <a class="column-card" href="/column/million-yen-10-years.html" data-analytics="column_million_yen" data-cta-location="column_hub">
-            <span class="column-kicker">NISA SIMULATION</span>
-            <h3>100万円を10年寝かせたら？｜銀行預金と新NISAの差と複利の考え方</h3>
-            <p>銀行（年利0.5%・税引後）と新NISA（年利5.0%の仮定）で100万円を10年置くと差は約60.6万円。複利と非課税の効果を内訳で確認。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/caregiver-side-job-story.html" data-analytics="column_caregiver_story" data-cta-location="column_hub">
-            <span class="column-kicker">MY STORY</span>
-            <h3>介護職の私が副業と資産形成を両立させている私のやり方</h3>
-            <p>夜勤のある介護職が、ポイ活・新NISA月13,000円・発信の3本柱を無理なく回す実践記録。FXと睡眠の失敗談、公開できる数字も。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/yield-beyond-numbers.html" data-analytics="column_yield_beyond_numbers" data-cta-location="column_hub">
-            <span class="column-kicker">DUE DILIGENCE</span>
-            <h3>利回りの数字だけでは見えない4つ｜不動産クラウドファンディングで確認したいポイント</h3>
-            <p>運用期間と資金拘束、分配金の原資と分配方式、税金と手取り、事業者・物件のリスクの4視点。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/crowdfunding-tax-take-home.html" data-analytics="column_crowdfunding_tax_take_home" data-cta-location="column_hub">
-            <span class="column-kicker">TAX BASICS</span>
-            <h3>年7%の利益、手取りはいくら？｜不動産クラファンの税金と源泉徴収20.42%の考え方</h3>
-            <p>源泉徴収20.42%の内訳、手取りの計算例、雑所得と確定申告の要否を整理。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/poikatsu-beginners-guide.html" data-analytics="column_poikatsu_beginners" data-cta-location="column_hub">
-            <span class="column-kicker">POINT ACTIVITY</span>
-            <h3>ポイ活の始め方と注意点｜仕組みから確定申告・トラブル回避まで解説</h3>
-            <p>ポイントサイトの仕組み、初心者の4ステップ、ポイントの税金、怪しい勧誘の見分け方。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/crowdfunding-basics.html" data-analytics="column_crowdfunding_basics" data-cta-location="column_hub">
-            <span class="column-kicker">INVESTMENT BASICS</span>
-            <h3>クラウドファンディング入門｜仕組み・利回りの見方・元本割れ対策</h3>
-            <p>お金の流れ、利回りの数字が何を指すか、元本割れが起きる3つの経路と対策を整理。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/nisa-crowdfunding.html" data-analytics="column_nisa_crowdfunding" data-cta-location="column_hub">
-            <span class="column-kicker">ASSET BUILDING</span>
-            <h3>新NISA×クラウドファンディング｜堅実にお金を育てる3層モデル</h3>
-            <p>制度の基本と、守る・育てる・挑戦するの配分。資金拘束をライフイベントと重ねない考え方。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/side-job-selection.html" data-analytics="column_side_job" data-cta-location="column_hub">
-            <span class="column-kicker">SIDE JOB</span>
-            <h3>副業の選び方｜失敗しないための5つの基準と90日ステップ</h3>
-            <p>就業規則・税務・時間の確認から、仕事の3つの型、最初の90日の進め方まで。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/digital-securities-vs-crowdfunding.html" data-analytics="column_compare_st" data-cta-location="column_hub">
-            <span class="column-kicker">COMPARISON</span>
-            <h3>デジタル証券と不動産クラファン｜似て見える2つの違いを6項目で分解</h3>
-            <p>根拠となる制度、保有する権利、流動性、リスクの出方を比較して選び分ける。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/household-defense.html" data-analytics="column_household" data-cta-location="column_hub">
-            <span class="column-kicker">HOUSEHOLD</span>
-            <h3>資産運用を長く続けるための家計防衛とポートフォリオ管理</h3>
-            <p>整える順番、防衛資金の目安、固定費の見直し、リバランスと記録の作り方。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/investment-info-literacy.html" data-analytics="column_literacy" data-cta-location="column_hub">
-            <span class="column-kicker">LITERACY</span>
-            <h3>投資情報の見極め方｜広告記事の読み分けと危険なサイン</h3>
-            <p>一次情報の探し方、PR表記の読み方、数字のトリックと公的な相談先。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/point-activity-pitfalls.html" data-analytics="column_point_activity" data-cta-location="column_hub">
-            <span class="column-kicker">POINT ACTIVITY</span>
-            <h3>ポイ活・キャンペーン特典で損をしないための確認ポイント</h3>
-            <p>付与条件の読み方、投資完了条件、対象外決済、付与時期、規約リスクの見抜き方。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/nisa-and-side-job-balance.html" data-analytics="column_work_balance" data-cta-location="column_hub">
-            <span class="column-kicker">WORK &amp; ASSETS</span>
-            <h3>本業と副業・資産形成を無理なく両立する時間とお金の配分術</h3>
-            <p>使える時間の測り方、先取りの自動化、防衛資金の順番、確定申告の線引き。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/real-estate-crowdfunding-checklist.html" data-analytics="column_re_cf_check" data-cta-location="column_hub">
-            <span class="column-kicker">DUE DILIGENCE</span>
-            <h3>不動産クラファンの案件ページで最初に見るべき7つの項目</h3>
-            <p>劣後出資割合・運用期間・募集方式・分配頻度・途中解約・税引後・情報開示。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/affiliator-disclosure-and-trust.html" data-analytics="column_disclosure_trust" data-cta-location="column_hub">
-            <span class="column-kicker">TRUST &amp; DISCLOSURE</span>
-            <h3>「誇大表現」と「PR表記」を見分ける基準</h3>
-            <p>ステマ規制の考え方、断定的表現の注意点、数字のトリック、一次情報の確認手順。</p>
+          <a class="column-card" href="/column/ideco-2026-reform.html" data-analytics="column_ideco_reform" data-cta-location="column_hub">
+            <span class="column-kicker">PENSION &amp; TAX</span>
+            <h3>iDeCoは2026年12月に変わる｜拠出限度額・加入年齢と12月までの手続き</h3>
+            <p>区分別の上限額、加入年齢70歳への引き上げ、掛金額変更の期限、所得控除とNISAとの使い分け。</p>
             <span class="column-link">記事を読む →</span>
           </a>
           <a class="column-card" href="/column/nisa-tsumitate-vs-growth.html" data-analytics="column_nisa_frames" data-cta-location="column_hub">
@@ -539,40 +478,20 @@
             <p>対象商品・買い方・金額配分の3つの判断基準。枠の数え方と誤解しやすい4つのポイント。</p>
             <span class="column-link">記事を読む →</span>
           </a>
-          <a class="column-card" href="/column/side-job-200k-tax-guide.html" data-analytics="column_sidejob_tax" data-cta-location="column_hub">
-            <span class="column-kicker">TAX BASICS</span>
-            <h3>副業の所得20万円ルールとは？確定申告・住民税・経費の基礎整理</h3>
-            <p>判定に使う「所得」の計算、20万円以下でも申告が必要なケース、経費と家事按分。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/fund-documents-checklist.html" data-analytics="column_fund_docs" data-cta-location="column_hub">
-            <span class="column-kicker">DUE DILIGENCE</span>
-            <h3>ファンド資料の読み方｜契約成立前書面を5つの視点で読む</h3>
-            <p>誰が・何に、物件と前提、損失はどこまで・誰が、いつ・どう出るか、費用と関係者の5視点。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/real-estate-crowdfunding-portfolio.html" data-analytics="column_cf_portfolio" data-cta-location="column_hub">
-            <span class="column-kicker">PORTFOLIO DESIGN</span>
-            <h3>不動産クラファンの分散投資と償還スケジュール管理</h3>
-            <p>分散を測る4つの軸、償還期日の重なり、資金拘束率、スケジュール表の列設計と自分ルール。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/investment-trust-selection.html" data-analytics="column_fund_selection" data-cta-location="column_hub">
-            <span class="column-kicker">FUND SELECTION</span>
-            <h3>投資信託の選び方｜コスト・運用方針・分配方針の3点で絞る</h3>
-            <p>信託報酬と総経費率、ベンチマークと為替ヘッジ、分配金の内訳と繰上償還の確認順。</p>
-            <span class="column-link">記事を読む →</span>
-          </a>
-          <a class="column-card" href="/column/ideco-2026-reform.html" data-analytics="column_ideco_reform" data-cta-location="column_hub">
-            <span class="column-kicker">PENSION &amp; TAX</span>
-            <h3>iDeCoは2026年12月に変わる｜拠出限度額・加入年齢と12月までの手続き</h3>
-            <p>区分別の上限額、加入年齢70歳への引き上げ、掛金額変更の期限、所得控除とNISAとの使い分け。</p>
+          <a class="column-card" href="/column/caregiver-side-job-story.html" data-analytics="column_caregiver_story" data-cta-location="column_hub">
+            <span class="column-kicker">MY STORY</span>
+            <h3>介護職の私が副業と資産形成を両立させている私のやり方</h3>
+            <p>夜勤のある介護職が、ポイ活・新NISA月13,000円・発信の3本柱を無理なく回す実践記録。FXと睡眠の失敗談、公開できる数字も。</p>
             <span class="column-link">記事を読む →</span>
           </a>
         </div>
-        <div class="cta-row">
-          <a class="button button-primary" href="/column/" data-analytics="column_index" data-cta-location="column_hub">コラム一覧を見る</a>
-          <a class="button button-secondary" href="/about.html" data-analytics="about_operator" data-cta-location="column_hub">運営者情報と編集方針</a>
+        <!-- ===== トップ掲載コラム（厳選6本）ここまで ===== -->
+        <div class="column-cta">
+          <p class="column-cta-lead">トップでは、いま読んでほしい<strong>6本</strong>を掲載しています。残りのコラムも含めた<strong>全24本</strong>は、カテゴリとキーワードで絞り込んで探せます。</p>
+          <div class="column-cta-actions">
+            <a class="button button-primary" href="/column/" data-analytics="column_index" data-cta-location="column_hub">全24本のコラム一覧を見る（カテゴリ・検索）→</a>
+            <a class="column-cta-secondary" href="/about.html" data-analytics="about_operator" data-cta-location="column_hub">運営者情報と編集方針</a>
+          </div>
         </div>
       </div>
     </section>
@@ -692,5 +611,6 @@
       });
     });
   </script>
+  <script src="/assets/site-nav.js" defer></script>
 </body>
 </html>

@@ -37,9 +37,14 @@
 <header class="site-header">
   <div class="container">
     <a href="/" class="brand"><span>ゆゆ</span>くりっど</a>
-    <nav class="site-nav" aria-label="主なメニュー">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-text">メニュー</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主なメニュー">
       <a href="/start.html">目的から選ぶ</a>
-      <a href="/column/" class="is-current">コラム</a>
+      <a href="/#tools">無料ツール</a>
+      <a href="/column/" class="is-current" aria-current="page">コラム<span class="nav-count">24</span></a>
       <a href="/beginner-guide.html">はじめての方へ</a>
       <a href="/about.html">運営者情報</a>
       <a href="/contact.html">お問い合わせ</a>
@@ -66,151 +71,174 @@
 
 <main class="page-section">
   <div class="container">
-    <div class="card-grid">
-      <a class="article-card" href="/column/tokutei-kouza-tax-guide.html">
+    <div class="column-controls">
+      <h2 class="visually-hidden">コラムを絞り込む</h2>
+      <div class="filter-tabs" role="group" aria-label="カテゴリで絞り込む">
+      <button type="button" class="filter-tab" data-cat="all" aria-pressed="true">すべて<span class="tab-count">24</span></button>
+        <button type="button" class="filter-tab" data-cat="tax" aria-pressed="false">税金・制度<span class="tab-count">6</span></button>
+        <button type="button" class="filter-tab" data-cat="invest" aria-pressed="false">NISA・投資<span class="tab-count">8</span></button>
+        <button type="button" class="filter-tab" data-cat="cf" aria-pressed="false">クラファン<span class="tab-count">8</span></button>
+        <button type="button" class="filter-tab" data-cat="work" aria-pressed="false">副業・働き方<span class="tab-count">4</span></button>
+        <button type="button" class="filter-tab" data-cat="life" aria-pressed="false">家計・リテラシー<span class="tab-count">6</span></button>
+      </div>
+      <div class="column-search">
+        <label class="visually-hidden" for="column-search-input">キーワードで検索</label>
+        <input type="search" id="column-search-input" data-column-search placeholder="キーワードで検索（例：NISA・年末調整）" autocomplete="off">
+        <button type="button" class="search-clear" data-search-clear hidden>クリア</button>
+      </div>
+      <p class="filter-status" role="status" aria-live="polite">全<span data-total-count>24</span>件中 <strong data-visible-count>24</strong>件を表示しています。</p>
+    </div>
+    <div class="card-grid" data-column-grid>
+      <a class="article-card" data-cats="tax" href="/column/tokutei-kouza-tax-guide.html">
         <span class="card-kicker">TAX &amp; ACCOUNT</span>
         <h3>特定口座は「源泉徴収あり」と「なし」どっち？｜損益通算・繰越控除と12月の判断</h3>
         <p>源泉徴収あり・なしで変わること、損益通算できる相手とできない相手、3年の繰越控除、12月の損出しで年内扱いになる最終約定日（12月28日）。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/furusato-nozei-2026.html">
+      <a class="article-card" data-cats="tax" href="/column/furusato-nozei-2026.html">
         <span class="card-kicker">TAX &amp; LOCAL</span>
         <h3>ふるさと納税は12月31日で締め切り｜2026年分の控除上限とワンストップ特例・確定申告の分かれ目</h3>
         <p>年内に寄附として扱われる条件、控除上限の決まり方（所得割額の2割）、ワンストップ特例の条件と1月10日必着、確定申告に回るケース、2025年10月・2026年10月の制度変更。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/year-end-adjustment-2026.html">
+      <a class="article-card" data-cats="tax" href="/column/year-end-adjustment-2026.html">
         <span class="card-kicker">TAX &amp; PAYROLL</span>
         <h3>年末調整は2026年12月1日から変わる｜基礎控除104万円・扶養の所得要件62万円と12月に出す書類</h3>
         <p>新しい基礎控除と給与所得控除74万円、扶養の所得要件62万円、12月に出す書類、確定申告に回す控除、副業の扱いを整理。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/crowdfunding-basics.html">
+      <a class="article-card" data-cats="cf" href="/column/crowdfunding-basics.html">
         <span class="card-kicker">INVESTMENT BASICS</span>
         <h3>クラウドファンディング入門｜仕組み・利回りの見方・元本割れ対策</h3>
         <p>お金の流れ、利回りの数字の読み方、元本割れが起きる3つの経路と対策、申込み前チェックリスト。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/nisa-crowdfunding.html">
+      <a class="article-card" data-cats="invest cf" href="/column/nisa-crowdfunding.html">
         <span class="card-kicker">ASSET BUILDING</span>
         <h3>新NISA×クラウドファンディング｜堅実にお金を育てる3層モデル</h3>
         <p>制度の基本、NISAとクラファンの役割の違い、守る・育てる・挑戦するの配分と資金拘束の設計。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/side-job-selection.html">
+      <a class="article-card" data-cats="work" href="/column/side-job-selection.html">
         <span class="card-kicker">SIDE JOB</span>
         <h3>副業の選び方｜失敗しないための5つの基準と90日ステップ</h3>
         <p>就業規則・税務・時間の確認から、仕事の3つの型、5つの判断基準、最初の90日の進め方まで。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/digital-securities-vs-crowdfunding.html">
+      <a class="article-card" data-cats="cf invest" href="/column/digital-securities-vs-crowdfunding.html">
         <span class="card-kicker">COMPARISON</span>
         <h3>デジタル証券と不動産クラファン｜似て見える2つの違いを6項目で分解</h3>
         <p>根拠となる制度、保有する権利、最低投資額、流動性、リスクの出方、選び分けの判断軸。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/household-defense.html">
+      <a class="article-card" data-cats="invest life" href="/column/household-defense.html">
         <span class="card-kicker">HOUSEHOLD</span>
         <h3>資産運用を長く続けるための家計防衛とポートフォリオ管理</h3>
         <p>整える順番、防衛資金の目安、固定費の見直し、リバランスと記録、続けるための工夫。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/investment-info-literacy.html">
+      <a class="article-card" data-cats="life" href="/column/investment-info-literacy.html">
         <span class="card-kicker">LITERACY</span>
         <h3>投資情報の見極め方｜広告記事の読み分けと危険なサイン</h3>
         <p>情報の3層構造、一次情報の探し方、PR表記の読み方、危険な言葉と数字のトリック。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/point-activity-pitfalls.html">
+      <a class="article-card" data-cats="life" href="/column/point-activity-pitfalls.html">
         <span class="card-kicker">POINT ACTIVITY</span>
         <h3>ポイ活・キャンペーン特典で損をしないための確認ポイント</h3>
         <p>付与条件の読み方、投資完了条件、対象外決済、付与時期、規約リスクの見抜き方とチェックリスト。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/nisa-and-side-job-balance.html">
+      <a class="article-card" data-cats="invest work" href="/column/nisa-and-side-job-balance.html">
         <span class="card-kicker">WORK &amp; ASSETS</span>
         <h3>本業と副業・資産形成を無理なく両立する時間とお金の配分術</h3>
         <p>使える時間の測り方、先取りの自動化、防衛資金の順番、確定申告の線引き、90日の組み立て。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/real-estate-crowdfunding-checklist.html">
+      <a class="article-card" data-cats="cf" href="/column/real-estate-crowdfunding-checklist.html">
         <span class="card-kicker">DUE DILIGENCE</span>
         <h3>不動産クラウドファンディングの案件ページで最初に見るべき7つの項目</h3>
         <p>劣後出資割合、運用期間、募集方式、分配頻度、途中解約、税引後手取り、情報開示の確認順。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/affiliator-disclosure-and-trust.html">
+      <a class="article-card" data-cats="life" href="/column/affiliator-disclosure-and-trust.html">
         <span class="card-kicker">TRUST &amp; DISCLOSURE</span>
         <h3>お金・投資の情報発信で「誇大表現」と「PR表記」を見分ける基準</h3>
         <p>ステマ規制の考え方、断定的表現の注意点、数字のトリック、一次情報の確認手順と発信側の心得。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/nisa-tsumitate-vs-growth.html">
+      <a class="article-card" data-cats="invest" href="/column/nisa-tsumitate-vs-growth.html">
         <span class="card-kicker">NISA BASICS</span>
         <h3>新NISAの「つみたて投資枠」と「成長投資枠」どう使い分ける？</h3>
         <p>対象商品・買い方・金額配分の3つの判断基準、枠の数え方、誤解しやすい4つのポイント。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/side-job-200k-tax-guide.html">
+      <a class="article-card" data-cats="tax work" href="/column/side-job-200k-tax-guide.html">
         <span class="card-kicker">TAX BASICS</span>
         <h3>副業の所得20万円ルールとは？確定申告・住民税・経費の基礎整理</h3>
         <p>判定に使う「所得」の計算、20万円以下でも申告が必要なケース、経費と家事按分、帳簿と所得区分。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-          <a class="article-card" href="/column/fund-documents-checklist.html">
+          <a class="article-card" data-cats="cf" href="/column/fund-documents-checklist.html">
         <span class="card-kicker">DUE DILIGENCE</span>
         <h3>ファンド資料の読み方｜契約成立前書面を5つの視点で読むチェックリスト</h3>
         <p>誰が・何に、物件と前提、損失はどこまで・誰が、いつ・どう出るか、費用と関係者の5視点と読む順番。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/real-estate-crowdfunding-portfolio.html">
+      <a class="article-card" data-cats="cf" href="/column/real-estate-crowdfunding-portfolio.html">
         <span class="card-kicker">PORTFOLIO DESIGN</span>
         <h3>不動産クラウドファンディングの分散投資と償還スケジュール管理</h3>
         <p>分散を測る4つの軸、償還期日の重なり、資金拘束率、スケジュール表の列設計、自分ルールと90日ステップ。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/investment-trust-selection.html">
+      <a class="article-card" data-cats="invest" href="/column/investment-trust-selection.html">
         <span class="card-kicker">FUND SELECTION</span>
         <h3>投資信託の選び方｜コスト・運用方針・分配方針の3点で絞る</h3>
         <p>目論見書の同じ欄を同じ順で比べる手順。信託報酬と総経費率、ベンチマークと為替ヘッジ、分配金の内訳と繰上償還。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/ideco-2026-reform.html">
+      <a class="article-card" data-cats="tax invest" href="/column/ideco-2026-reform.html">
         <span class="card-kicker">PENSION &amp; TAX</span>
         <h3>iDeCoは2026年12月に変わる｜拠出限度額・加入年齢と12月までの手続き</h3>
         <p>区分別の上限額（23,000円→62,000円、68,000円→75,000円）、第5号加入者、掛金額変更の期限、所得控除の試算とNISAとの使い分け。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/yield-beyond-numbers.html">
+      <a class="article-card" data-cats="cf" href="/column/yield-beyond-numbers.html">
         <span class="card-kicker">DUE DILIGENCE</span>
         <h3>利回りの数字だけでは見えない4つ｜不動産クラウドファンディングで確認したいポイント</h3>
         <p>運用期間と資金拘束、分配金の原資と分配方式、税金と手取り、事業者・物件のリスクの4視点。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/crowdfunding-tax-take-home.html">
+      <a class="article-card" data-cats="tax cf" href="/column/crowdfunding-tax-take-home.html">
         <span class="card-kicker">TAX BASICS</span>
         <h3>年7%の利益、手取りはいくら？｜不動産クラファンの税金と源泉徴収20.42%の考え方</h3>
         <p>源泉徴収20.42%の内訳、手取りの計算例、雑所得と確定申告の要否を整理。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/poikatsu-beginners-guide.html">
+      <a class="article-card" data-cats="life" href="/column/poikatsu-beginners-guide.html">
         <span class="card-kicker">POINT ACTIVITY</span>
         <h3>ポイ活の始め方と注意点｜仕組みから確定申告・トラブル回避まで解説</h3>
         <p>ポイントサイトの仕組み、初心者の4ステップ、ポイントの税金、怪しい勧誘の見分け方。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/million-yen-10-years.html">
+      <a class="article-card" data-cats="invest" href="/column/million-yen-10-years.html">
         <span class="card-kicker">NISA SIMULATION</span>
         <h3>100万円を10年寝かせたら？｜銀行預金と新NISAの差と複利の考え方</h3>
         <p>銀行（年利0.5%）と新NISA（年利5.0%の仮定）の10年後の差は約60.6万円。複利の仕組みと、非課税の効果は約13.1万円という内訳。</p>
         <span class="card-link">記事を読む →</span>
       </a>
-      <a class="article-card" href="/column/caregiver-side-job-story.html">
+      <a class="article-card" data-cats="work life" href="/column/caregiver-side-job-story.html">
         <span class="card-kicker">MY STORY</span>
         <h3>介護職の私が副業と資産形成を両立させている私のやり方</h3>
         <p>夜勤のある介護職が、ポイ活・新NISA月13,000円・発信の3本柱を回す実践記録。FXと睡眠の失敗談、公開できる数字も。</p>
         <span class="card-link">記事を読む →</span>
       </a>
+    </div>
+
+    <div class="filter-empty" data-filter-empty hidden>
+      <p class="filter-empty-lead">条件に合うコラムが見つかりませんでした。</p>
+      <p>キーワードを短くするか、別のカテゴリを選んでみてください。</p>
+      <button type="button" class="filter-reset" data-filter-reset>すべてのコラムを表示する</button>
     </div>
 
     <div class="disclaimer" style="margin-top:40px">
@@ -240,5 +268,85 @@
     <p class="copyright">© 2026 ゆゆくりっど All Rights Reserved.</p>
   </div>
 </footer>
+<script>
+    // カテゴリ絞り込み＋キーワード検索（外部ライブラリなし）
+    (() => {
+      const grid = document.querySelector('[data-column-grid]');
+      if (!grid) return;
+      const cards = Array.from(grid.querySelectorAll('.article-card'));
+      const tabs = Array.from(document.querySelectorAll('.filter-tab[data-cat]'));
+      const input = document.querySelector('[data-column-search]');
+      const clearButton = document.querySelector('[data-search-clear]');
+      const visibleCount = document.querySelector('[data-visible-count]');
+      const totalCount = document.querySelector('[data-total-count]');
+      const empty = document.querySelector('[data-filter-empty]');
+      const resetButton = document.querySelector('[data-filter-reset]');
+      let activeCategory = 'all';
+
+      const normalize = (value) => String(value || '').normalize('NFKC').toLowerCase();
+      const categoriesOf = (card) => (card.dataset.cats || '').split(/\s+/).filter(Boolean);
+
+      const counts = { all: cards.length };
+      cards.forEach((card) => categoriesOf(card).forEach((category) => {
+        counts[category] = (counts[category] || 0) + 1;
+      }));
+      tabs.forEach((tab) => {
+        const badge = tab.querySelector('.tab-count');
+        const count = counts[tab.dataset.cat];
+        if (badge && typeof count === 'number') badge.textContent = count;
+      });
+      if (totalCount) totalCount.textContent = cards.length;
+
+      const apply = () => {
+        const query = normalize(input ? input.value : '');
+        const terms = query.split(/\s+/).filter(Boolean);
+        let shown = 0;
+        cards.forEach((card) => {
+          const inCategory = activeCategory === 'all' || categoriesOf(card).includes(activeCategory);
+          const haystack = normalize(card.textContent);
+          const matchesTerms = terms.every((term) => haystack.includes(term));
+          const visible = inCategory && matchesTerms;
+          card.hidden = !visible;
+          if (visible) shown += 1;
+        });
+        if (visibleCount) visibleCount.textContent = shown;
+        if (empty) empty.hidden = shown !== 0;
+        if (clearButton) clearButton.hidden = !(input && input.value);
+      };
+
+      const selectCategory = (category) => {
+        activeCategory = category;
+        tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.cat === category)));
+        apply();
+      };
+
+      tabs.forEach((tab) => tab.addEventListener('click', () => selectCategory(tab.dataset.cat)));
+
+      if (input) {
+        input.addEventListener('input', apply);
+        input.addEventListener('search', apply);
+        input.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && input.value) {
+            input.value = '';
+            apply();
+          }
+        });
+      }
+      if (clearButton) clearButton.addEventListener('click', () => {
+        if (!input) return;
+        input.value = '';
+        input.focus();
+        apply();
+      });
+      if (resetButton) resetButton.addEventListener('click', () => {
+        if (input) input.value = '';
+        selectCategory('all');
+        if (input) input.focus();
+      });
+
+      apply();
+    })();
+  </script>
+<script src="/assets/site-nav.js" defer></script>
 </body>
 </html>

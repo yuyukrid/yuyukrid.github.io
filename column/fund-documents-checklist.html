@@ -52,9 +52,14 @@
 <header class="site-header">
   <div class="container">
     <a href="/" class="brand"><span>ゆゆ</span>くりっど</a>
-    <nav class="site-nav" aria-label="主なメニュー">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-text">メニュー</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主なメニュー">
       <a href="/start.html">目的から選ぶ</a>
-      <a href="/column/" class="is-current">コラム</a>
+      <a href="/#tools">無料ツール</a>
+      <a href="/column/" class="is-current" aria-current="page">コラム<span class="nav-count">24</span></a>
       <a href="/beginner-guide.html">はじめての方へ</a>
       <a href="/about.html">運営者情報</a>
       <a href="/contact.html">お問い合わせ</a>
@@ -256,5 +261,6 @@
     <p class="copyright">© 2026 ゆゆくりっど All Rights Reserved.</p>
   </div>
 </footer>
+<script src="/assets/site-nav.js" defer></script>
 </body>
 </html>
