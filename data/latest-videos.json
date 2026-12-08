@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-07T08:29:09.298Z",
+  "updatedAt": "2026-12-08T10:59:33.310Z",
   "videos": [
+    {
+      "id": "t0P1xB4svEU",
+      "title": "実家の土地、1社だけで決めてない？イエカレで複数社を比較 #PR",
+      "url": "https://www.youtube.com/shorts/t0P1xB4svEU",
+      "thumbnail": "https://i1.ytimg.com/vi/t0P1xB4svEU/hqdefault.jpg",
+      "published": "2026-12-07T12:31:46+00:00",
+      "dateLabel": "2026.12.07"
+    },
     {
       "id": "S3QuMNFZ-wM",
       "title": "ふるさと納税2026年分｜12/31まであと24日、年末の確認ポイント #Shorts",
@@ -41,14 +49,6 @@
       "url": "https://www.youtube.com/shorts/0Qno65y3JqM",
       "thumbnail": "https://i1.ytimg.com/vi/0Qno65y3JqM/hqdefault.jpg",
       "published": "2026-12-02T12:20:42+00:00",
-      "dateLabel": "2026.12.02"
-    },
-    {
-      "id": "5LnJIHzu-lM",
-      "title": "【12/2 12:00先着】年22.0%・10万円から｜TORCHES No.75 データセンター用地ファンド #PR",
-      "url": "https://www.youtube.com/shorts/5LnJIHzu-lM",
-      "thumbnail": "https://i2.ytimg.com/vi/5LnJIHzu-lM/hqdefault.jpg",
-      "published": "2026-12-02T00:45:24+00:00",
       "dateLabel": "2026.12.02"
     }
   ]
