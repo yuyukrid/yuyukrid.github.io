@@ -194,6 +194,7 @@ a:hover { color: #4d3a12; }
 .summary ul { margin: 0; padding-left: 1.3em; color: rgba(255, 255, 255, .87); font-size: 15px; }
 .summary li { margin-bottom: .5em; }
 .summary li::marker { color: var(--gold); }
+.summary strong { color: #fff; }
 
 /* tables */
 .table-wrap { margin: 0 0 1.8em; overflow-x: auto; }
