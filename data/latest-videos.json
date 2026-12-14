@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-13T13:34:10.966Z",
+  "updatedAt": "2026-12-14T14:25:21.182Z",
   "videos": [
+    {
+      "id": "aTY8qq7_bdA",
+      "title": "NISAの締切は12月30日じゃない。受渡日で枠が消える話 #Shorts",
+      "url": "https://www.youtube.com/shorts/aTY8qq7_bdA",
+      "thumbnail": "https://i2.ytimg.com/vi/aTY8qq7_bdA/hqdefault.jpg",
+      "published": "2026-12-14T00:24:09+00:00",
+      "dateLabel": "2026.12.14"
+    },
     {
       "id": "QcGOW-KsQk0",
       "title": "老後約2,000万円は「条件つき」の試算です #Shorts #PR",
@@ -42,14 +50,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/kbCfaGGZAQU/hqdefault.jpg",
       "published": "2026-12-11T11:47:48+00:00",
       "dateLabel": "2026.12.11"
-    },
-    {
-      "id": "lDai1hpTcOw",
-      "title": "利益が出た年は12月28日まで｜10万円で20,315円戻る「損益通算」の期限【完全非PR】",
-      "url": "https://www.youtube.com/shorts/lDai1hpTcOw",
-      "thumbnail": "https://i1.ytimg.com/vi/lDai1hpTcOw/hqdefault.jpg",
-      "published": "2026-12-10T01:10:50+00:00",
-      "dateLabel": "2026.12.10"
     }
   ]
 }
