@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="上場株式の配当は「確定申告不要・総合課税・申告分離課税」の3択。配当控除の控除率と有利になる目安、特定口座（源泉徴収あり）でも確定申告できること、外国株の配当で使う外国税額控除の計算式・控除限度額・3年繰越・必要書類、NISAとの関係を国税庁の一次情報で整理します。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://yuyukrid.github.io/column/dividend-tax-credit-2026.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="ゆゆくりっど">
+  <meta property="og:title" content="配当控除と外国税額控除の基本｜確定申告で変わる配当金の手取りとNISA・特定口座の分かれ目">
+  <meta property="og:description" content="配当の税金は3つの課税方式から選ぶ。配当控除の控除率と有利な目安、特定口座でも申告できること、外国税額控除の計算式・必要書類、NISAとの関係を整理。">
+  <meta property="og:url" content="https://yuyukrid.github.io/column/dividend-tax-credit-2026.html">
+  <meta name="twitter:card" content="summary">
+  <title>配当控除と外国税額控除の基本｜確定申告で変わる配当金の手取りとNISA・特定口座の分かれ目｜ゆゆくりっど</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-31T0RF0KFP"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-31T0RF0KFP');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/column.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "配当控除と外国税額控除の基本｜確定申告で変わる配当金の手取りとNISA・特定口座の分かれ目",
+    "description": "上場株式の配当は「確定申告不要・総合課税・申告分離課税」の3択。配当控除の控除率と有利になる目安、特定口座（源泉徴収あり）でも確定申告できること、外国株の配当で使う外国税額控除の計算式・控除限度額・3年繰越・必要書類、NISAとの関係を国税庁の一次情報で整理します。",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "ja",
+    "mainEntityOfPage": "https://yuyukrid.github.io/column/dividend-tax-credit-2026.html",
+    "author": { "@type": "Person", "name": "牛山雄太（ゆゆし）", "url": "https://yuyukrid.github.io/about.html" },
+    "publisher": { "@type": "Organization", "name": "ゆゆくりっど", "url": "https://yuyukrid.github.io/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://yuyukrid.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "コラム", "item": "https://yuyukrid.github.io/column/" },
+      { "@type": "ListItem", "position": 3, "name": "配当控除と外国税額控除の基本" }
+    ]
+  }
+  </script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5598681929883061"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand"><span>ゆゆ</span>くりっど</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-text">メニュー</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主なメニュー">
+      <a href="/start.html">目的から選ぶ</a>
+      <a href="/#tools">無料ツール</a>
+      <a href="/column/" class="is-current" aria-current="page">コラム<span class="nav-count">28</span></a>
+      <a href="/beginner-guide.html">はじめての方へ</a>
+      <a href="/about.html">運営者情報</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="パンくずリスト">
+  <div class="container">
+    <ol>
+      <li><a href="/">ホーム</a></li>
+      <li><a href="/column/">コラム</a></li>
+      <li>配当控除と外国税額控除の基本</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <div class="container-narrow">
+    <p class="kicker">TAX &amp; DIVIDEND</p>
+    <h1>配当金の税金は、<br>確定申告で変わる</h1>
+    <p class="article-lead">株式の配当金は、受け取るときに20.315%が源泉徴収されます。国内株なら<strong>配当控除</strong>、外国株なら<strong>外国税額控除</strong>。どちらも確定申告をして初めて使える仕組みです。令和8年分の申告を前に、控除の率と有利・不利の目安、特定口座とNISAの分かれ目を整理します。</p>
+    <div class="article-meta">
+      <span>公開：<strong>2026年12月18日</strong></span>
+      <span>運営者：牛山雄太（ゆゆし）</span>
+      <span>読了目安：約9分</span>
+    </div>
+  </div>
+</div>
+
+<main class="article-wrap">
+  <div class="container-narrow article-body">
+
+    <p>国内株式の配当金は、受け取るときに所得税・復興特別所得税15.315%と住民税5%、合計20.315%が源泉徴収されます。この時点で終わったように見えますが、確定申告をすることで税負担が軽くなる場合があります。</p>
+    <p>キーワードは<strong>配当控除</strong>（国内株の配当を総合課税で申告したときに使う税額控除）と、<strong>外国税額控除</strong>（外国株の配当で現地に納めた所得税を日本の所得税から差し引く仕組み）の2つです。令和8年分の確定申告（令和9年2月16日〜3月15日）を前に、国税庁の一次情報に沿って基本を整理します。</p>
+
+    <div class="toc">
+      <p>この記事の目次</p>
+      <ol>
+        <li><a href="#conclusion">先に結論</a></li>
+        <li><a href="#three-ways">上場株式の配当は3つの課税方式から選ぶ</a></li>
+        <li><a href="#haitou-kojo">配当控除の仕組みと控除率</a></li>
+        <li><a href="#judge">配当控除は得か損か（仮の数字で試算）</a></li>
+        <li><a href="#points">見落としやすいポイント5つ</a></li>
+        <li><a href="#foreign">外国税額控除の基本と計算式</a></li>
+        <li><a href="#procedure">外国税額控除の手続きと必要書類</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#checklist">年末のチェックリスト</a></li>
+        <li><a href="#source">一次情報の確認先</a></li>
+        <li><a href="#summary">まとめ</a></li>
+      </ol>
+    </div>
+
+    <h2 id="conclusion">1. 先に結論</h2>
+    <ul>
+      <li>上場株式の配当は<strong>確定申告不要・総合課税・申告分離課税</strong>の3択。申告不要なら20.315%の源泉徴収で完了。</li>
+      <li><strong>国内株の配当</strong>を総合課税で申告すると<strong>配当控除</strong>が使える。1,000万円以下の部分で所得税10%・住民税2.8%（投信は5%・1.4%）。</li>
+      <li>目安は<strong>所得税率20%以下（課税所得695万円以下）</strong>。23%ではほぼ同水準、33%以上では総合課税が不利。</li>
+      <li><strong>外国株の配当</strong>は確定申告で<strong>外国税額控除</strong>。控除限度額を超えた分は3年繰越。</li>
+      <li><strong>NISA口座</strong>の配当は非課税だが、配当控除・外国税額控除は使えない。</li>
+    </ul>
+
+    <h2 id="three-ways">2. 上場株式の配当は3つの課税方式から選ぶ</h2>
+    <p>国税庁 No.1330「配当金を受け取ったとき（配当所得）」には、上場株式等の配当等（大口株主等を除く）は確定申告で総合課税によらず申告分離課税を選べること、金額にかかわらず確定申告不要制度を選べることが書かれています。3つの違いは次のとおりです。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>課税方式</th><th>申告</th><th>税率</th><th>配当控除</th><th>譲渡損失との損益通算</th><th>合計所得に含まれるか</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>確定申告不要</td><td>不要</td><td>20.315%（源泉徴収で完了）</td><td>なし</td><td>なし</td><td>含まれない</td></tr>
+          <tr><td>総合課税</td><td>確定申告</td><td>所得税は累進税率＋住民税10%</td><td><strong>あり</strong></td><td>なし</td><td>含まれる</td></tr>
+          <tr><td>申告分離課税</td><td>確定申告</td><td>20.315%（所得税等15.315%＋住民税5%）</td><td>なし</td><td><strong>あり</strong></td><td>含まれる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>申告するなら、<strong>全額をまとめて総合課税か申告分離課税のどちらかに選ぶ</strong>必要があり、一度選んだ方式は修正申告で変更できません（国税庁 確定申告書等作成コーナー）。上場株式等以外の配当は、1銘柄・1回あたり「10万円×配当計算期間の月数÷12」以下の少額配当なら申告不要にできます。</p>
+
+    <h2 id="haitou-kojo">3. 配当控除の仕組みと控除率</h2>
+    <p>配当控除は、国内法人の配当と法人税の二重課税を調整する税額控除です。国税庁 No.1250「配当所得があるとき（配当控除）」によると、対象は<strong>国内に本店のある法人からの剰余金配当や証券投資信託の収益の分配など</strong>で、<strong>確定申告で総合課税の適用を受けた配当所得に限られます</strong>。外国法人の配当、投資法人（REIT）の分配金、確定申告不要や申告分離課税を選んだ配当は対象外です。控除額は<strong>算出税額が限度</strong>です。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>配当の種類</th><th>所得税（1,000万円以下の部分）</th><th>所得税（1,000万円超の部分）</th><th>住民税（1,000万円以下の部分）</th><th>住民税（1,000万円超の部分）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>剰余金の配当等（国内株）</td><td><strong>10%</strong></td><td>5%</td><td><strong>2.8%</strong></td><td>1.4%</td></tr>
+          <tr><td>証券投資信託の収益の分配</td><td>5%</td><td>2.5%</td><td>1.4%</td><td>0.7%</td></tr>
+          <tr><td>外貨建等証券投資信託（特定外貨建等以外）</td><td>2.5%</td><td>1.25%</td><td>0.7%</td><td>0.35%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>所得税の控除率はNo.1250、住民税は地方税法附則第5条によります。1,000万円の判定は「課税総所得金額等」（課税総所得金額に分離課税の課税所得などを加えた額）で行います。</p>
+    <div class="note">
+      <p><strong>ここがポイント：</strong>国内株でも、<strong>確定申告で総合課税を選ぶ</strong>こと、<strong>国内本店の法人</strong>であることが配当控除の条件です。</p>
+    </div>
+
+    <h2 id="judge">4. 配当控除は得か損か（仮の数字で試算）</h2>
+    <p>源泉徴収20.315%と、総合課税＋配当控除の実効税率（復興特別所得税2.1%を含む）を比べると、おおむね次のとおりです（計算例であり、国税庁が公表した表ではありません）。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>所得税の税率</th><th>課税される所得金額</th><th>総合課税の実効税率（目安）</th><th>源泉徴収（20.315%）との比較</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>20%以下</td><td>6,949,000円以下</td><td>約17.4%以下</td><td><strong>総合課税が有利</strong></td></tr>
+          <tr><td>23%</td><td>6,950,000円〜8,999,000円</td><td>約20.5%</td><td>ほぼ同じ</td></tr>
+          <tr><td>33%以上</td><td>9,000,000円以上</td><td>約30.7%以上</td><td>源泉徴収のほうが有利</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>（仮の数字）配当以外の課税所得が400万円、国内株の配当が30万円（課税総所得金額等は1,000万円以下）とします。源泉徴収は30万円×20.315%＝<strong>60,945円</strong>。総合課税では配当控除が所得税3万円・住民税8,400円となり、配当分で増える税負担は所得税30,630円＋住民税21,600円＝<strong>52,230円</strong>。約8,700円軽くなります。</p>
+    <p>課税所得が900万円を超えると控除率は半分になり累進税率も上がるため、総合課税は不利です。また、総合課税を選ぶと<strong>配当所得は合計所得金額に含まれ</strong>、国民健康保険料や扶養控除・配偶者控除の判定に影響しうる点に注意してください（鎌倉市の案内参照）。令和4年度税制改正により、令和6年度分以降の個人住民税は所得税と同じ課税方式にそろえることになっています。</p>
+
+    <h2 id="points">5. 見落としやすいポイント5つ</h2>
+    <h3>① 特定口座（源泉徴収あり）でも確定申告できる</h3>
+    <p>源泉徴収口座に受け入れた配当等は、口座ごとに申告するか申告不要かを選べます（1回ごとではない）。受け入れには「源泉徴収選択口座内配当等受入開始届出書」が必要で、その口座の譲渡損失を申告するなら受け入れた配当も併せて申告します（No.1476）。</p>
+    <h3>② 申告するなら全部まとめて</h3>
+    <p>上場株式等の配当を申告するときは、全額について総合課税か申告分離課税のどちらかを選びます。銘柄ごとに分けることはできません。</p>
+    <h3>③ 申告不要なら合計所得金額に含まれない</h3>
+    <p>申告不要を選んだ配当は合計所得金額に含まれません。配当控除のために申告すると含まれ、扶養や保険料の判定に影響しうります。</p>
+    <h3>④ NISAの配当は「受け取り方」で非課税が決まる</h3>
+    <p>NISA口座の上場株式の配当を非課税にするには、証券会社の口座で受け取る<strong>株式数比例配分方式</strong>が必要です。他の方式では20.315%が源泉徴収されます（日本証券業協会）。一度選ぶと他の証券会社の口座も同じ方式になります。投資信託の分配金は手続きなしで非課税です。</p>
+    <h3>⑤ 損益通算を優先するなら申告分離課税</h3>
+    <p>譲渡損失と損益通算するなら申告分離課税を選びます。配当控除は使えなくなるので、どちらが得か比べて判断します。関連コラム：<a href="/column/tokutei-kouza-tax-guide.html">特定口座は「源泉徴収あり」と「なし」どっち？</a></p>
+
+    <h2 id="foreign">6. 外国税額控除の基本と計算式</h2>
+    <p>外国株式の配当は、現地で源泉徴収されたあと日本でも20.315%が課されます。たとえば米国株は現地で10%が引かれたあとの金額に日本で20.315%がかかります（SBI証券の案内）。この二重課税を調整するのが<strong>外国税額控除</strong>です。</p>
+    <p>国税庁 No.1240「居住者に係る外国税額控除」によると、外国所得税を納付する居住者が、次の<strong>控除限度額</strong>までの金額を控除できます。</p>
+    <div class="note">
+      <p><strong>所得税の控除限度額 ＝ その年分の所得税額 ×（調整国外所得金額 ÷ 所得総額）</strong></p>
+    </div>
+    <p>超えた部分は復興特別所得税の控除限度額の範囲でも控除でき、引ききれない金額は<strong>翌年以後3年間</strong>繰り越せます。住民税からも、所得税の控除限度額に30%を乗じた地方税の控除限度額の範囲で控除されます（京都市・文京区の案内参照）。</p>
+    <p>（仮の数字）所得税額12万円、調整国外所得金額50万円、所得総額500万円なら、控除限度額は12万円×（50万円÷500万円）＝<strong>12,000円</strong>。外国所得税が10,000円なら全額、30,000円なら12,000円が限度です。</p>
+    <p><strong>NISA口座の配当等に課される外国所得税は控除対象外</strong>です。No.1240は対象外の外国所得税として「非課税口座内上場株式等の配当等……に対して課される外国所得税額」を挙げています。外国株の配当には配当控除も使えません。</p>
+
+    <h2 id="procedure">7. 外国税額控除の手続きと必要書類</h2>
+    <p>外国税額控除は<strong>確定申告が必要</strong>で、年末調整では受けられず、特定口座（源泉徴収あり）でも自動適用されません。申告書に<strong>「外国税額控除に関する明細書（居住者用）」</strong>、外国所得税額を証する書類、税の名称・金額・納付日・国名などの書類を添付します（No.1240）。</p>
+    <p>金額は、特定口座年間取引報告書（源泉徴収あり）や上場株式配当等の支払通知書（源泉徴収なし・一般口座）で確認できます。令和8年分の確定申告期間は<strong>令和9年2月16日（火）〜3月15日（月）</strong>、還付申告は翌年1月1日から5年間可能です（No.2030）。</p>
+
+    <h2 id="faq">8. よくある質問</h2>
+    <h3>配当控除に金額の下限はありますか</h3>
+    <p>ありません。ただし確定申告で総合課税を選ぶ必要があり、合計所得金額に含まれることによる保険料などへの影響も含めて判断します。</p>
+    <h3>NISAの配当は確定申告すれば外国税額控除が受けられますか</h3>
+    <p>受けられません。NISA口座の配当等は非課税で、その配当等に課された外国所得税は外国税額控除の対象外です（No.1240）。</p>
+
+    <h2 id="checklist">9. 年末のチェックリスト</h2>
+    <ul class="check-list">
+      <li>証券会社の「年間取引報告書」「配当金の支払通知書」を確認した</li>
+      <li>課税方式（申告不要・総合課税・申告分離課税）を決めた</li>
+      <li>課税所得が695万円以下か（配当控除の目安）を確認した</li>
+      <li>申告による保険料・扶養への影響を確認した</li>
+      <li>外国株の配当がある場合、外国源泉徴収税額と控除限度額を計算した</li>
+      <li>NISA口座の上場株式が株式数比例配分方式か確認した</li>
+    </ul>
+
+    <h2 id="source">10. 一次情報の確認先</h2>
+    <p>制度の確認先は、国税庁タックスアンサー No.1250（配当控除）、No.1330（配当所得）、No.1331（申告分離課税）、No.1476（特定口座）、No.1240（外国税額控除）、No.2260（所得税の税率）、No.2030（還付申告）です。NISAの配当受け取りは日本証券業協会「NISA口座における上場株式の配当金等受取方式に関する注意事項」、住民税はお住まいの市区町村の個人住民税の案内（地方税法附則第5条）で確認できます。</p>
+
+    <div class="summary" id="summary">
+      <h2>11. まとめ</h2>
+      <ul>
+        <li>上場株式の配当は<strong>「確定申告不要・総合課税・申告分離課税」の3択</strong>。申告するなら全額をまとめて選ぶ。</li>
+        <li><strong>配当控除</strong>は国内法人の配当を総合課税で申告したときに使え、1,000万円以下の部分で所得税10%・住民税2.8%（投信は5%・1.4%）。</li>
+        <li>有利な目安は<strong>課税所得695万円以下（所得税率20%以下）</strong>。33%以上は不利で、申告すると合計所得金額に含まれる。</li>
+        <li><strong>外国税額控除</strong>は「所得税額×国外所得÷所得総額」が限度。超過分は3年繰越、確定申告と明細書の添付が必要。</li>
+        <li><strong>NISA口座</strong>の配当は非課税だが、配当控除・外国税額控除は使えない。非課税には株式数比例配分方式を選ぶ。</li>
+      </ul>
+    </div>
+
+    <div class="disclaimer">
+      <p><strong>免責事項：</strong>本記事は情報提供を目的としたものであり、特定の金融商品・サービスを推奨するものではありません。税制・制度の金額や要件、申告期間は変更されることがあるため、最新の内容は国税庁・総務省などの公的資料をご確認ください。個別の税務判断は、税務署または税理士にご相談ください。本記事は広告・PRを含みません。</p>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar" aria-hidden="true">ゆ</div>
+      <div>
+        <h2>この記事を書いた人</h2>
+        <p><strong>牛山雄太（ゆゆし）</strong>｜ゆゆくりっど運営者。投資・資産運用と副業に10年以上関わり、2020年からブログ「ゆゆしのマネー情報まとめ」を運営。現在はYouTube・Instagram・noteなど12以上の媒体で、20〜40代の投資初心者向けに情報を発信しています。</p>
+        <p>方針は「判断の材料を整理する」こと。商品の良し悪しを決めつけず、前提・リスク・確認手順を一緒に並べる記事を書いています。<a href="/about.html">運営者情報と編集方針</a></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<section class="related" aria-labelledby="related-title">
+  <div class="container">
+    <h2 id="related-title">あわせて読みたいコラム</h2>
+    <p class="section-lead">同じテーマを、別の角度から整理しています。</p>
+    <div class="card-grid">
+      <a class="article-card" href="/column/tokutei-kouza-tax-guide.html">
+        <span class="card-kicker">TAX &amp; ACCOUNT</span>
+        <h3>特定口座は「源泉徴収あり」と「なし」どっち？｜損益通算・繰越控除と12月の判断</h3>
+        <p>源泉徴収あり・なしで変わること、損益通算できる相手とできない相手、3年の繰越控除、12月の損出しで年内扱いになる最終約定日。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+      <a class="article-card" href="/column/kanpu-shinkoku-2026.html">
+        <span class="card-kicker">TAX &amp; FILING</span>
+        <h3>年末調整で出し忘れた控除は、あとから取り戻せる｜令和8年分の還付申告の手順と落とし穴</h3>
+        <p>還付申告は翌年1月1日から5年間。令和8年分の期限、手順5ステップ、ふるさと納税ワンストップが無効になる落とし穴、必要書類を整理。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+      <a class="article-card" href="/column/nisa-uketori-2026.html">
+        <span class="card-kicker">NISA BASICS</span>
+        <h3>NISAの年末締切は「受渡日」で決まる｜2026年は国内株12月28日(月)15:30・投信は12月18〜25日ごろ</h3>
+        <p>年間投資枠は約定日ではなく受渡日で判定。国内株・米国株・投資信託の最終注文と、投信で間違えやすい点を整理。</p>
+        <span class="card-link">記事を読む →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <p class="footer-title"><span>ゆゆ</span>くりっど</p>
+        <p class="footer-note">投資・副業・お金の基礎を、初心者向けにわかりやすく発信する情報メディアです。掲載内容は情報提供を目的とし、個別の投資判断を推奨するものではありません。</p>
+      </div>
+      <div class="footer-links">
+        <a href="/column/">コラム一覧</a>
+        <a href="/start.html">目的から選ぶ</a>
+        <a href="/beginner-guide.html">はじめての方へ</a>
+        <a href="/about.html">運営者情報</a>
+        <a href="/contact.html">お問い合わせ</a>
+        <a href="/comparison-policy.html">広告・比較方針</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/media.html">公式メディア一覧</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 ゆゆくりっど All Rights Reserved.</p>
+  </div>
+</footer>
+<script src="/assets/site-nav.js" defer></script>
+</body>
+</html>
