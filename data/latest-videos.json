@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-22T06:49:40.800Z",
+  "updatedAt": "2026-12-23T06:12:42.288Z",
   "videos": [
+    {
+      "id": "882gmkl3sKc",
+      "title": "老後約2,000万円は「条件つき」の試算です #Shorts #PR",
+      "url": "https://www.youtube.com/shorts/882gmkl3sKc",
+      "thumbnail": "https://i.ytimg.com/vi/882gmkl3sKc/hqdefault.jpg",
+      "published": "2026-12-23T06:12:41.955Z",
+      "dateLabel": "2026.12.23"
+    },
     {
       "id": "3RHTW5M7pZE",
       "title": "【保存版】ふるさと納税、12/31に買って終わりじゃない！見落としがちな罠3つ",
@@ -42,14 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8NDBiloCXTY/hqdefault.jpg",
       "published": "2026-12-18T12:12:33+00:00",
       "dateLabel": "2026.12.18"
-    },
-    {
-      "id": "XaINmzApSoU",
-      "title": "【満額達成・応募100%】TORCHES No.77 島田市データセンター用地 年22.0%・12.0ヶ月を公式情報のみで整理 #PR",
-      "url": "https://www.youtube.com/shorts/XaINmzApSoU",
-      "thumbnail": "https://i.ytimg.com/vi/XaINmzApSoU/hqdefault.jpg",
-      "published": "2026-12-16T04:52:56+00:00",
-      "dateLabel": "2026.12.16"
     }
   ]
 }
