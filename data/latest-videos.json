@@ -1,8 +1,16 @@
 {
   "channelId": "UCABxg7GwnxlhkuXpEChazLg",
   "channelUrl": "https://www.youtube.com/channel/UCABxg7GwnxlhkuXpEChazLg",
-  "updatedAt": "2026-12-25T06:22:35.444Z",
+  "updatedAt": "2026-12-26T06:09:12.558Z",
   "videos": [
+    {
+      "id": "RpZPFesmJpw",
+      "title": "【速報】noteマネーにピックアップ！【保存版】配当金の税金、確定申告で変わる！確認したい3つの分かれ目",
+      "url": "https://www.youtube.com/shorts/RpZPFesmJpw",
+      "thumbnail": "https://i.ytimg.com/vi/RpZPFesmJpw/hqdefault.jpg",
+      "published": "2026-12-26T06:09:12.507Z",
+      "dateLabel": "2026.12.26"
+    },
     {
       "id": "ypOFwOGxr2c",
       "title": "【保存版】配当金の税金、確定申告で変わる！確認したい3つの分かれ目",
@@ -42,14 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jiCu1a_0iQU/hqdefault.jpg",
       "published": "2026-12-20T12:04:32+00:00",
       "dateLabel": "2026.12.20"
-    },
-    {
-      "id": "JVAi1NBi9A0",
-      "title": "あと12日｜2026年12月の「お金の締切」3つ（NISA・損益通算・ふるさと納税）",
-      "url": "https://www.youtube.com/shorts/JVAi1NBi9A0",
-      "thumbnail": "https://i.ytimg.com/vi/JVAi1NBi9A0/hqdefault.jpg",
-      "published": "2026-12-19T03:48:37+00:00",
-      "dateLabel": "2026.12.19"
     }
   ]
 }
