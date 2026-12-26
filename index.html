@@ -347,6 +347,57 @@
       .column-cta .button-primary { width: 100%; }
       .footer-links { gap: 8px 14px; }
     }
+
+    /* ---------- hero note link ---------- */
+    .hero-note-link { margin: 20px 0 0; font-size: 12px; }
+    .hero-note-link a { color: var(--gold-hi); font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(230, 205, 147, .4); padding-bottom: 2px; }
+    .hero-note-link a:hover { border-bottom-color: var(--gold-hi); }
+
+    /* ---------- author notes（収益ハブ①） ---------- */
+    .note-hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .note-hub-card { display: flex; flex-direction: column; padding: 24px 22px; border: 1px solid var(--line); border-top: 2px solid rgba(201, 165, 92, .6); border-radius: var(--radius); background: var(--paper); text-decoration: none; transition: transform .3s var(--ease), border-color .3s ease, box-shadow .3s ease; }
+    .note-hub-card:hover { transform: translateY(-3px); border-color: rgba(201, 165, 92, .65); box-shadow: 0 22px 44px rgba(10, 22, 40, .08); }
+    .note-hub-card--main { background: var(--ink); border-color: var(--ink); border-top-color: var(--gold); color: var(--white); }
+    .note-hub-card--main:hover { border-color: var(--gold-line); box-shadow: 0 24px 48px rgba(10, 22, 40, .18); }
+    .note-hub-badge { align-self: flex-start; padding: 2px 10px; border-radius: 999px; background: rgba(201, 165, 92, .16); color: #7a5a1a; font-size: 10px; font-weight: 700; letter-spacing: .04em; }
+    .note-hub-card--main .note-hub-badge { background: var(--gold); color: #3b2f12; }
+    .note-hub-card h3 { margin: 12px 0 8px; font-size: 16.5px; line-height: 1.6; text-wrap: balance; }
+    .note-hub-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
+    .note-hub-card--main p { color: rgba(255, 255, 255, .66); }
+    .note-hub-link { margin-top: auto; padding-top: 16px; color: var(--ink-2); font-size: 12px; font-weight: 700; }
+    .note-hub-card--main .note-hub-link { color: var(--gold-hi); }
+    .note-hub-card:hover .note-hub-link { color: #8a6720; }
+    .note-hub-card--main:hover .note-hub-link { color: var(--gold-hi); }
+    .note-hub-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 20px 0 0; font-size: 11.5px; line-height: 1.8; }
+    .note-hub-foot a { color: var(--ink-2); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--gold-line); padding-bottom: 1px; }
+    .note-hub-foot a:hover { color: #8a6720; }
+    .note-hub-foot span { color: var(--muted); }
+
+    /* ---------- compare hub（収益ハブ②） ---------- */
+    .compare-hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .compare-hub-card { display: flex; flex-direction: column; padding: 24px 22px; border: 1px solid var(--line); border-top-color: rgba(201, 165, 92, .55); border-radius: var(--radius); background: var(--white); text-decoration: none; transition: transform .3s var(--ease), border-color .3s ease, box-shadow .3s ease; }
+    .compare-hub-card:hover { transform: translateY(-3px); border-color: rgba(201, 165, 92, .65); box-shadow: 0 22px 44px rgba(10, 22, 40, .08); }
+    .pr-label { align-self: flex-start; padding: 1px 9px; border: 1px solid rgba(138, 103, 32, .45); border-radius: 2px; color: #7a5a1a; font-size: 9.5px; font-weight: 700; letter-spacing: .12em; line-height: 1.7; }
+    .compare-hub-kicker { display: block; margin-top: 12px; color: #8a6720; font-size: 10px; font-weight: 700; letter-spacing: .06em; }
+    .compare-hub-card h3 { margin: 6px 0 8px; font-size: 15.5px; line-height: 1.6; text-wrap: balance; }
+    .compare-hub-card p { margin: 0; color: var(--muted); font-size: 11.5px; line-height: 1.9; }
+    .compare-hub-link { margin-top: auto; padding-top: 16px; color: var(--ink-2); font-size: 11.5px; font-weight: 700; }
+    .compare-hub-card:hover .compare-hub-link { color: #8a6720; }
+    .compare-hub-foot { margin: 20px 0 0; color: var(--muted); font-size: 11.5px; line-height: 1.9; }
+    .compare-hub-foot a { color: var(--ink-2); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--gold-line); padding-bottom: 1px; }
+    .compare-hub-foot a:hover { color: #8a6720; }
+
+    @media (max-width: 1000px) {
+      .note-hub-grid, .compare-hub-grid { grid-template-columns: repeat(2, 1fr); }
+      .note-hub-card--main { grid-column: span 2; }
+    }
+    @media (max-width: 800px) {
+      .note-hub-grid, .compare-hub-grid { grid-template-columns: 1fr; }
+      .note-hub-card--main { grid-column: auto; }
+    }
+    @media (max-width: 600px) {
+      .hero-note-link { display: none; }
+    }
   </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5598681929883061"
      crossorigin="anonymous"></script>
@@ -382,6 +433,7 @@
             <a class="button button-secondary" href="#tools" data-analytics="tool_nisa_simulator" data-cta-location="hero">無料ツールを試す</a>
           </div>
           <p class="hero-topics"><span>新NISA</span><span>資産形成</span><span>副業</span><span>お金の基礎</span></p>
+          <p class="hero-note-link"><a href="#author-notes" data-analytics="author_note_anchor" data-cta-location="hero">運営者の実体験note（noteマネー掲載）を見る →</a></p>
         </div>
 
         <aside class="hero-panel" aria-labelledby="hero-panel-title">
@@ -494,6 +546,48 @@
       </div>
     </section>
 
+    <!-- ===== 運営者の実体験note（収益ハブ①）ここから ===== -->
+    <section id="author-notes" class="section section--white author-notes" aria-labelledby="author-notes-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Author's notes</span>
+            <h2 id="author-notes-title">記事の裏側は、運営者・ゆゆしの実体験noteで。</h2>
+          </div>
+          <p class="section-lead">このサイトの記事は、本の知識ではなく運営者自身の試行錯誤をもとに書いています。数字や失敗談まで含めた実体験は、noteにまとめています。</p>
+        </div>
+
+        <div class="note-hub-grid">
+          <a class="note-hub-card note-hub-card--main" href="https://note.com/y_tya17/n/n57777572b8c8" target="_blank" rel="noopener noreferrer" data-analytics="author_note_nisa" data-cta-location="top_author_notes">
+            <span class="note-hub-badge">有料note｜500円・noteマネー掲載</span>
+            <h3>介護職の私が、夜勤しながら副業と新NISAを両立させている方法</h3>
+            <p>夜勤のある介護職が、ポイ活・新NISA（月13,000円）・発信の3本柱をどう回しているか。FXにのめり込んだ時期や、睡眠を削った失敗も書いています。</p>
+            <span class="note-hub-link">noteで読む（500円）→</span>
+          </a>
+
+          <a class="note-hub-card" href="https://note.com/y_tya17/n/n272cd6994a91" target="_blank" rel="noopener noreferrer" data-analytics="author_note_ai" data-cta-location="top_author_notes">
+            <span class="note-hub-badge">有料note｜980円</span>
+            <h3>介護職の私が、AI総動員で毎日投稿を回している仕組み</h3>
+            <p>睡眠5時間未満の日もある中で、12媒体の投稿をどう回しているか。AIの5役分担、人間が決める3つのこと、公開前に数字ミスを止めるチェック設計まで。</p>
+            <span class="note-hub-link">noteで読む（980円）→</span>
+          </a>
+
+          <a class="note-hub-card" href="https://note.com/y_tya17/n/n8bbe7794fc9c" target="_blank" rel="noopener noreferrer" data-analytics="author_note_profile" data-cta-location="top_author_notes">
+            <span class="note-hub-badge">無料｜プロフィール記事</span>
+            <h3>はじめまして、ゆゆしです！｜介護職×夜勤しながら副業と新NISA</h3>
+            <p>まずは人柄と経歴を知りたい方へ。noteのプロフィール記事は無料で読めます。</p>
+            <span class="note-hub-link">無料で読む →</span>
+          </a>
+        </div>
+
+        <p class="note-hub-foot">
+          <a href="https://note.com/y_tya17/m/ma52da679ec48" target="_blank" rel="noopener noreferrer" data-analytics="author_note_magazine" data-cta-location="top_author_notes">有料noteマガジン「🌙 介護職×夜勤の副業＆AI活用ガイド」を見る →</a>
+          <span>※noteは外部サービスです。有料記事の内容・価格・返金条件はnote上でご確認ください。</span>
+        </p>
+      </div>
+    </section>
+    <!-- ===== 運営者の実体験note ここまで ===== -->
+
     <section id="media" class="section section--ink" aria-labelledby="media-title">
       <div class="container">
         <div class="section-head">
@@ -600,6 +694,48 @@
       </div>
     </section>
 
+    <!-- ===== 目的別の比較・相談（PR）（収益ハブ②）ここから ===== -->
+    <section id="compare" class="section section--sand compare-hub" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Compare &amp; consult</span>
+            <h2 id="compare-title">制度を確認したら、次は具体的な比較へ。</h2>
+          </div>
+          <p class="section-lead">記事で整理した「確認する順番」をもとに、実際のサービスを比べたい方へ。下の記事にはアフィリエイト広告（PR）を含みます。</p>
+        </div>
+
+        <div class="compare-hub-grid">
+          <a class="compare-hub-card" href="https://regimag.jp/b/view/detail/blog/3869/entry/644579/" target="_blank" rel="sponsored noopener noreferrer" data-analytics="pr_wealth_coach" data-cta-location="top_compare">
+            <span class="pr-label">PR</span>
+            <span class="compare-hub-kicker">家計診断・資産運用の無料相談</span>
+            <h3>「老後約2,000万円」は誰でも当てはまる？ウェルスコーチを公式情報で整理</h3>
+            <p>対象条件・相談の流れ・注意点を、公式情報だけで確認した記事です。</p>
+            <span class="compare-hub-link">記事を読む →</span>
+          </a>
+
+          <a class="compare-hub-card" href="https://regimag.jp/b/view/detail/blog/3869/entry/645174/" target="_blank" rel="sponsored noopener noreferrer" data-analytics="pr_townlife_souzoku" data-cta-location="top_compare">
+            <span class="pr-label">PR</span>
+            <span class="compare-hub-kicker">不動産の相続・売却・貸す</span>
+            <h3>実家の不動産相続、まず何から？「タウンライフ不動産相続」の使い方</h3>
+            <p>売る・残す・貸すの判断軸と、専門家への無料一括相談の流れを整理しています。</p>
+            <span class="compare-hub-link">記事を読む →</span>
+          </a>
+
+          <a class="compare-hub-card" href="https://regimag.jp/b/view/detail/blog/3869/entry/642210/" target="_blank" rel="sponsored noopener noreferrer" data-analytics="pr_agcf" data-cta-location="top_compare">
+            <span class="pr-label">PR</span>
+            <span class="compare-hub-kicker">不動産クラウドファンディング</span>
+            <h3>AGクラウドファンディングの口座開設キャンペーン（〜2027/1/31）を整理</h3>
+            <p>条件・手順・注意点をまとめています。内容は記事でご確認ください。投資には元本割れのリスクがあります。</p>
+            <span class="compare-hub-link">記事を読む →</span>
+          </a>
+        </div>
+
+        <p class="compare-hub-foot">※当サイトは申込みページへ直接リンクせず、詳しい解説記事のみをご案内します。広告の有無によって記事の結論は変えません。<a href="/comparison-policy.html" data-analytics="comparison_policy" data-cta-location="top_compare">広告・比較方針を見る →</a></p>
+      </div>
+    </section>
+    <!-- ===== 目的別の比較・相談（PR）ここまで ===== -->
+
     <section class="section--white" aria-labelledby="reading-title">
       <div class="container">
         <div class="reading">
@@ -628,6 +764,7 @@
           <p class="about-copy">投資・副業・お金に関する情報は多く、初めの一歩で迷うことも少なくありません。ゆゆくりっどでは、初心者が基礎を理解し、自分で考えるためのきっかけとなる情報を発信します。</p>
           <p class="about-copy"><strong>運営者は牛山雄太（ゆゆし）</strong>です。投資・資産運用と副業に10年以上関わり、2020年からブログを、2026年から当サイトを運営しています。経歴と編集方針は<a href="/about.html" data-analytics="about_operator" data-cta-location="about">運営者情報</a>、ご連絡は<a href="/contact.html" data-analytics="contact" data-cta-location="about">お問い合わせ</a>をご覧ください。</p>
           <p class="about-copy">最新の発信はYouTubeとブログでご案内しています。内容は適宜見直し、情報の更新日・前提条件・リスクにも注意してご覧ください。<a href="/beginner-guide.html" data-analytics="beginner_guide_landing" data-cta-location="about">はじめての方へ</a>、Instagramで見た内容を探すための<a href="/post-guides.html" data-analytics="post_guides_landing" data-cta-location="about">投稿テーマまとめ</a>、<a href="/quick-checks.html" data-analytics="quick_checks_landing" data-cta-location="about">30秒確認カード</a>、<a href="/glossary.html" data-analytics="term_hub_landing" data-cta-location="about">用語・公式情報ミニハブ</a>も利用できます。</p>
+          <p class="about-copy">運営者の実体験は<a href="https://note.com/y_tya17" target="_blank" rel="noopener noreferrer" data-analytics="author_note_profile" data-cta-location="about">note</a>でも公開しています（有料note2本・noteマネー掲載）。</p>
         </div>
       </div>
     </section>
@@ -648,6 +785,7 @@
           <a href="https://www.instagram.com/yuyushi17" target="_blank" rel="noopener noreferrer" data-analytics="media_instagram" data-cta-location="footer">Instagram</a>
           <a href="https://regimag.jp/b/blog/detail/?blog=3869" target="_blank" rel="noopener noreferrer" data-analytics="media_regimag" data-cta-location="footer">ブログ</a>
           <a href="https://www.youtube.com/@yuyushi17" target="_blank" rel="noopener noreferrer" data-analytics="media_youtube" data-cta-location="footer">YouTube</a>
+          <a href="https://note.com/y_tya17" target="_blank" rel="noopener noreferrer" data-analytics="media_note" data-cta-location="footer">note</a>
           <a href="/beginner-guide.html" data-analytics="beginner_guide_landing" data-cta-location="footer">はじめての方へ</a>
           <a href="/post-guides.html" data-analytics="post_guides_landing" data-cta-location="footer">投稿テーマから探す</a>
           <a href="/quick-checks.html" data-analytics="quick_checks_landing" data-cta-location="footer">30秒確認カード</a>

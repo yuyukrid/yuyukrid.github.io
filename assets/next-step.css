@@ -1,0 +1,31 @@
+/* ===== 次のステップ（収益ハブ） ===== */
+.next-step { padding: 56px 0 60px; background: var(--ink); color: #fff; }
+.next-step .container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+.next-step-kicker { margin: 0; color: #e6cd93; font-size: 11px; font-weight: 700; letter-spacing: .18em; }
+.next-step h2 { margin: 6px 0 4px; color: #fff; font-family: "Noto Serif JP", serif; font-size: 24px; line-height: 1.5; }
+.next-step-lead { margin: 0 0 22px; color: rgba(255, 255, 255, .72); font-size: 13.5px; }
+.next-step-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.next-step-card {
+  display: flex; flex-direction: column; padding: 22px; border-radius: 12px;
+  border: 1px solid rgba(230, 205, 147, .32); background: rgba(255, 255, 255, .045);
+  text-decoration: none; color: #fff; transition: transform .2s ease, border-color .2s ease;
+}
+.next-step-card:hover { transform: translateY(-3px); border-color: #e6cd93; color: #fff; }
+.next-step-badge { align-self: flex-start; padding: 2px 9px; border-radius: 999px; font-size: 10.5px; font-weight: 700; }
+.next-step-badge--note { background: #e6cd93; color: #3b2f12; }
+.next-step-badge--pr, .next-step-badge--free { background: rgba(255, 255, 255, .16); color: #fff; }
+.next-step-card h3 { margin: 10px 0 6px; font-family: "Noto Serif JP", serif; font-size: 16.5px; line-height: 1.55; color: #fff; }
+.next-step-card p { margin: 0; color: rgba(255, 255, 255, .72); font-size: 12.5px; line-height: 1.75; }
+.next-step-link { margin-top: auto; padding-top: 12px; color: #e6cd93; font-size: 12.5px; font-weight: 700; }
+.next-step-pr { margin: 18px 0 0; font-size: 12.5px; line-height: 1.8; }
+.next-step-pr a { color: #e6cd93; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+.next-step-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 18px 0 0; padding: 0; list-style: none; font-size: 12.5px; }
+.next-step-links a { color: rgba(255, 255, 255, .82); }
+.next-step-links a:hover { color: #e6cd93; }
+.next-step-foot { margin: 14px 0 0; color: rgba(255, 255, 255, .55); font-size: 11.5px; line-height: 1.8; }
+.next-step-foot a { color: #e6cd93; }
+@media (max-width: 720px) {
+  .next-step { padding: 40px 0 44px; }
+  .next-step h2 { font-size: 20px; }
+  .next-step-grid { grid-template-columns: 1fr; }
+}
