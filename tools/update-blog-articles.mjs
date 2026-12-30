@@ -9,6 +9,15 @@ const FALLBACK_THUMBNAIL = `https://regimag.jp/resource/blog/${BLOG_ID}/info/pc_
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const outputPath = resolve(__dirname, '../data/latest-blog-articles.json');
 
+const MAX_RETRIES = 3;
+const RETRY_DELAYS_MS = [5000, 15000];
+const RETRYABLE_STATUSES = new Set([403, 408, 425, 429]);
+const REQUEST_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  'Accept': 'application/rss+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.7',
+  'Accept-Language': 'ja,en;q=0.9',
+};
+
 function decodeXml(value = '') {
   return value
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -73,11 +82,40 @@ function parseFeed(xml) {
   });
 }
 
+async function fetchFeedWithRetry(url, maxRetries = MAX_RETRIES) {
+  let lastError = null;
+  for (let attempt = 0; attempt < maxRetries; attempt += 1) {
+    try {
+      const response = await fetch(url, { headers: REQUEST_HEADERS });
+      if (response.ok) return response;
+      const isRetryable = RETRYABLE_STATUSES.has(response.status) || response.status >= 500;
+      lastError = new Error(`ブログRSSの取得に失敗しました: ${response.status}`);
+      lastError.transient = isRetryable;
+      if (!isRetryable) break;
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error(String(error));
+      lastError.transient = true;
+    }
+    if (attempt < maxRetries - 1) {
+      const delay = RETRY_DELAYS_MS[attempt] || 15000;
+      console.log(`${lastError.message}。${delay / 1000}秒後にリトライします... (${attempt + 1}/${maxRetries})`);
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, delay));
+    }
+  }
+  throw lastError;
+}
+
 try {
-  const response = await fetch(RSS_URL, {
-    headers: { 'User-Agent': 'yuyukrid.github.io content updater' },
-  });
-  if (!response.ok) throw new Error(`ブログRSSの取得に失敗しました: ${response.status}`);
+  let response;
+  try {
+    response = await fetchFeedWithRetry(RSS_URL);
+  } catch (error) {
+    if (error?.transient) {
+      console.warn(`::warning title=ブログRSS取得失敗::${error.message} — 既存データを保持します。`);
+      process.exit(0);
+    }
+    throw error;
+  }
 
   const xml = await response.text();
   const articles = parseFeed(xml);
